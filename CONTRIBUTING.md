@@ -6,3 +6,9 @@
 3. Add your files there. Use clear names, e.g. `Unit-1 Introduction.pdf`, `Practical-03 Nmap Scan.md`, `MSE-2026.pdf`.
 4. Fork, commit, and open a pull request. Keep one subject per PR where possible.
 5. Only share material you have the right to share. No private or copyrighted books.
+
+## Notes on the website
+- Add files to the right folder and they appear on the site automatically after the next deploy; no config needed.
+- Interactive HTML runs inside a sandboxed frame; scripts in Markdown are stripped.
+- Keep each file under 90 MB (the site skips larger files; GitHub rejects >100 MB).
+- Do not edit the generated `README.md` in a subject folder unless fixing a syllabus error.

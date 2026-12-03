@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getSubjects, url } from '../../lib/content';
+export function getStaticPaths() {
+  return [...new Set(getSubjects().map((s) => s.semester))].map((n) => ({ params: { n: String(n) }, props: { n } }));
+}
+const { n } = Astro.props;
+const subjects = getSubjects().filter((s) => s.semester === n);
+const order = ['PC', 'UC', 'SE', 'PE', 'DI'];
+const cats = order.filter((c) => subjects.some((s) => s.cat === c));
+const count = (s: any) => (s.notes?.files.length ?? 0) + (s.practicals?.files.length ?? 0) + (s.qp?.files.length ?? 0);
+---
+<Base title={`Semester ${n}`}>
+  <div class="crumbs"><a href={url('')}>Home</a> / Semester {n}</div>
+  <h1>Semester {n}</h1>
+  {cats.map((c) => (
+    <>
+      <h2>{subjects.find((s) => s.cat === c)!.category}</h2>
+      <div class="grid">
+        {subjects.filter((s) => s.cat === c).map((s) => (
+          <a class="card" href={url(`subject/${s.code.toLowerCase()}/`)}>
+            <span class="code">{s.full}</span>
+            <h3>{s.name}</h3>
+            <p>
+              {s.practicals && <span class="badge">Lab</span>}
+              <span class="badge">{count(s)} files</span>
+            </p>
+          </a>
+        ))}
+      </div>
+    </>
+  ))}
+</Base>

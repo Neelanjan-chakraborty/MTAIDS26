@@ -1,0 +1,159 @@
+---
+interface Props { src: string }
+const { src } = Astro.props;
+---
+<div class="pcap" data-src={src}>
+  <p class="empty" data-status>Loading capture…</p>
+  <div class="scroll" hidden>
+    <table>
+      <thead><tr><th>No.</th><th>Time (s)</th><th>Source</th><th>Destination</th><th>Proto</th><th>Len</th><th>Info</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <pre class="hex" hidden></pre>
+</div>
+<script>
+  const MAX_BYTES = 40 * 1024 * 1024, MAX_PKTS = 5000;
+  interface Pkt { ts: number; len: number; data: Uint8Array; link: number }
+  const dec = new TextDecoder();
+
+  function parsePcap(buf: ArrayBuffer): Pkt[] {
+    const v = new DataView(buf);
+    const magic = v.getUint32(0, false);
+    let le: boolean, nano = false;
+    if (magic === 0xa1b2c3d4) le = false;
+    else if (magic === 0xd4c3b2a1) le = true;
+    else if (magic === 0xa1b23c4d) { le = false; nano = true; }
+    else if (magic === 0x4d3cb2a1) { le = true; nano = true; }
+    else throw new Error('bad magic');
+    const link = v.getUint32(20, le);
+    const pk: Pkt[] = [];
+    let o = 24;
+    while (o + 16 <= buf.byteLength && pk.length < MAX_PKTS) {
+      const s = v.getUint32(o, le), f = v.getUint32(o + 4, le), cl = v.getUint32(o + 8, le), ol = v.getUint32(o + 12, le);
+      o += 16;
+      pk.push({ ts: s + f / (nano ? 1e9 : 1e6), len: ol, data: new Uint8Array(buf, o, Math.min(cl, buf.byteLength - o)), link });
+      o += cl;
+    }
+    return pk;
+  }
+  function parsePcapng(buf: ArrayBuffer): Pkt[] {
+    const v = new DataView(buf);
+    let le = true, o = 0;
+    const ifs: { link: number; res: number }[] = [];
+    const pk: Pkt[] = [];
+    while (o + 12 <= buf.byteLength && pk.length < MAX_PKTS) {
+      if (v.getUint32(o, false) === 0x0a0d0d0a) le = v.getUint32(o + 8, true) === 0x1a2b3c4d;
+      const type = v.getUint32(o, le), len = v.getUint32(o + 4, le);
+      if (len < 12) break;
+      if (type === 1) {
+        let res = 1e6;
+        for (let p = o + 16; p + 4 <= o + len - 4;) {
+          const code = v.getUint16(p, le), l = v.getUint16(p + 2, le);
+          if (code === 0) break;
+          if (code === 9 && l >= 1) { const b = v.getUint8(p + 4); res = b & 0x80 ? 2 ** (b & 0x7f) : 10 ** b; }
+          p += 4 + ((l + 3) & ~3);
+        }
+        ifs.push({ link: v.getUint16(o + 8, le), res });
+      } else if (type === 6) {
+        const id = v.getUint32(o + 8, le), hi = v.getUint32(o + 12, le), lo = v.getUint32(o + 16, le);
+        const cl = v.getUint32(o + 20, le), ol = v.getUint32(o + 24, le);
+        const itf = ifs[id] ?? { link: 1, res: 1e6 };
+        pk.push({ ts: (hi * 4294967296 + lo) / itf.res, len: ol, data: new Uint8Array(buf, o + 28, cl), link: itf.link });
+      } else if (type === 3) {
+        const ol = v.getUint32(o + 8, le), itf = ifs[0] ?? { link: 1, res: 1e6 };
+        pk.push({ ts: 0, len: ol, data: new Uint8Array(buf, o + 12, Math.min(ol, len - 16)), link: itf.link });
+      }
+      o += (len + 3) & ~3;
+    }
+    return pk;
+  }
+
+  const ip4 = (d: Uint8Array, o: number) => `${d[o]}.${d[o + 1]}.${d[o + 2]}.${d[o + 3]}`;
+  function ip6(d: Uint8Array, o: number) {
+    const g: string[] = [];
+    for (let i = 0; i < 8; i++) g.push(((d[o + i * 2] << 8) | d[o + i * 2 + 1]).toString(16));
+    return g.join(':').replace(/(^|:)0(:0)+(:|$)/, '::');
+  }
+  const mac = (d: Uint8Array, o: number) => Array.from(d.slice(o, o + 6), (b) => b.toString(16).padStart(2, '0')).join(':');
+  const PORTS: Record<number, string> = { 53: 'DNS', 80: 'HTTP', 443: 'TLS', 22: 'SSH', 21: 'FTP', 25: 'SMTP', 67: 'DHCP', 68: 'DHCP', 123: 'NTP', 3389: 'RDP', 445: 'SMB' };
+
+  function dissect(p: Pkt) {
+    const d = p.data;
+    let src = '', dst = '', proto = 'Other', info = '';
+    let o = 0, et = 0;
+    if (p.link === 1 && d.length >= 14) { src = mac(d, 6); dst = mac(d, 0); et = (d[12] << 8) | d[13]; o = 14; if (et === 0x8100 && d.length >= 18) { et = (d[16] << 8) | d[17]; o = 18; } }
+    else if (p.link === 113 && d.length >= 16) { et = (d[14] << 8) | d[15]; o = 16; }
+    else if (p.link === 101 || p.link === 228) { et = d[0] >> 4 === 6 ? 0x86dd : 0x0800; o = 0; }
+    else if (p.link === 0 && d.length >= 4) { et = d[0] === 2 || d[3] === 2 ? 0x0800 : 0x86dd; o = 4; }
+    let ipProto = -1, t = 0;
+    if (et === 0x0806 && d.length >= o + 28) {
+      proto = 'ARP'; const op = (d[o + 6] << 8) | d[o + 7];
+      src = ip4(d, o + 14); dst = ip4(d, o + 24);
+      info = op === 1 ? `Who has ${dst}? Tell ${src}` : `${src} is at ${mac(d, o + 8)}`;
+    } else if (et === 0x0800 && d.length >= o + 20) {
+      const ihl = (d[o] & 15) * 4; ipProto = d[o + 9]; src = ip4(d, o + 12); dst = ip4(d, o + 16); t = o + ihl;
+    } else if (et === 0x86dd && d.length >= o + 40) {
+      ipProto = d[o + 6]; src = ip6(d, o + 8); dst = ip6(d, o + 24); t = o + 40;
+    } else if (!info) { info = 'EtherType 0x' + et.toString(16); }
+    if (ipProto === 6 && d.length >= t + 20) {
+      const sp = (d[t] << 8) | d[t + 1], dp = (d[t + 2] << 8) | d[t + 3], fl = d[t + 13];
+      const flags = ['FIN', 'SYN', 'RST', 'PSH', 'ACK', 'URG'].filter((_, i) => fl & (1 << i)).join(',');
+      proto = 'TCP';
+      info = `${sp} → ${dp} [${flags}]`;
+      const off = ((d[t + 12] >> 4) * 4) + t;
+      if (/^(GET|POST|PUT|HEAD|DELETE|HTTP)/.test(dec.decode(d.slice(off, off + 8)))) { proto = 'HTTP'; info = dec.decode(d.slice(off, Math.min(off + 80, d.length))).split('\r\n')[0]; }
+      else if (d[off] === 0x16 || d[off] === 0x17) { if (d[off + 1] === 3) proto = 'TLS'; }
+    } else if (ipProto === 17 && d.length >= t + 8) {
+      const sp = (d[t] << 8) | d[t + 1], dp = (d[t + 2] << 8) | d[t + 3];
+      proto = PORTS[dp] ?? PORTS[sp] ?? 'UDP'; info = `${sp} → ${dp} len=${(d[t + 4] << 8) | d[t + 5]}`;
+    } else if (ipProto === 1 && d.length >= t + 2) {
+      proto = 'ICMP'; info = ({ 0: 'Echo reply', 8: 'Echo request', 3: 'Destination unreachable', 11: 'Time exceeded' } as Record<number, string>)[d[t]] ?? `type ${d[t]}`;
+    } else if (ipProto === 58) { proto = 'ICMPv6'; }
+    else if (ipProto > 0 && !info) { proto = `IP/${ipProto}`; }
+    return { src, dst, proto, info };
+  }
+
+  function hexdump(d: Uint8Array) {
+    const lines: string[] = [];
+    for (let i = 0; i < d.length; i += 16) {
+      const c = d.slice(i, i + 16);
+      lines.push(i.toString(16).padStart(4, '0') + '  ' + Array.from(c, (b) => b.toString(16).padStart(2, '0')).join(' ').padEnd(47) + '  ' + Array.from(c, (b) => (b >= 32 && b < 127 ? String.fromCharCode(b) : '.')).join(''));
+    }
+    return lines.join('\n');
+  }
+
+  document.querySelectorAll<HTMLElement>('.pcap').forEach(async (root) => {
+    const status = root.querySelector<HTMLElement>('[data-status]')!;
+    const scroll = root.querySelector<HTMLElement>('.scroll')!;
+    const tbody = root.querySelector('tbody')!;
+    const hex = root.querySelector<HTMLElement>('.hex')!;
+    try {
+      const res = await fetch(root.dataset.src!);
+      const len = Number(res.headers.get('content-length') ?? 0);
+      if (len > MAX_BYTES) throw new Error('too big');
+      const buf = await res.arrayBuffer();
+      if (buf.byteLength > MAX_BYTES) throw new Error('too big');
+      const magic = new DataView(buf).getUint32(0, false);
+      const pk = magic === 0x0a0d0d0a ? parsePcapng(buf) : parsePcap(buf);
+      const t0 = pk[0]?.ts ?? 0;
+      const frag = document.createDocumentFragment();
+      pk.forEach((p, i) => {
+        const x = dissect(p);
+        const tr = document.createElement('tr');
+        const cells = [String(i + 1), (p.ts - t0).toFixed(6), x.src, x.dst, x.proto, String(p.len), x.info];
+        cells.forEach((c, k) => { const td = document.createElement('td'); td.textContent = c; if (k === 6) td.className = 'info'; tr.appendChild(td); });
+        tr.addEventListener('click', () => {
+          tbody.querySelector('.sel')?.classList.remove('sel'); tr.classList.add('sel');
+          hex.hidden = false; hex.textContent = hexdump(p.data);
+        });
+        frag.appendChild(tr);
+      });
+      tbody.appendChild(frag);
+      scroll.hidden = false;
+      status.textContent = `${pk.length} packet${pk.length === 1 ? '' : 's'}${pk.length >= MAX_PKTS ? ` (showing first ${MAX_PKTS})` : ''} — click a row for the hex dump.`;
+    } catch (e) {
+      status.textContent = 'This capture is too large or not a valid pcap/pcapng — use Download and open it in Wireshark.';
+    }
+  });
+</script>

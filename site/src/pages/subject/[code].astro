@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import FileList from '../../components/FileList.astro';
+import { getSubjects, url, EXAMS } from '../../lib/content';
+import { md } from '../../lib/render';
+export function getStaticPaths() {
+  return getSubjects().map((s) => ({ params: { code: s.code.toLowerCase() }, props: { s } }));
+}
+const { s } = Astro.props;
+const notesHtml = s.notes?.readme ? md(s.notes.readme.body.replace(/^\s*# .*\n+\*\*Semester[^\n]*\n/, '')) : '';
+const labHtml = s.practicals?.readme ? md(s.practicals.readme.body.replace(/^\s*# .*\n+\*\*Semester[^\n]*\n/, '')) : '';
+const credits = s.notes?.readme?.data.credits;
+const qpFiles = s.qp?.files ?? [];
+const exams = s.qp ? [...EXAMS, ...new Set(qpFiles.map((f) => f.group.split('/')[0]).filter((g) => g && !EXAMS.includes(g)))] : [];
+---
+<Base title={`${s.full} ${s.name}`}>
+  <div class="crumbs"><a href={url('')}>Home</a> / <a href={url(`semester/${s.semester}/`)}>Semester {s.semester}</a> / {s.code}</div>
+  <div data-pagefind-body>
+    <span class="badge">{s.full}</span><span class="badge">{s.category}</span>{credits && <span class="badge">{credits} credits</span>}
+    <h1 data-pagefind-meta="title">{s.name}</h1>
+    <nav class="tabs" aria-label="Sections">
+      {s.notes && <a href="#syllabus">Syllabus</a>}
+      {s.notes && <a href="#notes">Notes</a>}
+      {s.practicals && <a href="#practicals">Practicals</a>}
+      {s.qp && <a href="#papers">Question Papers</a>}
+    </nav>
+
+    {s.notes && (<>
+      <h2 id="syllabus">Syllabus</h2>
+      {notesHtml ? <div class="prose" set:html={notesHtml} /> : <p class="empty">Syllabus not available.</p>}
+      <h2 id="notes">Notes</h2>
+      <FileList files={s.notes.files} empty="No notes yet — add PDFs, handwritten scans, Markdown or HTML to this folder." />
+    </>)}
+
+    {s.practicals && (<>
+      <h2 id="practicals">Practicals</h2>
+      {labHtml && <div class="prose" set:html={labHtml} />}
+      <h3>Files</h3>
+      <FileList files={s.practicals.files} empty="No practical files yet — add scripts, logs, notebooks, PDFs or pcap files." />
+    </>)}
+
+    {s.qp && (<>
+      <h2 id="papers">Question Papers</h2>
+      {exams.map((e) => (
+        <>
+          <h3>{e}</h3>
+          <FileList strip={e} files={qpFiles.filter((f) => f.group === e || f.group.startsWith(e + '/'))} empty="No paper uploaded yet." />
+        </>
+      ))}
+    </>)}
+  </div>
+</Base>

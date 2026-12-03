@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { getSubjects, allFiles, url } from '../lib/content';
+const subjects = getSubjects();
+const files = allFiles();
+const sems = [...new Set(subjects.map((s) => s.semester))];
+---
+<Base title="Home">
+  <div class="hero">
+    <img src={url('nfsu-logo.png')} alt="NFSU" />
+    <div>
+      <h1>MTAIDS26 Study Library</h1>
+      <p class="lede">Notes, practicals and question papers for the M.Tech. Artificial Intelligence &amp; Data Science (Specialisation in Cyber Security) programme — organised semester-wise and built by the batch.</p>
+      <p><span class="badge">{subjects.length} subjects</span><span class="badge">{files.length} files</span></p>
+    </div>
+  </div>
+  <div class="grid">
+    {sems.map((n) => {
+      const list = subjects.filter((s) => s.semester === n);
+      const c = files.filter((f) => f.subject.semester === n).length;
+      return (
+        <a class="card" href={url(`semester/${n}/`)}>
+          <span class="code">SEMESTER {n}</span>
+          <h3>Semester {n}</h3>
+          <p>{list.length} subject{list.length === 1 ? '' : 's'} · {c} files</p>
+        </a>
+      );
+    })}
+  </div>
+  <h2>How it works</h2>
+  <p class="prose">Every subject has <b>Notes</b>, <b>Practicals</b> and <b>Question Papers</b> (TA_1, Mid Sem, Block-Mid, TA_2, End Sem). Notes can be PDFs, handwritten scans, Markdown or interactive HTML. Practicals can be scripts, logs, notebooks, PDFs and packet captures — all previewed right here.</p>
+</Base>

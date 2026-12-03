@@ -1,0 +1,67 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Base from '../../layouts/Base.astro';
+import PdfViewer from '../../components/PdfViewer.astro';
+import PcapViewer from '../../components/PcapViewer.astro';
+import { allFiles, fileUrl, fmtSize, icon, url, REPO_ROOT, KIND_LABEL } from '../../lib/content';
+import { md, highlight, langOf, csvToRows, escapeHtml } from '../../lib/render';
+import { renderNotebook } from '../../lib/notebook';
+
+export function getStaticPaths() {
+  return allFiles().map((x) => ({ params: { id: x.file.id }, props: x }));
+}
+const { file, subject, kind } = Astro.props;
+const src = fileUrl(file.rel);
+const abs = path.join(REPO_ROOT, file.rel);
+const IMG = ['png', 'jpg', 'jpeg', 'gif', 'webp', 'svg', 'avif', 'bmp'];
+const TEXT = ['txt', 'log', 'sh', 'bash', 'zsh', 'py', 'js', 'ts', 'json', 'yml', 'yaml', 'ps1', 'bat', 'cmd', 'c', 'cpp', 'h', 'java', 'sql', 'xml', 'css', 'r', 'go', 'rs', 'ini', 'toml', 'conf', 'rules', 'pcapng.txt'];
+const LIMIT = 400 * 1024;
+let type = 'other';
+let html = '';
+const ext = file.ext;
+if (ext === 'pdf') type = 'pdf';
+else if (IMG.includes(ext)) type = 'image';
+else if (ext === 'html' || ext === 'htm') type = 'html';
+else if (ext === 'pcap' || ext === 'pcapng') type = 'pcap';
+else if (['md', 'markdown', 'csv', 'ipynb', ...TEXT].includes(ext)) {
+  if (file.size > LIMIT) type = 'toolarge';
+  else {
+    const raw = fs.readFileSync(abs, 'utf8');
+    try {
+      if (ext === 'md' || ext === 'markdown') { type = 'md'; html = md(raw); }
+      else if (ext === 'ipynb') { type = 'ipynb'; html = await renderNotebook(raw); }
+      else if (ext === 'csv') {
+        type = 'csv';
+        const rows = csvToRows(raw);
+        html = `<table class="tbl"><thead><tr>${(rows[0] ?? []).map((c) => `<th>${escapeHtml(c)}</th>`).join('')}</tr></thead><tbody>${rows.slice(1).map((r) => `<tr>${r.map((c) => `<td>${escapeHtml(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+      } else { type = 'code'; html = await highlight(raw, langOf(ext)); }
+    } catch { type = 'other'; }
+  }
+}
+const sectionName = KIND_LABEL[kind as 'notes'];
+---
+<Base title={file.name}>
+  <div class="crumbs">
+    <a href={url('')}>Home</a> / <a href={url(`semester/${subject.semester}/`)}>Semester {subject.semester}</a> / <a href={url(`subject/${subject.code.toLowerCase()}/#${kind === 'qp' ? 'papers' : kind}`)}>{subject.code} · {sectionName}</a>
+  </div>
+  <div data-pagefind-body>
+    <h1 data-pagefind-meta="title">{icon(ext)} {file.name}</h1>
+    <p class="lede">{subject.full} — {subject.name}{file.group && ` · ${file.group}`} · {fmtSize(file.size)}</p>
+    <div class="toolbar">
+      <a class="btn" href={src} download>⬇ Download</a>
+      <a class="btn alt" href={src} target="_blank" rel="noopener">Open raw</a>
+    </div>
+    <div class="viewer">
+      {type === 'pdf' && <PdfViewer src={src} />}
+      {type === 'image' && <a href={src} target="_blank" rel="noopener"><img class="preview" src={src} alt={file.name} loading="lazy" /></a>}
+      {type === 'html' && <iframe src={src} sandbox="allow-scripts allow-forms allow-popups" title={file.name} loading="lazy"></iframe>}
+      {type === 'pcap' && <PcapViewer src={src} />}
+      {(type === 'md') && <div class="prose" set:html={html} />}
+      {(type === 'ipynb') && <div class="prose nb" set:html={html} />}
+      {(type === 'csv' || type === 'code') && <div set:html={html} />}
+      {type === 'toolarge' && <p class="empty">This file is larger than 400 KB — download it to view.</p>}
+      {type === 'other' && <p class="empty">No in-browser preview for <code>.{ext}</code> files — use Download.</p>}
+    </div>
+  </div>
+</Base>

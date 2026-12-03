@@ -1,0 +1,23 @@
+---
+import { fileUrl, fmtSize, icon, url, type FileItem } from '../lib/content';
+interface Props { files: FileItem[]; empty?: string; strip?: string }
+const { files, strip = '', empty = 'No files yet — be the first to contribute.' } = Astro.props;
+const groups = new Map<string, FileItem[]>();
+const label = (g: string) => (strip && g.startsWith(strip) ? g.slice(strip.length).replace(/^\//, '') : g);
+for (const f of files) groups.set(label(f.group), [...(groups.get(label(f.group)) ?? []), f]);
+---
+{files.length === 0 ? <p class="empty">{empty}</p> : [...groups].map(([g, fs]) => (
+  <>
+    {g && <div class="group-title">📁 {g}</div>}
+    <ul class="files">
+      {fs.map((f) => (
+        <li>
+          <span>{icon(f.ext)}</span>
+          <a class="n" href={url(`view/${f.id}/`)}>{f.name}</a>
+          <span class="s">{fmtSize(f.size)}</span>
+          <a class="s" href={fileUrl(f.rel)} download>⬇</a>
+        </li>
+      ))}
+    </ul>
+  </>
+))}

@@ -1,5 +1,7 @@
 # MTAIDS26
 
+**Website:** https://neelanjan-chakraborty.github.io/MTAIDS26/ (built from this repo with Astro; see `site/`)
+
 Semester-wise notes, practicals and question papers.
 
 ## Structure
@@ -29,3 +31,23 @@ End Sem/
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to add files.
+
+## Supported file types (previewed on the website)
+
+| Where | Files |
+|---|---|
+| Notes | PDF, handwritten scans (png/jpg/webp), Markdown, interactive HTML (e.g. Claude artifacts), notebooks, text |
+| Practicals | scripts (`.sh .py .ps1 .bat`), logs, `.pcap`/`.pcapng` (packet table in browser), `.ipynb`, PDF, CSV, images |
+| Question Paper | PDF or images, inside the exam folder |
+
+Anything else can still be downloaded. Files above 100 MB cannot be pushed to GitHub.
+
+## Run the site locally
+
+```
+cd site
+npm install
+npm run dev      # or: npm run build
+```
+
+Deployment is automatic on push to `main` (GitHub Actions -> Pages).

@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/content';
+---
+<Base title="Search">
+  <h1>Search</h1>
+  <p class="lede">Search syllabus topics, subjects and file names.</p>
+  <link rel="stylesheet" href={url('pagefind/pagefind-ui.css')} />
+  <div id="search"></div>
+  <p id="nosearch" class="empty" hidden>Search index is built during deployment (not available in dev mode).</p>
+  <script is:inline define:vars={{ base: url('pagefind/') }}>
+    var s = document.createElement('script');
+    s.src = base + 'pagefind-ui.js';
+    s.onload = function () { new PagefindUI({ element: '#search', showSubResults: true, bundlePath: base, resetStyles: false }); };
+    s.onerror = function () { document.getElementById('nosearch').hidden = false; };
+    document.body.appendChild(s);
+  </script>
+</Base>
