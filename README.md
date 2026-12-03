@@ -14,4 +14,4 @@ Semester-N/
     └── <SubjectCode> - <SubjectName>/
 ```
 
-Example: `Semester-1/Notes/MTAIDS101 - Machine Learning/`
+Example: `Semester-1/Notes/MTAI26-PC-101 - Mathematical Foundation for Artificial Intelligence/`
