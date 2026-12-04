@@ -4,9 +4,11 @@ import path from 'node:path';
 import Base from '../../layouts/Base.astro';
 import PdfViewer from '../../components/PdfViewer.astro';
 import PcapViewer from '../../components/PcapViewer.astro';
+import AiHelp from '../../components/AiHelp.astro';
 import { allFiles, fileUrl, fmtSize, icon, url, REPO_ROOT, KIND_LABEL } from '../../lib/content';
 import { md, highlight, langOf, csvToRows, escapeHtml } from '../../lib/render';
 import { renderNotebook } from '../../lib/notebook';
+import { pptxSlides, slidesToHtml, slidesToText } from '../../lib/pptx';
 
 export function getStaticPaths() {
   return allFiles().map((x) => ({ params: { id: x.file.id }, props: x }));
@@ -19,18 +21,34 @@ const TEXT = ['txt', 'log', 'sh', 'bash', 'zsh', 'py', 'js', 'ts', 'json', 'yml'
 const LIMIT = 400 * 1024;
 let type = 'other';
 let html = '';
+let aiText = '';
 const ext = file.ext;
+const officeSrc = 'https://view.officeapps.live.com/op/embed.aspx?src=' + encodeURIComponent(new URL(src, Astro.site).href);
 if (ext === 'pdf') type = 'pdf';
 else if (IMG.includes(ext)) type = 'image';
-else if (ext === 'html' || ext === 'htm') type = 'html';
+else if (ext === 'html' || ext === 'htm') {
+  type = 'html';
+  if (file.size <= LIMIT) aiText = fs.readFileSync(abs, 'utf8').replace(/<(script|style)[\s\S]*?<\/\1>/gi, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim();
+}
+else if (ext === 'pptx' || ext === 'ppt') {
+  type = 'ppt';
+  if (ext === 'pptx') {
+    try { const s = await pptxSlides(fs.readFileSync(abs)); html = slidesToHtml(s); aiText = slidesToText(s); } catch {}
+  }
+}
 else if (ext === 'pcap' || ext === 'pcapng') type = 'pcap';
 else if (['md', 'markdown', 'csv', 'ipynb', ...TEXT].includes(ext)) {
   if (file.size > LIMIT) type = 'toolarge';
   else {
     const raw = fs.readFileSync(abs, 'utf8');
+    aiText = raw;
     try {
       if (ext === 'md' || ext === 'markdown') { type = 'md'; html = md(raw); }
-      else if (ext === 'ipynb') { type = 'ipynb'; html = await renderNotebook(raw); }
+      else if (ext === 'ipynb') {
+        type = 'ipynb'; html = await renderNotebook(raw);
+        const j = JSON.parse(raw);
+        aiText = (j.cells ?? []).map((c: any) => `[${c.cell_type}]\n${Array.isArray(c.source) ? c.source.join('') : c.source ?? ''}`).join('\n\n');
+      }
       else if (ext === 'csv') {
         type = 'csv';
         const rows = csvToRows(raw);
@@ -51,11 +69,14 @@ const sectionName = KIND_LABEL[kind as 'notes'];
     <div class="toolbar">
       <a class="btn" href={src} download>⬇ Download</a>
       <a class="btn alt" href={src} target="_blank" rel="noopener">Open raw</a>
+      <button class="btn alt" type="button" id="print-btn">🖨 Print</button>
     </div>
     <div class="viewer">
       {type === 'pdf' && <PdfViewer src={src} />}
       {type === 'image' && <a href={src} target="_blank" rel="noopener"><img class="preview" src={src} alt={file.name} loading="lazy" /></a>}
       {type === 'html' && <iframe src={src} sandbox="allow-scripts allow-forms allow-popups" title={file.name} loading="lazy"></iframe>}
+      {type === 'ppt' && <iframe class="ppt-embed" src={officeSrc} title={file.name} loading="lazy" allowfullscreen></iframe>}
+      {type === 'ppt' && html && <details class="ppt-text"><summary>Slide text outline</summary><div class="prose" set:html={html} /></details>}
       {type === 'pcap' && <PcapViewer src={src} />}
       {(type === 'md') && <div class="prose" set:html={html} />}
       {(type === 'ipynb') && <div class="prose nb" set:html={html} />}
@@ -64,4 +85,12 @@ const sectionName = KIND_LABEL[kind as 'notes'];
       {type === 'other' && <p class="empty">No in-browser preview for <code>.{ext}</code> files — use Download.</p>}
     </div>
   </div>
+  <AiHelp title={file.name} subject={`${subject.full} — ${subject.name}`} kind={sectionName} fileUrl={src} text={aiText} />
+  <script is:inline>
+    document.getElementById('print-btn').addEventListener('click', function () {
+      var f = document.querySelector('.viewer iframe:not(.ppt-embed)');
+      try { if (f && f.contentWindow) { f.contentWindow.focus(); f.contentWindow.print(); return; } } catch (e) {}
+      window.print();
+    });
+  </script>
 </Base>

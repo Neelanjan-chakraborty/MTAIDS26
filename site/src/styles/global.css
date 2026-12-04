@@ -100,3 +100,25 @@ pre.shiki { background: var(--code-bg) !important; padding: 14px; border-radius:
 .pdf-pages canvas { max-width: 100%; height: auto; display: block; margin: 0 auto 12px; border: 1px solid var(--line); background: #fff; }
 .site-footer { border-top: 1px solid var(--line); padding: 20px 0; color: var(--muted); font-size: .85rem; }
 #search { max-width: 760px; }
+.ppt-embed { aspect-ratio: 16 / 10; height: auto !important; min-height: 60vh; }
+.ppt-text { margin-top: 12px; }
+.slide { border: 1px solid var(--line); border-radius: 8px; padding: 4px 14px; margin: 8px 0; background: var(--surface-2); }
+.slide h3 { margin: .6em 0 .2em; font-size: 1rem; }
+.slide .notes { color: var(--muted); font-size: .88rem; }
+.ai { margin-top: 28px; }
+.ai h2 { margin-top: 0; }
+.ai .hint { color: var(--muted); font-size: .88rem; margin: 0 0 8px; }
+.ai select { font: inherit; padding: 5px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); margin: 0 0 10px 6px; max-width: 100%; }
+.ai textarea { width: 100%; font: .8rem/1.5 var(--mono); background: var(--code-bg); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+.ai details { margin-top: 6px; }
+@media print {
+  .site-header, .site-footer, .toolbar, .crumbs, .noprint, .tabs { display: none !important; }
+  body { background: #fff; color: #000; font-size: 12pt; }
+  .viewer { border: 0; padding: 0; }
+  .viewer iframe { height: 95vh; border: 0; }
+  .prose, .wrap { max-width: none; }
+  .shiki, .shiki span { color: #000 !important; }
+  pre.shiki { max-height: none; overflow: visible; white-space: pre-wrap; background: #fff !important; border: 1px solid #ccc; }
+  .pdf-pages canvas { break-inside: avoid; border: 0; }
+  .cell { break-inside: avoid; }
+}
