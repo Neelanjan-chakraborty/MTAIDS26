@@ -51,3 +51,6 @@ npm run dev      # or: npm run build
 ```
 
 Deployment is automatic on push to `main` (GitHub Actions -> Pages).
+
+## Credits
+Batch 2024-26 material (notes, labs, question papers, placement Q&A) is adapted from [sinister-virus/AiDS_SiCS](https://github.com/sinister-virus/AiDS_SiCS) (also mirrored at [kp7742/NFSU_MTech_AiDS](https://github.com/kp7742/NFSU_MTech_AiDS)). Books, videos and files over 20 MB were left out.

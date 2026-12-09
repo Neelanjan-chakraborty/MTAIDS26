@@ -12,3 +12,6 @@
 - Interactive HTML runs inside a sandboxed frame; scripts in Markdown are stripped.
 - Keep each file under 90 MB (the site skips larger files; GitHub rejects >100 MB).
 - Do not edit the generated `README.md` in a subject folder unless fixing a syllabus error.
+
+## Material from other batches
+Files from earlier batches live in a subfolder named `Batch <years> (<Campus>)` inside the matching subject folder (question papers are prefixed the same way). Keep the original batch label so versions stay separate and credit stays clear.
