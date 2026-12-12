@@ -9,6 +9,7 @@ import { allFiles, fileUrl, fmtSize, icon, url, REPO_ROOT, KIND_LABEL } from '..
 import { md, highlight, langOf, csvToRows, escapeHtml } from '../../lib/render';
 import { renderNotebook } from '../../lib/notebook';
 import { pptxSlides, slidesToHtml, slidesToText } from '../../lib/pptx';
+import { corpusDocs, corpusText, corpusMdPath } from '../../lib/corpus';
 
 export function getStaticPaths() {
   return allFiles().map((x) => ({ params: { id: x.file.id }, props: x }));
@@ -57,9 +58,14 @@ else if (['md', 'markdown', 'csv', 'ipynb', ...TEXT].includes(ext)) {
     } catch { type = 'other'; }
   }
 }
+// Text extracted by tools/build_corpus.py: makes PDFs, scans and docx readable by search engines and AI tools.
+const doc = corpusDocs().get(file.rel);
+const extracted = ['pdf', 'image', 'other'].includes(type) || (type === 'ppt' && !html) ? corpusText(file.rel) : '';
+if (!aiText && extracted) aiText = extracted;
+const extractedHtml = extracted ? md(extracted) : '';
 const sectionName = KIND_LABEL[kind as 'notes'];
 ---
-<Base title={file.name}>
+<Base title={file.name} description={`${file.name} — ${sectionName} for ${subject.full} ${subject.name}, Semester ${subject.semester}, M.Tech. AI & DS (Cyber Security), NFSU.`} markdown={doc?.text_path ? url(corpusMdPath(doc)) : undefined}>
   <div class="crumbs">
     <a href={url('')}>Home</a> / <a href={url(`semester/${subject.semester}/`)}>Semester {subject.semester}</a> / <a href={url(`subject/${subject.code.toLowerCase()}/#${kind === 'qp' ? 'papers' : kind}`)}>{subject.code} · {sectionName}</a>
   </div>
@@ -70,6 +76,7 @@ const sectionName = KIND_LABEL[kind as 'notes'];
       <a class="btn" href={src} download>⬇ Download</a>
       <a class="btn alt" href={src} target="_blank" rel="noopener">Open raw</a>
       <button class="btn alt" type="button" id="print-btn">🖨 Print</button>
+      {doc?.text_path && <a class="btn alt" href={url(corpusMdPath(doc))} rel="alternate" type="text/markdown">📝 Text (Markdown)</a>}
     </div>
     <div class="viewer">
       {type === 'pdf' && <PdfViewer src={src} />}
@@ -84,6 +91,7 @@ const sectionName = KIND_LABEL[kind as 'notes'];
       {type === 'toolarge' && <p class="empty">This file is larger than 400 KB — download it to view.</p>}
       {type === 'other' && <p class="empty">No in-browser preview for <code>.{ext}</code> files — use Download.</p>}
     </div>
+    {extractedHtml && <details class="extracted"><summary>Extracted text</summary><div class="prose" set:html={extractedHtml} /></details>}
   </div>
   <AiHelp title={file.name} subject={`${subject.full} — ${subject.name}`} kind={sectionName} fileUrl={src} text={aiText} />
   <script is:inline>

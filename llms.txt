@@ -1,0 +1,24 @@
+# MTAIDS26
+
+> Notes, practicals, question papers and placement Q&A for the M.Tech. Artificial Intelligence & Data Science (Specialisation in Cyber Security) programme at National Forensic Sciences University (NFSU), India. All material is also published as extracted text and RAG-ready JSONL in `corpus/`.
+
+Source files sit under `Semester-N/<Notes|Practicals|Question Paper>/MTAI26-<CAT>-<NUM> - <Subject>/`. Each subject's Notes folder has a `README.md` with the syllabus as YAML front matter plus Markdown. Question papers are grouped by exam (TA_1, Mid Sem, Block-Mid (Suppli Paper), TA_2, End Sem). Material from earlier batches is in `Batch <years> (<Campus>)` sub-folders.
+
+## Machine-readable data
+
+- [corpus/README.md](corpus/README.md): schema and how to use the corpus for RAG
+- [corpus/chunks.jsonl](corpus/chunks.jsonl): chunks with subject, semester, exam and page metadata, ready to embed
+- [corpus/manifest.jsonl](corpus/manifest.jsonl): one record per source file
+- [corpus/subjects.json](corpus/subjects.json): subject catalogue with syllabus units
+- [corpus/text/](corpus/text/): extracted Markdown for every PDF, scan, docx, pptx and notebook, mirroring the source paths
+
+## Website
+
+- [Study library](https://neelanjan-chakraborty.github.io/MTAIDS26/): browse and preview every file
+- [llms.txt](https://neelanjan-chakraborty.github.io/MTAIDS26/llms.txt): per-subject index with links to every document's text
+- [llms-full.txt](https://neelanjan-chakraborty.github.io/MTAIDS26/llms-full.txt): all extracted text in one file
+
+## Optional
+
+- [Syllabus - MTech AIDS.pdf](Syllabus%20-%20MTech%20AIDS.pdf): the official programme syllabus
+- [CONTRIBUTING.md](CONTRIBUTING.md): how material is organised and added

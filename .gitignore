@@ -7,3 +7,5 @@ site/node_modules/
 site/dist/
 site/.astro/
 site/public/files/
+site/public/corpus/
+.venv/

@@ -29,3 +29,12 @@ for (const d of fs.readdirSync(root)) {
   if (/^Semester-\d+$/.test(d) && fs.statSync(path.join(root, d)).isDirectory()) walk(path.join(root, d), d);
 }
 console.log(`synced ${n} files`);
+
+// AI/RAG corpus (built by tools/build_corpus.py) is published as-is under /corpus/.
+const corpus = path.join(root, 'corpus');
+const corpusOut = path.resolve(root, 'site/public/corpus');
+fs.rmSync(corpusOut, { recursive: true, force: true });
+if (fs.existsSync(corpus)) {
+  fs.cpSync(corpus, corpusOut, { recursive: true });
+  console.log('synced corpus/');
+}
