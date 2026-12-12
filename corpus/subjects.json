@@ -1,0 +1,696 @@
+[
+  {
+    "subject_code": "MTAI26-PC-101",
+    "subject_name": "Mathematical Foundation for Artificial Intelligence",
+    "semester": 1,
+    "category": "Program Core",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Vector spaces, linear independence, basis, span, inner products, and vector norms, orthogonal and orthonormal basis, Gram-Schmidt orthonormalization, Eigenvalues, eigenvectors, Diagonalization, Singular Value Decomposition (SVD), Principal Component Analysis (PCA), QR factorization, and LU decomposition."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Limits and continuity for the function of several variables, partial derivatives, gradient vectors, directional derivatives, and multivariate chain rules. Hessian matrices for curvature analysis, and multi-dimensional Taylor series approximations."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Conditional probability, Bayes' Theorem, discrete/continuous random variables, Probability Mass Function (PMF), Probability Distribution Function (PDF), Cumulative Distribution Function (CDF), expected value, variance, and covariance. Normal, Binomial, and Poisson distributions; Central Limit Theorem (CLT); Maximum Likelihood Estimation (MLE)."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Convex vs. non-convex functions, stationary points, local/global minima and maxima, and types of optimizers: Gradient Descent and Stochastic Gradient Descent (SGD), RMSProp, Adam."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Linear and Nonlinear regression, Classification with support vector machines – separating hyperplanes, primal and dual support vector machines, kernels."
+      }
+    ],
+    "syllabus_path": "Semester-1/Notes/MTAI26-PC-101 - Mathematical Foundation for Artificial Intelligence/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-101/"
+  },
+  {
+    "subject_code": "MTAI26-PC-102",
+    "subject_name": "Network Security and Forensics",
+    "semester": 1,
+    "category": "Program Core",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Fundamentals of Networks and Security Attacks: ISO/OSI, TCP-IP, Networking devices: Host, Hub, Bridge, Switch, Router and its functioning, Perimeter devices: IDS, IPS, Firewall and its functioning. Servers: DNS, DHCP, Proxy, Mail and Application servers. Threat, vulnerability, attack surface, attack vector. Common attacks and countermeasures: Phishing attack, ARP poisoning, MAC flooding, DoS and DDoS."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Penetration testing and Enumeration techniques: Penetration testing life cycle: Scope, SOW, Reconnaissance, target enumeration, vulnerability identification, assessment, exploitation, and reporting; Information gathering tools, Scanning with nmap: active and passive, ICMP (Ping), OS and server fingerprinting, scanning tools and port status, TCP and UDP scan, Services and application version detection, nmap scripting."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Cryptography: Introduction to Cryptography and Encryption Techniques: plaintext, cipher text, substitution & transposition techniques, encryption & decryption, key range & size. Symmetric and Asymmetric encryption. Public Key Cryptography and Message Authentication: Public key cryptographic principles, digital signatures, key management, hash function and message digest."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Wireless: 802.11 Protocols, WAP and inherent security issues, promiscuous and monitor mode, Sniffing wireless packets, management, control, and data frames, WLAN authentication and encryption, WEP, WPA and WPA 2. WLAN authentication and security flaws. WLAN based attacks and countermeasures. WLAN Pen testing tools."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Network Forensics: Introduction to Network Forensics, Digital evidence, Network based digital evidence, Network Forensic investigation methodology, Sources of network-based evidence, Evidence acquisition, Network traffic capture and analysis: use of various filters, Identifying suspicious traffic patterns and related case studies."
+      }
+    ],
+    "syllabus_path": "Semester-1/Notes/MTAI26-PC-102 - Network Security and Forensics/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-102/"
+  },
+  {
+    "subject_code": "MTAI26-PC-103",
+    "subject_name": "Vulnerability Assessment and Penetration Testing",
+    "semester": 1,
+    "category": "Program Core",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Introduction to web technology and information Gathering TCP, HTTP/S Protocol Basics, Encoding, Origin, Cookies, Sessions, Fingerprinting the web server, Subdomain's enumeration, finding virtual hosts, fingerprinting custom applications, Enumerating resources, Relevant information through misconfigurations, Google hacking."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Web Application Security Vulnerability Terminology Introduction to Vulnerability Assessment, Life cycle of Vulnerability Assessment, Vulnerability Scanners, Unknown Vulnerability, False Positive, CVE, CWE, Common Vulnerability Scoring System (CVSS), STRIDE, DREAD, Secure Source Code Review."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Proxy and Interception Burp Suite / OWASP Zed Attack Proxy (ZAP): Logging and monitoring, learning tools to spider a website, analyzing website content, Brute forcing unlinked files and directories via ZAP and ffuf, Web authentication mechanisms, Fuzzing with Burp Intruder, Username harvesting and password guessing, Burp sequencer, Session management and attacks, Authentication and authorization bypass."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Attack Landscape - Web Application Security OWASP Top 10 : Broken Access Control, Cryptographic Failures, Injection, Insecure Design, Security Misconfiguration, Vulnerable Components, Auth Failures, Data Integrity Failures, Logging Failures, SSRF; OWASP API Security Top 10 : BOLA/IDOR, Broken Auth, Mass Assignment, Unrestricted Resource Consumption, Broken Function Level Authorization; XSS, CSRF, Clickjacking, XXE, File Inclusion, File Upload, SSTI, Insecure Captcha, GraphQL security, WebSocket attacks."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Advanced Web Security Pen-Testing REST and GraphQL API security, SQL Injection (Error-based, Blind, Time- based), SQLmap; JWT attacks, OAuth 2.0 attack flows, Prototype Pollution, 10 Docker and Kubernetes security testing; Introduction to AI/LLM Security - Prompt Injection, OWASP LLM Top 10; Automated scanning with Nuclei, Fuzzy API, Astra; CMS security (WordPress, Drupal); CI/CD pipeline security; VAPT report writing and remediation guidance."
+      }
+    ],
+    "syllabus_path": "Semester-1/Notes/MTAI26-PC-103 - Vulnerability Assessment and Penetration Testing/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-103/"
+  },
+  {
+    "subject_code": "MTAI26-PC-104",
+    "subject_name": "Fundamentals of Data Science for Cybersecurity",
+    "semester": 1,
+    "category": "Program Core",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Cybersecurity Data Landscape: Introduction to Cybersecurity and Data Analytics: Definition of cybersecurity, Assets Affected, Motivation, Risks, and Attaining Security, Handling Cyberattacks, Role of data analytics as a cross-cutting theme across cybersecurity domains, Case study: anatomy of a multilevel, multi-domain cyberattack. Sources and Types of Cybersecurity Data: End-to-End Opportunities for Data Collection, Sources of Cybersecurity Data, Integrated use of multiple data sources for holistic threat analysis."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Introduction to Data Mining: Data Preprocessing - Knowledge Discovery and Data Mining (KDD) process model overview, Data cleaning: handling missing values, duplicate records, inconsistent log entries. Data transformation and integration: normalization, standardization, encoding categorical fields. Data reduction: dimensionality reduction concepts, feature selection rationale for high- dimensional security data. Data Mining: Measures of Similarity and Evaluation, Clustering Algorithms: Partitional clustering: k-Means, Density-based clustering: DBSCAN, Classification for Intrusion Detection: Decision Trees, Naive Bayes classifier, Support Vector Machines (SVM) and Ensemble methods. Pattern Mining: Association Rule Mining."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Types of Cyberattacks, Data Models and Anomaly Detection for Cybersecurity: Types of Cyberattacks: Taxonomy of cyberattacks - DoS, DDoS, Man-in-the-Middle, SQL Injection, malware-based attacks, Social engineering attacks, Anomaly Detection for Cybersecurity: Definition of anomalies, Context and motivation - BGP hijacking case study, Challenges in anomaly detection, Statistical Outlier Detection Tests, Density-based outlier detection, Distance-Based Outlier Detection, Outlier Detection through Clustering"
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Data Engineering Fundamentals for Security: Data Engineering 09 Fundamentals for Security - Goals and tasks of a data engineer in a Security Operations Center (SOC), Getting data to the SIEM, Managing Throughput and Latency, Enriching and standardizing events, Data pipeline architectures, Data serialization formats. Network Encryption for Secure Data Transmission: TLS fundamentals, Generating a certificate authority, Setting Up TLS for Logstash, SSH for secure remote access. Source and Configuration Management: The Git Version Control Workflow and Setting up GitHub."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Log Extraction, Data Integration, Storage and Transformation: Endpoint and network log extraction using Filebeat, Windows event logs with Winlogbeat, Working with Syslog data using Rsyslog, Handling inaccurate syslog timestamps. Data Integration, Storage and Transformation: Integrating and storing data in Elasticsearch, Data manipulation pipelines with Logstash, Transformation filters, Centralizing security data with Kafka."
+      }
+    ],
+    "syllabus_path": "Semester-1/Notes/MTAI26-PC-104 - Fundamentals of Data Science for Cybersecurity/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-104/"
+  },
+  {
+    "subject_code": "MTAI26-SE-101",
+    "subject_name": "Research Methodology",
+    "semester": 1,
+    "category": "Skill Enhancement",
+    "credits": 2,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Meaning and Objectives of Research, Research Methods vs. Methodology, Types of Research: Descriptive, Analytical, Applied, Fundamental, Quantitative, Qualitative, Conceptual and Empirical Research, Defining and Formulating a Research Problem, Data Collection Methods, Information Gathering Techniques, Qualitative and Quantitative Data Collection."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Literature Review, Identification of Research Gaps, Problem Formulation, Research Objectives, Hypothesis Formulation, Research Design, Variables and Measurement Scales, Preparation of Research Proposal, Technical Report and Scientific Paper Writing."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Descriptive Statistics: Frequency Distribution, Measures of Central Tendency and Dispersion, Correlation and Regression, Interpretation of Results, Fundamentals of Probability, Conditional Probability, Bayes' Theorem, Random Variables, Probability Distributions: Binomial, Poisson and Normal Distribution."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Sampling Techniques, Data Preparation, Data Visualization, Statistical Analysis using Spreadsheet and Statistical Tools, Questionnaire Design, Reliability and Validity, Experimental Design, Interpretation and Presentation of Research Findings."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Research Documentation, Scientific Writing, Technical Report Preparation, Thesis and Dissertation Structure, Citation and Referencing Styles (IEEE, APA, ACM), Reference Management Tools, Research Publication Process, Conference and Journal Publications, Research Impact Metrics and Research Communication"
+      }
+    ],
+    "syllabus_path": "Semester-1/Notes/MTAI26-SE-101 - Research Methodology/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/se-101/"
+  },
+  {
+    "subject_code": "MTAI26-UC-101",
+    "subject_name": "Introduction to Forensic Science and Law",
+    "semester": 1,
+    "category": "University Core",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "History of the Development of Forensic Science in India. Functions of forensic science. Historical aspects of forensic science. Definitions and concepts in forensic sciences. Scope of forensic science. Various contemporary disciplines of forensic science and their applications across different approaches, with theoretical concepts. The need for forensic science. Basic principles of forensic science."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Contemporary development in the academic and practices in forensic sciences-advantage of scientific investigations- Tools and Techniques in Forensic Science- Branches of forensic science. Forensic science in international perspectives, including the setup of INTERPOL and the FBI. Duties of forensic scientists. Code of conduct for forensic scientists. Qualifications of forensic scientists. Data depiction. Report writing."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Academic institutions' involvement: Organizational setup of Forensic Science Laboratories in India. Hierarchical set up of Central Forensic Science Laboratories, State Forensic Science Laboratories, Government Examiners of Questioned Documents, Fingerprint Bureaus, National Crime Records Bureau, Police and Detective Training Schools, NIA, CCNTS, Bureau of Police Research and Development, Directorate of Forensic Science and Mobile Crime Laboratories. Police Academies. National investigation agency and other agencies involved in the criminal investigations- agencies referred for the additional information and requisite examinations"
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Legal Foundations of Criminal Justice and Evidence 1) Foundations of Law, Justice Systems and Criminal Responsibility 09 a) Meaning, purposes and functions of law; substantive and procedural law; public and private law; distinction between civil and criminal justice. b) Basic legal terminologies and key stakeholders of the criminal justice system, such as offence, accused or defendant, victim, witness, expert, evidence, trial, judgment, sentence, appeal and jurisdiction; police and investigative agencies, prosecution, defence, judiciary, forensic and scientific services, prison and correctional services, etc. c) Broad structure, hierarchy and jurisdiction of courts; major criminal justice models, including adversarial systems, e.g., the United States and England and Wales; inquisitorial systems or features, e.g., France; and mixed or hybrid systems, e.g., Italy. d) Meaning and essential elements of crime; acts and omissions, actus reus and mens rea and its components such as intention, knowledge, recklessness and negligence. e) Stages of crime, e.g., intention, preparation, attempt and commission; inchoate crimes, e.g., abetment, conspiracy and joint criminal responsibility; f) Defences and grounds excluding or limiting criminal responsibility, e.g., self-defence, insanity etc; theories and types of punishment, such as deterrence, retribution, prevention, rehabilitation and restorative measures. 2) Criminal Justice Process a) Reporting or registration of offences, e.g., complaint, information to police or an equivalent mechanism; preliminary inquiry and investigation, Classification of offences and their procedural consequences, including cognizability and bailability or equivalent classifications; powers and functions of investigative, prosecutorial and judicial authorities. b) Overview of Investigation and its stages, Forensic and technological interventions, Arrest, custody, Bail and pre-trial release; search, seizure, inspection and documentation; charge, indictment or other modes of initiating prosecution; procedures of appearance of government scientific experts in court, pre-trial proceedings, trial, judgment, conviction and sentencing, Appellate procedures. 3) Foundations of the Law of Evidence and Forensic Perspectives a) Basic concepts and terminologies such as: fact, fact in issue, relevant fact, evidence, document, electronic or digital record, relevance and admissibility; e.g., eyewitness testimony, medical report, CCTV footage or email. b) Principles and forms of evidence, including relevance, admissibility, reliability and evidentiary weight; burden and standard of proof; direct and circumstantial evidence; oral, documentary, physical, scientific and digital evidence. c) Primary or original and secondary evidence; admissions and confessions; privileged or protected communications. d) Overview of production, disclosure and inspection of documents and electronic records; admissibility of electronic or digital evidence through judicial perspectives, significance of authenticity, integrity, certification, chain of custody etc. e) Admissibility rules and judicial evaluation of expert opinion in forensic fields, such as DNA and biological evidence, ballistics, medico-legal evidence, toxicology and controlled substances, fingerprints, neuroscientific evidence, etc. f) Overview of examination of witnesses and experts, including order and modes of examination, such as examination in chief or direct examination, cross-examination and re-examination; duties, procedural safeguards and permissible aids for expert witnesses, e.g., refreshing of memory; and powers of the court during examination."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Introduction to Computer and its components, different types of storage media, Category to Cyber-crime, Cyber Law, IT Act 2000 and its amendments, International Cyber Laws, Cyber Ethics, Child Sexual Abuse Material related to cyber domain, various acts related to social media, privacy and security on cyber domain, case studies."
+      }
+    ],
+    "syllabus_path": "Semester-1/Notes/MTAI26-UC-101 - Introduction to Forensic Science and Law/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
+  },
+  {
+    "subject_code": "MTAI26-PE-201",
+    "subject_name": "Blockchain Security and Investigation",
+    "semester": 2,
+    "category": "Program Elective",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Introduction to Blockchain and Cryptographic Foundations: Introduction to Blockchain, Cryptography Fundamentals, Hash Functions, Hash Pointers and One-Way Functions, Digital Signatures using ECDSA, Memory Hard Algorithms, Zero Knowledge Proofs, Distributed Databases, Two General Problem, Byzantine General Problem and Fault Tolerance, Introduction to Quantum Computing and its Impact on Existing Cryptographic Methods."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Blockchain Architecture and Distributed Consensus: Introduction to Blockchain Networks, Advantages over Conventional Distributed Databases, Blockchain Network Architecture, Mining Mechanisms, Distributed Consensus, Merkle Patricia Tree, Transactions and Transaction Fees, Anonymity in Blockchain, Reward Mechanisms, Chain Policy, Life Cycle of Blockchain Applications, Soft Fork and Hard Fork, Public and Private Blockchain Systems."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Consensus Algorithms and Smart Contracts: Nakamoto Consensus, Proof of Work (PoW), Proof of Stake (PoS), Proof of Burn, Difficulty Level in Mining, Sybil Attacks, Energy Utilization in Blockchain Systems, Alternate Smart Contract Construction Techniques."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Bitcoin, Ethereum and Blockchain Security: History of Blockchain, Distributed Ledger Technologies, Bitcoin Protocols, Mining Strategies and Rewards, Ethereum Construction, Gas Limit, Decentralized Autonomous Organization (DAO), Smart Contracts, GHOST Protocol, Blockchain Vulnerabilities and Attacks, Sidechains, Namecoin, Case Studies related to Naive Blockchain Construction, Hands-on with Go-Ethereum, Applications using Blockchain."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Applications, Legal Aspects and Future of Blockchain: Blockchain Stakeholders, Roots of Bitcoin, Legal Aspects and Cryptocurrency Exchanges, Black Market and Global Economy, Applications of Blockchain in Internet of Things (IoT), Medical Record Management Systems, Domain 09 Name Services (DNS), Future of Blockchain Technologies, Case Studies related to Mining Puzzles."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/Electives/MTAI26-PE-201 - Blockchain Security and Investigation/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pe-201/"
+  },
+  {
+    "subject_code": "MTAI26-PE-202",
+    "subject_name": "Malware Analysis and Reverse Engineering",
+    "semester": 2,
+    "category": "Program Elective",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Malware definition, Types of malwares, Characteristics of various types of malwares, Malware data management (Collection, Analysis, Detection, Prevention, Mitigation, Reporting), The Goals of malware analysis, Various malware analysis techniques and their strength and weakness, Overview of windows system architecture, Windows process internals, Windows portable executable (PE) file structure, Windows PE loading process, The windows API (types and notation), Setting up malware analysis laboratory, Introduction to windows sysinternal utilities, Antivirus system at a glance, Malware case study."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Basic static analysis: Determining file type, Obtaining the file’s hash, Triaging with malware detection solution, Querying search engine and other open resources, Extracting strings, Brief about packer and obfuscation, Identify file obfuscation, static de-obfuscation, Linked libraries and functions, Inspecting PE header and section information, Working of antivirus, Malware signatures: Working and creation of AV signature, YARA rules; Basic dynamic Analysis: Automated analysis using sandbox, Create a fake internet, Manual analysis by capturing and monitoring activities of malware on system, Determine registry changes, Packet sniffing and analysis."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Introduction to (IA-32 and x64) assembly, CPU registers, Overview of the Stack Disassembly algorithms, Disassembler tool features and functions, Recognize C code constructs in assembly, Windows file system functions, Registry functions, Networking APIs, Malware’s use of dlls, processes, threads, mutexes, services, COM and their windows API functions, Malware persistence methods, Introduction to Debugger, User-mode and Kernel mode debugging tool’s functions and features for malware analysis."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Understanding various malware with their use of windows API functions, Covert malware launching: Process injection, Process replacement, Hooking, Detours, APC injection, Dll hijacking; Encoding techniques use- case in malwares, Decoding methods, Threat Mapping with MITRE ATT&CK, Anti reverse engineering techniques: Anti-disassembly, Anti- 09 debugging, Anti-VM; Malware evasion techniques, Anatomy of packers and Unpacking techniques."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Other Malwares: PDF, Office, Macros and Scripts analysis; Linux malware: Understanding ELF file structure, Tracing system calls and library calls, Common behavior of Linux malware, Delivery and persistence of malware, Static and Dynamic analysis; Android malware: Android Architecture, Android Internals, Types of Android Malware, Reverse Engineering of APK, Static Analysis with Permission, API Calls, Broadcast Receiver, Intents, Behavioral Analysis, Working with Sandbox and Emulator."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/Electives/MTAI26-PE-202 - Malware Analysis and Reverse Engineering/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pe-202/"
+  },
+  {
+    "subject_code": "MTAI26-PE-203",
+    "subject_name": "Reinforcement Learning for LLMs",
+    "semester": 2,
+    "category": "Program Elective",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Foundations of Reinforcement Learning and Markov Decision Processes: Introduction to Reinforcement Learning, Agent–Environment Interaction, Grid World Examples, States, Actions and Rewards, State Transition Dynamics, Policies and Returns, Episodes and Trajectories, Markov Property, Markov Decision Processes (MDPs), Discounted Rewards, State Value Functions, Action Value Functions, Bellman Expectation Equation, Matrix Representation of Bellman Equations, Solving Bellman Equations using Closed-Form and Iterative Methods."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Dynamic Programming and Model-Free Reinforcement Learning: Optimal State Values and Optimal Policies, Bellman Optimality Equation, Policy Improvement, Value Iteration Algorithm, Policy Iteration Algorithm, Truncated Policy Iteration, Exploration vs Exploitation Trade-off, Monte Carlo Prediction and Control, Monte Carlo Exploring Starts, ε-Greedy Policies, Policy Optimization using Monte Carlo Methods."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Temporal Difference Learning and Value Function Approximation: Temporal Difference Learning of State Values, TD Learning Properties and Convergence, SARSA Algorithm, n-Step SARSA, Q-Learning, On-Policy and Off-Policy Learning, Unified View of TD Methods, Value Representation using Function Approximation, Objective Functions and Optimization Algorithms, Function Approximators for Reinforcement Learning, TD Learning with Function Approximation, SARSA and Q- Learning using Function Approximation, Deep Q-Learning (DQN) and Applications."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Policy Gradient and Actor-Critic Methods: Policy Representation using Function Approximation, Metrics for Defining Optimal Policies, Policy Gradient Theorem, Derivation of Policy Gradients, Monte Carlo Policy Gradient (REINFORCE), Actor-Critic Architecture, Q Actor-Critic (QAC), Advantage Actor-Critic (A2C), Off-Policy Actor-Critic Methods: Importance Sampling, Off-Policy Policy Gradient Theorem, Deterministic Actor critic: Policy Gradient Methods."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Reinforcement Learning for Large Language Models: Language Modeling as Sequential Decision Making, Reward Modeling, Human Preference Learning, Reinforcement Learning from Human Feedback (RLHF), Proximal Policy Optimization (PPO), Direct Preference Optimization (DPO)."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/Electives/MTAI26-PE-203 - Reinforcement Learning for LLMs/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pe-203/"
+  },
+  {
+    "subject_code": "MTAI26-PE-204",
+    "subject_name": "Cloud Security and Forensics",
+    "semester": 2,
+    "category": "Program Elective",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Introduction to cloud computing: Introduction to cloud computing, characteristic of cloud computing, Evolution of Cloud Computing, characteristic and components of cloud computing, cloud computing reference architecture of NIST, Layer and Types of Cloud, Shared Responsibility Model, Risk and Approaches of Migration into Cloud, Research challenges. Edge and fog computing, Multi-cloud infrastructure. Different storage types: Object storage, Block storage, File storage"
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Cloud Computing Architecture and Virtualization: Role of Virtualization in enabling the cloud, Load Balancing and Virtualization, Level of Virtualization: Full virtualization, Para virtualization, Partial virtualization, Comparison of virtualization levels, Understanding Hyper visors kernel-based Virtual Machine, Xen, VMware ESXi, Hyper-V, Bare Metal, containerization : Docker, Linux Containers; Hypervisor memory optimization, Hardening the hardware management: Physical hardware –PCI passthrough, Virtual hardware with Quick Emulator"
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Cloud Service Models: Cloud computing models: Service model and deployment model: PaaS -Working Principle, Example, SaaS -Working Principle, Example, IaaS -Working Principle, Example, Recent Service Models: BMaaS, XaaS, cloud services and technologies, Service Management in Cloud, Service Level Agreements (SLAs), Billing & Accounting, Comparing scaling, Datacenter Design and Interconnection Network, Cloud Logging & Monitoring Services, Log Collection and Analysis, Control layers of cloud security, NIST guidelines for Cloud Security Security control placement in cloud, cloud security best practices"
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Cloud Application Security: Cloud Computing Security Baseline: Overview of Cloud Specific Threats, vulnerabilities and attacks, privacy and security in cloud storage services, Infrastructure and Host Threats, privacy and security in multi clouds, countermeasures, Session Managements and Federated Identity, IAM: Identity Access Management, Enforcing Access Control for Cloud Infrastructure based Services, Role-based access control (RBAC), Multi Factor Authentication, Principal of Least Privileges, Data Lifecycle, Data Protection in Transit/Rest/Use : Encryption, PKI and Key Management System, tokenization, and obfuscation, Network & Infrastructure Security: Network Segmentation, firewalls and VPC, API Security, Secure Software Development Lifecycle."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Incident Response in Cloud and Cloud Forensics: Compliance & Risk management in cloud environment, Threat Detection and Incident response in cloud, Tools for cloud security, Penetration testing in cloud, Cloud Forensics: Cloud Forensic Frameworks, Digital Forensic Investigation and Cloud Computing, Dimensions of cloud forensics, cloud crime, challenges in cloud forensics, usages of cloud forensics, Cloud forensics tools Data Collection & Preservation: Remote acquisition, snapshotting, and utilizing cloud APIs for evidence gathering, Evidence Sources: Hypervisor logs, API logs, guest OS artifacts, and network traffic captures, Collection of Evidence from cloud storage services"
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/Electives/MTAI26-PE-204 - Cloud Security and Forensics/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pe-204/"
+  },
+  {
+    "subject_code": "MTAI26-PE-205",
+    "subject_name": "Social Network Analysis and OSINT",
+    "semester": 2,
+    "category": "Program Elective",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Foundations of Social Networks and Graph Intelligence: Fundamentals of social media and social networks, Security and privacy in social networks. Emerging trends in social media and online communication ecosystems. Introduction to complex networks and graph theory. Directed, undirected, weighted, bipartite, and temporal graphs. Network topology and structural properties. Centrality measures, PageRank, clustering coefficient."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Graph Mining and Community Analytics: Random graph models, small- world networks, scale-free networks, preferential attachment, and network evolution. Community detection techniques, modularity optimization, clique analysis, k-core analysis, structural balance, homophily, and role discovery. Link prediction, trust propagation, behavioral analytics and anomaly detection in social networks."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Social Media Mining, AI and Influence Operations: Information diffusion models, misinformation campaigns, coordinated influence operations, and adversarial online behavior. Sentiment analysis and opinion mining. Social bot analysis, fake account detection, and trend analytics. AI-enabled misinformation and deepfake detection. Introduction to AI applications in social network analysis and graph intelligence."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Advanced OSINT, SOCMINT and Digital Intelligence: Intelligence gathering and Social Media Intelligence (SOCMINT) lifecycle. Intelligence collection frameworks, digital footprint analysis, metadata intelligence, geospatial intelligence, online identity correlation, web archives, and public- record intelligence. Web data extraction, operational security, reconnaissance methodologies, Dark-web intelligence concepts and cybercrime ecosystem analysis. Ethical, privacy, and security considerations in intelligence collection."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Cyber Investigation, Legal Aspects and Emerging Trends: Investigation of phishing infrastructures, scam networks, extremist ecosystems, financial fraud, and misinformation operations using graph intelligence concepts. Threat actor attribution, relationship analytics, intelligence reporting, evidence preservation, and chain of custody. Crimes associated with social media and social networks. Cyberpsychology and online behavioral profiling. Legal aspects of social media investigations, intermediary liability, investigation abroad (MLAT, LoR, and BNSS notices), IT Act 2000, DPDP act, legal aspects of breached-data collection, and report writing."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/Electives/MTAI26-PE-205 - Social Network Analysis and OSINT/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pe-205/"
+  },
+  {
+    "subject_code": "MTAI26-PE-206",
+    "subject_name": "Drone Security and Forensics",
+    "semester": 2,
+    "category": "Program Elective",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Drone Security Fundamentals and UAV Threat Landscape: Introduction to Drones, classification of Drones, Major components of Drones, Capacity and Capability of drones, Drone payloads, Criminal use of Drones, Drone seizure and handling at the crime scene, Case studies, Introduction to UAV ecosystem and cyber security challenges, Overview of autonomous drones and counter-drone concepts."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Secure Drone Architecture and Communication Systems Drone hardware and software components, Drone network and communication protocols, Drone Architecture, Drone components and controller identification, Controller options- Mobile and Tablet devices, Bespoke flight controllers, FPV controllers, Drone assembling and flying, GPS and navigation systems, Drone telemetry systems, Wireless communication technologies in drones, Introduction to drone vulnerabilities and attack surfaces."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Drone Legal and Regulatory Aspects: Domestic Laws on Drones, Drone Regulations, International Laws on Drones, International guidelines and regulations on Drones, Evidence Integrity, Chain of custody, Presentation of evidence, Privacy and ethical concerns in drone investigations, Drone misuse in cybercrime and critical infrastructure attacks."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Drone Forensics Acquisition and Evidence Handling: Introduction to digital forensics, digital forensics principles, digital forensic fields/sub-fields applicable to Drone forensics, Evidence integrity and standard forensic practices, Evidence continuity, Identifying makes and models, Initial examination and case review, Drone adaptability and modifications, Evidence data locations, Extraction techniques and tools, Extracting removable storage mediums, Preservation of evidence, Telemetry and flight log acquisition, Introduction to drone firmware analysis, Forensic readiness 09 in UAV environments."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Drone Forensic Analysis and Investigation Techniques: Extraction of data from the aircraft, extraction of data from mobile and tablet device, interpretation of data, techniques in using open source and commercial forensic tools to review the evidence, interpretation of data contained on the Drone, Extracting registered user information, Identifying Drone details, Flight log analysis techniques, Flight path recreation, Interpretation of data from portable devices, synchronized logs vs. local logs, Media file examination (Geolocations and dates & times), workflows in combining offline files for further analysis, Corroboration of evidence and Report writing, GPS spoofing and jamming analysis, Introduction to OSINT in drone investigations."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/Electives/MTAI26-PE-206 - Drone Security and Forensics/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pe-206/"
+  },
+  {
+    "subject_code": "MTAI26-PE-207",
+    "subject_name": "Advanced Digital Forensics",
+    "semester": 2,
+    "category": "Program Elective",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Advanced Memory Forensics : (Windows & Linux) Memory architecture review: physical vs. virtual memory, RAM acquisition strategies (live vs. dead collection), chain of custody for volatile evidence. Windows internals for forensics: EPROCESS/ETHREAD structures, PEB/TEB, Pool Allocations, Handle Tables, Tokens, and Access Control structures. Windows memory analysis: Code injection techniques (Process Hollowing, DLL Injection, AtomBombing), Registry in memory, Event Logs in memory, Disk artifact correlation and Timelining. Kernel-mode forensics: SSDT hooks, DKOM (Direct Kernel Object Manipulation), rootkit persistence detection. Linux memory forensics: ELF structure, kernel data structures, process memory regions, VFS artifacts, open file descriptors, network sockets, bash history analysis, Userland and Kernel-mode Rootkits. Volatility 3 framework: core architecture, in-depth plugin usage (pslist, pstree, malfind, yarascan, cmdline, netscan), VAD tree analysis for locating malicious unbacked executable memory pages, fileless malware detection, custom plugin development."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Forensic Automation Engineering & AI/ML-Assisted Triage: Custom Python scripting for forensic artifact parsing: unindexed, corrupted, or proprietary application database formats; SQLite forensics; LNK file parsing; Registry hive extraction. Forensic ontologies: CASE (Cyber- investigation Analysis Standard Expression) and UCO (Unified Cyber Ontology) — schema design, evidence representation, and tool interoperability. Unsupervised ML for anomaly detection: Isolation Forest, One-Class SVM, and Autoencoders applied to host telemetry and log data using scikit-learn and PyOD. Deep learning in forensics: CNNs for file-type classification and malware image analysis; Transformer/LSTM models for sequential log anomaly detection. LLM integration: Applying Large Language Models (GPT-4 class, open-source) for high-throughput log summarization; hallucination constraints, prompt engineering patterns, and forensic guardrails. Explainable AI (XAI) in forensics: SHAP and LIME for decision transparency in forensic ML models; adversarial ML concerns and 10 model robustness in investigative pipelines. Benchmarking forensic ML pipelines: standard datasets (DARPA TC, CICIDS), evaluation metrics, and reproducible research methodology."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Advanced Data Hiding and Anti-Forensics: Introduction to Cryptography, Encryption Types, Handling Encrypted Evidence, Data Hiding, Introduction to Steganography, Text Steganography, Webpage Steganography, Image Steganography, Audio and Video Steganography, Hiding Data inside Program Binaries and Implications for Forensic Analysis, Identifying Important Artefacts to Support use of Anti-Forensic Techniques."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Virtualization and Virtual Machine Forensics: Hypervisors, Server and Desktop Virtualization, Overview of Virtualized Environments and Forensic Challenges; Investigating Dead Virtual Environments and Identifying Common Platforms (VMware, Virtual PC) from Artefacts and Remnants. Core Artefacts of Live Virtual Environments; Fundamentals and Best Practices for Live Analysis, Processes, Ports, VM-related File Handles and Key Log Files, Analysis of VM Memory Usage and Memory Management at Host and Hypervisor Level."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Machine Learning and Deep Learning for Digital Forensics: Introduction of Machine Learning and its Role in Digital Forensics, Supervised and Unsupervised Learning for Digital Forensics Tasks: Decision Trees, SVM, KNN, Naive Bayes, Basic Neural Networks, and Clustering. Deep Learning Concepts and Architectures (RNN, CNN, Autoencoders) applied to Forensic Artefact and Behaviour Analysis. Model Evaluation Criteria, Data Collection, Preprocessing, Training and Testing on Forensic Datasets, TON_IoT-Based Machine Learning Case Study for Digital Forensic Investigation"
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/Electives/MTAI26-PE-207 - Advanced Digital Forensics/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pe-207/"
+  },
+  {
+    "subject_code": "MTAI26-PE-208",
+    "subject_name": "Agentic AI and Prompt Engineering",
+    "semester": 2,
+    "category": "Program Elective",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Introduction to Agentic AI and Foundations: Evolution from AI Assistants to Agentic Systems, AI Agent vs. Agentic AI, Components of Agentic Systems, Two Levels of Agentic Design, Single-Agent Loop Architecture, Planner–Executor–Reflector Pattern, Tool-Augmented Reasoning, Choosing Between Single-Agent and Multi-Agent Systems."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Prompt Engineering for Agentic Systems: Prompting as Agent Programming, Prompt Taxonomy: Forms and Functions, Instruction Prompting and Few-Shot Prompting, Role Prompting and Context Framing, Chain-of-Thought and Tree-of-Thought Reasoning, ReAct Prompting and Reflection Mechanisms, Planning and Delegation Prompts, Structured Prompting for Consistent Outputs."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Tools, Frameworks, and Agent Development Ecosystem: Agentic AI Framework Ecosystem, Tool Layer and API Integration, LangChain, LangGraph, Memory Management in Agents, Retrieval-Augmented Generation (RAG), Practical Agent Development Workflows."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Safety, Alignment, and Robustness in Agents: Failure and Misalignment Patterns, Adversarial Attacks and Prompt Injection, Goal Specification and Policy Constraints, Robustness Evaluation, Monitoring Agents and Performance Metrics, Fairness, Bias Mitigation, and Accountability, Privacy and Data Protection in Autonomous Systems, Trust, Governance, and Responsible AI Platforms, Ethical and Societal Considerations."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Applications and Engineering Practice of Agentic AI: Agentic AI in Healthcare, Customer Experience and Service Agents, Cybersecurity Applications and Offensive Security Testing, Smart Governance and Public Sector Applications, Scaling and Deployment Considerations, Case Studies of Real-World Agentic Systems."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/Electives/MTAI26-PE-208 - Agentic AI and Prompt Engineering/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pe-208/"
+  },
+  {
+    "subject_code": "MTAI26-PE-209",
+    "subject_name": "AI Security",
+    "semester": 2,
+    "category": "Program Elective",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "AI System Attack Surface and Threat Modeling: AI system architecture and lifecycle from a security perspective; attack surfaces in training, inference and deployment environments; threats to data pipelines, model repositories and AI supply chains; threat actors and attack objectives; AI threat modeling methodologies including MITRE ATLAS, OWASP and MAESTRO; security risks in cloud-hosted and API-driven AI systems; security assessment of AI-enabled applications."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Security of AI Models and Adversarial Threats: Model-centric attacks including poisoning, backdoors, evasion attacks, model extraction, model inversion and membership inference; adversarial machine learning concepts; security implications of model theft and privacy leakage; attack evaluation and real-world case studies involving AI systems."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Security of Large Language Models and Generative AI: Large Language Models and Generative AI attack landscape; prompt injection and prompt manipulation attacks; jailbreak techniques and bypassing model safeguards; prompt leakage and sensitive information exposure; hallucination-driven security risks; retrieval-augmented generation (RAG) security; AI agents, plugins and tool-use security; LLM red teaming and security testing methodologies."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Secure AI Development and AI Infrastructure Security: Secure AI development lifecycle; AI supply chain security; model repositories and dependency security; API security for AI systems; access control, authentication and authorization in AI deployments; secure model deployment practices; monitoring, logging and incident response for AI systems; security controls for AI applications and services."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Defending AI Systems and Emerging Challenges: Defensive techniques for AI systems; adversarial training and model hardening; guardrails, input validation and output filtering; explainability and trustworthy AI for security applications; security testing and validation of AI systems; agentic AI 08 security challenges; open-source versus proprietary model risks; emerging threats and future directions in AI security."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/Electives/MTAI26-PE-209 - AI Security/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pe-209/"
+  },
+  {
+    "subject_code": "MTAI26-PE-210",
+    "subject_name": "Large Language Models and Applications",
+    "semester": 2,
+    "category": "Program Elective",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Understanding Language Models: Evolution of NLP to LLMs , Bag of Words and Embeddings , Attention Mechanism , Encoder Models, Decoder Models, Generative AI Applications, Responsible AI."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Tokens, Embeddings and Transformer Architecture: Tokenization, Word vs Subword Tokens , Embeddings , Self-Attention, Multi-Head Attention, Positional Encoding, Transformer Architecture, Training Objective, Decoding Strategies, KV Cache Overview."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Pretrained Language Models: Text Classification using Representation Models, Transfer Learning with LLMs, Sentiment Analysis, Topic Modeling, Text Clustering, Embedding Models and SBERT, Contrastive Learning."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Training and Fine-Tuning Language Models: Fine-Tuning Representation Models, Few-Shot Learning, Named Entity Recognition using LLMs, Supervised Fine-Tuning (SFT), Parameter-Efficient Fine- Tuning (PEFT), Quantization Techniques, RLHF (Reinforcement Learning from Human Feedback), Ethical Challenges, Privacy, Security and Responsible AI Practices."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Advanced Applications of LLMs: Semantic Search and Dense Retrieval, Retrieval-Augmented Generation (RAG), Retrieval Evaluation Metrics, Multimodal Large Language Models, Vision Transformers, Conversational AI Systems, AI Agents, LLM Applications in Healthcare, Finance, Cybersecurity, Education, and Digital Forensics."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/Electives/MTAI26-PE-210 - Large Language Models and Applications/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pe-210/"
+  },
+  {
+    "subject_code": "MTAI26-PE-211",
+    "subject_name": "Mobile Security",
+    "semester": 2,
+    "category": "Program Elective",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Mobile Security Foundations: Mobile security fundamentals: Mobile threat landscape, Mobile ecosystem: Android, iOS and emerging mobile platforms. Mobile operating system architecture, Hardware attack surfaces in mobile devices, WiFi, Bluetooth and Near-Field Communication Security."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Android Security Architecture and Analysis: Android security model, Android application architecture and components, APK structure, Mobile application sandboxing and Inter-Process Communication (IPC), Static analysis of Android applications and reverse engineering fundamentals, API and backend security testing for mobile applications, Vulnerability assessment of insecure storage, cryptographic implementation weaknesses and authentication vulnerabilities."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Android Security Analytics and Assessment: Mobile security assessment methodology, Traffic analysis and interception using proxy tools, HTTP/HTTPS communication, TLS/SSL inspection, Certificate pinning and bypass concepts, Advanced secure coding methodologies for mobile applications, Threat modeling for mobile applications, Advanced source code review techniques, API security assessment, Secure cryptographic implementation practices, Static and Dynamic Application Security Testing (SAST/DAST), Automated code auditing frameworks."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "iOS Security Architecture and Analysis: iOS security model, IPA structure, Application sandboxing and security mechanisms, Secure mobile architecture design principles, Advanced mobile security testing frameworks, Automated vulnerability assessment techniques, Runtime Application Self-Protection (RASP), Enterprise mobile security frameworks."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Intelligent Mobile Security, Auditing and Emerging Trends: Mobile security orchestration concepts, Cloud-assisted mobile security monitoring, 09 AI-assisted mobile threat detection, Advanced mobile security auditing methodologies, Compliance and risk assessment, Mobile threat intelligence, Mobile SOC concepts, Security analytics and anomaly detection for mobile ecosystems, 5G and IoT-integrated mobile security, Recent research trends and case studies."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/Electives/MTAI26-PE-211 - Mobile Security/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pe-211/"
+  },
+  {
+    "subject_code": "MTAI26-PC-201",
+    "subject_name": "Deep Learning for Cyber Security",
+    "semester": 2,
+    "category": "Program Core",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Foundations of Deep Learning: Introduction to AI, ML and Deep Learning, Biological neuron and artificial neuron, Perceptron and multilayer neural networks, Feedforward neural networks, Activation functions, Forward and backward propagation, Loss functions and gradient descent, Hyperparameters and optimization methods, Overfitting and regularization, Deep learning frameworks overview."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Deep Learning Architectures and Representation Learning: Convolutional Neural Networks (CNN), CNN architectures and feature extraction, pooling and convolution operations, transfer learning, Autoencoders and Variational Autoencoders (VAE), representation learning, Generative Adversarial Networks (GAN), Diffusion Models, Siamese Networks, Graph Neural Networks (GNN)."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Deep Learning for Cyber Security: Security data and feature representation, Deep learning for anomaly detection, Network intrusion detection systems (IDS), Traffic classification and flow analysis, Malware detection and malware family classification, Spam, phishing and malicious URL detection, User behavior analytics, Security datasets and evaluation metrics, Case studies using cybersecurity datasets."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Deep Learning for Digital Forensics: Introduction to digital forensics and forensic artefacts, DL in computer and network forensics, Image and multimedia forensics, Image tampering and manipulation detection, Deepfake and synthetic media detection, Log and event analysis, Malware and memory forensics using DL, Evidence categorization and forensic triage, Challenges in AI-assisted forensic investigations."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Advanced Topics, Adversarial Learning and Responsible AI: Adversarial machine learning, Poisoning and evasion attacks, Explainable AI for cybersecurity, Federated and privacy-preserving learning, Ethical and legal considerations, Bias, reliability and trustworthiness, Emerging trends in cyber threat intelligence and autonomous defense."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/MTAI26-PC-201 - Deep Learning for Cyber Security/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-201/"
+  },
+  {
+    "subject_code": "MTAI26-PC-202",
+    "subject_name": "Next Generation Artificial Intelligence",
+    "semester": 2,
+    "category": "Program Core",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Data Representation and Feature Learning, Distributed Representations and Word Embeddings, Sequence Modeling for Language Understanding, Self- Attention and Transformer Architectures, Foundation Models and Large Language Models, Embeddings and Vector Databases, Semantic Search, Knowledge Representation, and Retrieval-Augmented Generation (RAG)."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Generative AI Fundamentals, Large Language Model Architecture, Pre- training and Fine-tuning, Prompt Engineering Techniques, Retrieval- Augmented Generation (RAG), Parameter-Efficient Fine-Tuning (LoRA and QLoRA), Applications of Generative AI."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Multimodal Learning Fundamentals, Vision-Language Models, Image Understanding and Generation, Speech Recognition and Text-to-Speech Systems, Diffusion Models and Generative Adversarial Networks, Deepfake Generation and Detection, Digital Media Authentication and Watermarking."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Intelligent Agents and Agent Architectures, Planning and Autonomous Decision Making, Agent Memory and Reasoning, Tool Use and Function Calling, Agentic Workflows and Task Decomposition, Multi-Agent Systems, AI Copilots and Autonomous Digital Workers."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "AI Ethics and Governance, AI Safety and Alignment, Adversarial AI and AI Security, Human-in-the-loop systems, Privacy-Preserving AI and Federated Learning, Artificial General Intelligence (AGI) and Artificial Superintelligence (ASI)."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/MTAI26-PC-202 - Next Generation Artificial Intelligence/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-202/"
+  },
+  {
+    "subject_code": "MTAI26-PC-203",
+    "subject_name": "Natural Language Processing",
+    "semester": 2,
+    "category": "Program Core",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Introduction to Natural Language Processing: Origins and Challenges of NLP, Need for NLP, Applications of NLP, Basic Preprocessing Pipeline: Tokenization, Lowercasing, Stop-word Removal, Stemming, Lemmatization, Handling Out-of-Vocabulary (OOV) Words, Subword Tokenization, Text Augmentation Techniques."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Vectorization and Language Modeling: Vectorizing Text using Bag of Words (BoW), Term Frequency–Inverse Document Frequency (TF-IDF), Statistical Language Models: Unigram, Bigram, and N-gram Models, Word Embeddings: Word2Vec (Skip-gram and CBOW), GloVe Embeddings, Evaluation of Language Models using Perplexity and BLEU Score."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Deep Learning for NLP: Introduction to Deep Learning in NLP and its Advantages over Traditional Models, Recurrent Neural Networks (RNNs), Long Short-Term Memory Networks (LSTMs), Gated Recurrent Units (GRUs), Sequence-to-Sequence Models, Encoder–Decoder Framework, Introduction to Attention Mechanisms."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Transformers and Large Language Models (LLMs): Introduction to Transformers, Self-Attention Mechanism, Positional Encoding, Multi-Head Attention, Overview of Large Language Models (LLMs): BERT and GPT, Contextual Embeddings using BERT and GPT, Pre-training and Fine-tuning Paradigms, Domain Adaptation, Zero-shot Learning."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "Applications of NLP: Information Retrieval, Sentiment Analysis, Machine Translation, Applications in Cybersecurity: Phishing Detection, Spam Analysis, Log Analysis for Security Monitoring, Fraud Detection, Text Summarization for Security Reporting, Challenges and Ethical Issues in NLP: Bias in Language Models, Interpretability, and Explainability."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/MTAI26-PC-203 - Natural Language Processing/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-203/"
+  },
+  {
+    "subject_code": "MTAI26-PC-204",
+    "subject_name": "Digital Forensics and Incident Response",
+    "semester": 2,
+    "category": "Program Core",
+    "credits": 3,
+    "kind": "theory",
+    "units": [
+      {
+        "unit": "Unit-1",
+        "topics": "Foundations of Digital Forensics & Incident Response: What is Digital Forensics, What is Incident Response, Relationship between Digital Forensics and Incident Response, DFIR as a Discipline: Reactive and Proactive, Key Concepts of Information Security, Cyber Incident Statistics and Trends, Security Incident vs. a Security Event vs. a Security Alert, Types of Computer Security Incidents, Cyber Threat Landscape and Incident Statistics, Signs of an Incident: Precursors and Indicators, Major Categories of Incidents, Need & Goals of Incident Response, Major Challenges in Incident Response. Legal and Ethical Framework."
+      },
+      {
+        "unit": "Unit-2",
+        "topics": "Incident Response Lifecycle, Log Sources & Key Concepts: Key Terminology in IR: IOC its Types and Examples, IOA its Types and Examples, Triage, CERT, CSIRT, CIRT, False Positive vs True Positive. Log Sources in IR: OS Logs, Firewall Logs, Authentication Logs, Application Logs, Network Logs. Incident Response Lifecycle: SANS Incident Response Life Cycle (PICERL Model), Digital Evidence: Definition, Types and Characteristics, Principles of Evidence Handling: Order of Volatility, Locard's Exchange Principle, Chain of Custody, Evidence Integrity: Hashing and Verification, Incident Prioritization, Estimating Cost of an Incident, IR Team Structure and Roles."
+      },
+      {
+        "unit": "Unit-3",
+        "topics": "Digital Evidence Acquisition and Forensic Fundamentals: Forensic Investigation Process: Identification, Preservation, Collection, Examination, Analysis, Presentation, Write Blockers and Forensic Imaging: Concept and Importance, Disk Forensics: File System Fundamentals - FAT, NTFS, EXT, Disk Structure: MBR, GPT, Partitions and Sectors, Deleted File Recovery: How Deletion Works, File Carving Concepts, Metadata Analysis and its Role in IR, Volatile Data and its Significance, Memory Acquisition Concepts, Anti-Forensics Techniques and their IR Implications, Overview of Digital Forensics & Triaging Tools."
+      },
+      {
+        "unit": "Unit-4",
+        "topics": "Forensic Investigation in IR Context: Windows Host Attack Artefacts: Registry, Prefetch, LNK Files, Jump Lists, Shellbags, Windows Event Logs: Key Event IDs, Sysmon, Timeline Analysis and Timeline Reconstruction from Multiple Sources, Linux Forensic Investigation: Key Artifacts - Bash 10 History, Cron Jobs, Syslog, Auth Logs, /proc Filesystem for Live Investigation, User Account and Authentication Artifacts on Linux, Introduction to Threat Intelligence in DFIR: IOC Enrichment and Pivoting during Forensic Investigation."
+      },
+      {
+        "unit": "Unit-5",
+        "topics": "SOC Technologies, Frameworks and Forensic Reporting: Security Operations Center (SOC) Concept and Functions, Types of SOC, SOC Team Structure and Analyst Roles: L1 - Alert Triage, L2 - Investigation, L3 - Advanced IR and Threat Hunting, SIEM in DFIR: Log Aggregation, Correlation and Evidence Collection, EDR and XDR: Forensic Capabilities - Process Telemetry, File Integrity, Remote Forensic Response, SOAR: Automating Evidence Collection and Forensic Triage Workflows, Analytical Frameworks in DFIR: Cyber Kill Chain - Mapping Forensic Evidence to Attack Stages, Incident Reporting: Documenting a Detailed Incident Report following Reporting Standards."
+      }
+    ],
+    "syllabus_path": "Semester-2/Notes/MTAI26-PC-204 - Digital Forensics and Incident Response/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-204/"
+  },
+  {
+    "subject_code": "MTAI26-DI-301",
+    "subject_name": "Major Project 1",
+    "semester": 3,
+    "category": "Dissertation / Industrial Training",
+    "credits": 20,
+    "kind": "project",
+    "units": [],
+    "syllabus_path": "Semester-3/Notes/MTAI26-DI-301 - Major Project 1/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/di-301/"
+  },
+  {
+    "subject_code": "MTAI26-DI-401",
+    "subject_name": "Major Project 2",
+    "semester": 4,
+    "category": "Dissertation / Industrial Training",
+    "credits": 20,
+    "kind": "project",
+    "units": [],
+    "syllabus_path": "Semester-4/Notes/MTAI26-DI-401 - Major Project 2/README.md",
+    "site_url": "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/di-401/"
+  }
+]

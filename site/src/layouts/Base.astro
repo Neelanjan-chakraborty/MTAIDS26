@@ -1,8 +1,19 @@
 ---
 import '../styles/global.css';
 import { url } from '../lib/content';
-interface Props { title: string; description?: string }
-const { title, description = 'Semester-wise notes, practicals and question papers for M.Tech. AI & Data Science (Cyber Security), NFSU.' } = Astro.props;
+interface Props { title: string; description?: string; markdown?: string; jsonld?: Record<string, any> }
+const { title, description = 'Semester-wise notes, practicals and question papers for M.Tech. AI & Data Science (Cyber Security), NFSU.', markdown, jsonld } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ld = jsonld ?? {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: title,
+  description,
+  url: canonical.href,
+  inLanguage: 'en',
+  isPartOf: { '@type': 'WebSite', name: 'MTAIDS26 Study Library', url: new URL(url(''), Astro.site).href },
+  about: { '@type': 'EducationalOccupationalProgram', name: 'M.Tech. Artificial Intelligence & Data Science (Cyber Security)', provider: { '@type': 'CollegeOrUniversity', name: 'National Forensic Sciences University' } },
+};
 ---
 <!doctype html>
 <html lang="en">
@@ -11,6 +22,15 @@ const { title, description = 'Semester-wise notes, practicals and question paper
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title} · MTAIDS26</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonical.href} />
+    <meta property="og:title" content={`${title} · MTAIDS26`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical.href} />
+    {markdown && <link rel="alternate" type="text/markdown" href={markdown} />}
+    <link rel="alternate" type="text/plain" title="llms.txt" href={url('llms.txt')} />
+    <link rel="sitemap" type="application/xml" href={url('sitemap.xml')} />
+    <script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
     <link rel="icon" href={url('nfsu-logo.png')} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

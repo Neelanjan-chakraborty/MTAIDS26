@@ -42,6 +42,16 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to add files.
 
 Anything else can still be downloaded. Files above 100 MB cannot be pushed to GitHub.
 
+## For AI tools, search and RAG
+
+Everything is also available as machine-readable text, rebuilt by CI on every push:
+
+- [`corpus/`](corpus/README.md): extracted Markdown for every PDF, docx, pptx, notebook and scan (OCR), plus `chunks.jsonl` (RAG-ready chunks with subject, semester, exam and page metadata), `manifest.jsonl` and `subjects.json`
+- [`llms.txt`](llms.txt) and [`AGENTS.md`](AGENTS.md): guides for LLMs and coding agents
+- Website: [`/llms.txt`](https://neelanjan-chakraborty.github.io/MTAIDS26/llms.txt), [`/llms-full.txt`](https://neelanjan-chakraborty.github.io/MTAIDS26/llms-full.txt), a sitemap, schema.org `Course` data, and an "Extracted text" section plus a Markdown link on every file page
+
+Rebuild locally with `pip install -r tools/requirements.txt && python tools/build_corpus.py` (install `tesseract` for OCR).
+
 ## Run the site locally
 
 ```

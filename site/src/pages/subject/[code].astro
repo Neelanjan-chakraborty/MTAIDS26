@@ -11,9 +11,20 @@ const notesHtml = s.notes?.readme ? md(s.notes.readme.body.replace(/^\s*# .*\n+\
 const labHtml = s.practicals?.readme ? md(s.practicals.readme.body.replace(/^\s*# .*\n+\*\*Semester[^\n]*\n/, '')) : '';
 const credits = s.notes?.readme?.data.credits;
 const qpFiles = s.qp?.files ?? [];
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'Course',
+  name: s.name,
+  courseCode: s.full,
+  description: `${s.category} course, Semester ${s.semester} of M.Tech. AI & Data Science (Cyber Security) at NFSU: syllabus, notes, practicals and past question papers.`,
+  educationalCredentialAwarded: 'M.Tech. Artificial Intelligence & Data Science (Cyber Security)',
+  ...(credits ? { numberOfCredits: credits } : {}),
+  provider: { '@type': 'CollegeOrUniversity', name: 'National Forensic Sciences University', sameAs: 'https://nfsu.ac.in' },
+  url: new URL(url(`subject/${s.code.toLowerCase()}/`), Astro.site).href,
+};
 const exams = s.qp ? [...EXAMS, ...new Set(qpFiles.map((f) => f.group.split('/')[0]).filter((g) => g && !EXAMS.includes(g)))] : [];
 ---
-<Base title={`${s.full} ${s.name}`}>
+<Base title={`${s.full} ${s.name}`} description={jsonld.description} jsonld={jsonld}>
   <div class="crumbs"><a href={url('')}>Home</a> / <a href={url(`semester/${s.semester}/`)}>Semester {s.semester}</a> / {s.code}</div>
   <div data-pagefind-body>
     <span class="badge">{s.full}</span><span class="badge">{s.category}</span>{credits && <span class="badge">{credits} credits</span>}
