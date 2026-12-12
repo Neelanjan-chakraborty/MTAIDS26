@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-2/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-2/Notes/MTAI26-PC-203%20-%20Natural%20Language%20Processing/Batch%202024-26%20%28Goa%29/NLP_Notes/NLP_Unit_1-5_Merge.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-203/"
 pages: 282
-chars: 151962
-extraction: "pdf-text"
+chars: 158557
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 2 › MTAI26-PC-203 Natural Language Processing › Notes › Batch 2024-26 Goa › NLP_Unit_1-5_Merge
@@ -828,37 +828,142 @@ Distance
 
 Application
 
+e Spell correction ¢ Computational Biology eer arg 5
+
+e The user typed “graffe” e Align two sequences of nucleotides
+
+a. 5
+Which is closest: AGGCTATCACCTGACCTCCAGGCCGATGCCC
+
+° graf TAGCTATCACGACCGCGGTCGATTTGCCCGAC
+e. . .
+eran e Resulting alignment:
+° grai
+e giraffe —AGGCTATCACCTGACCTCCAGGCCGA--TGCCC---
+
+TAG-CTATCAC—-—-GACCGC--GGTCGATTTGCCCGAC
+
+e Also for Machine Translation, Information Extraction, Speech Recognition
+
 ## Page 55
 
 Edit Distance
+
+e The minimum edit distance between two strings
+e ls the minimum number of editing operations
+
+e Insertion
+¢ Deletion
+
+e Substitution
+e Needed to transform one into the other
 
 ## Page 56
 
 Meaning of Edit Operation
 
+intention
+
+aN
+
+del ins subst
+
+a NN
+
+ntentlion intecntion iInxentilon
+
 ## Page 57
 
 Minimum Edit Distance
 
+¢ Two strings and their alignment:
+
+INTE*NTION
+
+* EXECUTION
+
 ## Page 58
 
-_(no text on this page)_
+Gc
+
+toot ot
+
+ae)
+
+L O
+
+n
+
++ delete /
+<+— substitute n by e
+<+— substitute t by x
+
+<— insert U
+
+* substitute n by c
+
+n
 
 ## Page 59
 
 Example
 
+Minimum Edit Distance
+INTExNTION
+
+* EXECUTION
+
+dss is
+
+e |f each operation has cost of 1
+
+e Distance between these is 5
+
+e lf substitutions cost 2 (Levenshtein)
+
+¢ Distance between them is 8
+
 ## Page 60
 
 How to find Minimum Edit Distance
+
+e Searching for a path (sequence of edits) from the start string to
+the final string:
+¢ Initial state: the word we’re transforming
+¢ Operators: insert, delete, substitute
+¢ Goal state: the word we’re trying to get to
+
+¢ Path cost: what we want to minimize: the number of edits
+intention
+
+a |r.
+Del Ins Sub
+ao v ™
+
+8 ntention eintention entention
 
 ## Page 61
 
 Minimum Edit as Search
 
+e But the space of all edit sequences is huge!
+¢ We can’t afford to navigate naively
+e Lots of distinct paths wind up at the same state.
+¢ We don’t have to keep track of all of them
+e Just the shortest path to each of those revisted states.
+
 ## Page 62
 
 Defining Minimum Edit Distance
+
+e For two strings
+¢ X of length n
+¢ Y of length m
+¢ We define D(i,/)
+¢ the edit distance between X[1../] and Y[1../]
+e j.e., the first i characters of X and the first / characters of Y
+
+¢ The edit distance between X and Y is thus D(n,m)
 
 ## Page 63
 
@@ -870,11 +975,47 @@ Defining Minimum Edit Distance (LAVENSHTEIN)
 
 ## Page 65
 
-_(no text on this page)_
+Dii-1, j| +del-cost(sourceli|)
+Dii, j] =min¢ Dji, j- 1) + ins-cost(targer{))
+D\i-1, j-1]+sub-cost(source|i], target|j))
+
+Dii-1,j)+1
+Dii,j—1) +1
+
+Dii, j] = min
+Dii-1,j-11+4
+
+2; if sourceli] 4 target| |
+0; if sourceli] = target| |
 
 ## Page 66
 
-_(no text on this page)_
+function MIN-EDIT-DISTANCE(source, target) returns min-distance
+
+n+ LENGTH(source)
+m<— LENGTH(tfarget)
+Create a distance matrix D/n+J/,m+/]
+
+# Initialization: the zeroth row and column is the distance from the empty string
+D[0,0] = O
+for each row i from 1 to 1 do
+D{i,0O] — D{i-1,0] + del-cost(source{[i])
+for each column ; from | to mdo
+D[0,j]<— D[0, 7-1] + ins-cost(target|j])
+
+# Recurrence relation:
+for each row i from 1 to n do
+for each column j from 1 to m do
+D[i, 7] << MIN( D[i—1,/] + del-cost(source[i]),
+
+D{i—1,j—1] + sub-cost(source{[i), target|j]),
+D{i,7—1] + ins-cost(target|j]))
+
+# Termination
+
+return D[n,m]
+
+Seay
 
 ## Page 67
 
@@ -963,11 +1104,54 @@ N             9
 
 ## Page 70
 
-_(no text on this page)_
+Src\Tar | # | e | x e c u t i 0 n
+#)/ 0); 1 | 2 3 4 5 6 7 8 9
+i, 1) 2) 3 4 5 6 7 6 7 8
+nj/)2)3 ] 4 5 6 7 8 7 8 7
+t |) 3 | 4 | 5 6 7 8 7 8 9 8
+e | 4) 3 | 4 5 6 7 8 9 | 10 9
+nj} 5 | 4 | 5 6 7 8 9 10 | II 10
+t | 6 | 5 | 6 7 8 9 8 9 | 10 | 11
+i} 7 | 6 | 7 8 9 10 9 8 9 10
+o | 8 | 7 |] 8 9 | 10 | Il 10 9 8 9
+n/}9 | 8 | 9 10 | 11 12 | 11 10 9 8
+
+Computation of minimum edit distance between intention and execution with
+the algorithm of Fig. 2.17, using Levenshtein distance with cost of | for insertions or dele-
+tions, 2 for substitutions.
 
 ## Page 71
 
-_(no text on this page)_
+£ e x e c u t i 0
+
+O; «1l}| <2 + 3 «4 —~5/ <6 7 + 8
+t1}X\et 2) X43] Net 4] Xet5] Xt 6] Ne 7 \ 6 «7
+t2 Net 3} Xt 4] Net 5] Net 6] Ket 7} Xt 8 +7| Xt 8
+t3[\et 4} Net 5] Xt 6} Ket 7] Ne 8] NT] 8) Xt 9
+«+4|/ <5 «6 ~—7T} <t8] \<t9/X-4 10
+t3]  t4)Xet5] Xt 6] Ket 7] Ket 8B] Net 9] Ret 10] Xe 11
+t6] +5} X\et6] \at7] X78] X19 NB «9} «10
+47) tO|Ner7] Net 8] Xt 9] Rat 10] 49 \8 «9
++8 +7) Nar 8} Net 9] Net lO} Xe 11] + 10 +9 \ 8| <9
+Ret 9] Nes 10} Xe 11} Xe 12] 4 11 + 10 +9 8
+uve) When entering a value in each cell, we mark which of the three neighboring
+cells we came from with up to three arrows. After the table is full we compute an alignment
+(minimum edit path) by using a backtrace, starting at the 8 in the lower-right corner and
+
+following the arrows back. The sequence of bold cells represents one possible minimum cost
+alignment between the two strings. Diagram design after Gusfield (1997).
+
+Oller) a) ele) a] | te
+—_—>
+a
+J
+fund
+
+=
+—_—>
+\o
+—,
+ioe)
 
 ## Page 72
 
@@ -2989,11 +3173,49 @@ P(x) is true."
 
 ## Page 180
 
-_(no text on this page)_
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+"All humans are mortal.” - Vz(Human(2) — Mortal(x)) x: human
+"Some students are brilliant." - Ja(Student(x) A Brilliant(a)) «a: student
+"No dogs can fly." - Va(Dog(ax) + ~CanF ly(z)) x: dog
+
+“If a person is a parent, then they have a child.” - Vz(Parent(x)
+4y(Child(y, 2))) x: parent, y: child
+
+"There is a cat that is black." - da(Cat(x) \ Black()) 2: cat
+
+"Every student loves some book." - Va(Student(x) — Jy(Book(y) A
+Loves(x, y))) x: student, y: book
+
+"Someone likes everyone.” - da(Vy(Person(y) — Likes(z, y))) 2:
+
+someone, Y: person
+
+"If an animal is a bird, then it can fly." - Vz(Bird(a) — CanFly(zx)) a: bird
 
 ## Page 181
 
-_(no text on this page)_
+9. “There exists a unique number that is even.” - Jr(Even(x) A
+
+Vy(Even(y) > x = y)) x: number, y: number
+
+10. "For every number, there is a greater number." - Va(Number(2) —
+
+dy(Number(y) \ Greater(y, x))) x: number, y: number
 
 ## Page 182
 
@@ -3479,7 +3701,25 @@ S2.
 
 ## Page 211
 
+—
+8
+Mm
+mM
+“SS
+Forward
+
 Situations
+
+~—
+
+g
+
+yp
+
+rm]
+
+“J
+Turn (Right)
 
 ## Page 212
 
@@ -3756,11 +3996,46 @@ Disambiguation Process:
 
 ## Page 230
 
-_(no text on this page)_
+The Simplified Lesk algorithm
+
+Let’s disambiguate “bank” in this sentence:
+
+The bank can guarantee deposits will eventually cover future tuition costs
+because it invests in adjustable-rate mortgage securities.
+
+given the following two WordNet senses:
+
+bank! — Gloss: a financial institution that accepts deposits and channels the
+money into lending activities
+Examples: “he cashed a check at the bank”, “that bank holds the mortgage
+on my home”
+bank* — Gloss: sloping land (especially the slope beside a body of water)
+Examples: “they pulled the canoe up on the bank”, “he sat on the bank of
+
+the river and watched the currents”
 
 ## Page 231
 
-_(no text on this page)_
+The Simplified Lesk algorithm
+
+Choose sense with most word overlap between gloss and context
+(not counting function words)
+
+The bank can guaranteeldeposits Will eventually cover future
+
+tuition costs because it invests in adjustable-rate
+
+securities.
+bank! — Gloss: a financial institution that accepts{ deposits) and channels the
+
+money into lending activities
+Examples: — “he cashed a check at the bank”, “that bank holds the
+
+on my home”
+bank — Gloss: sloping land (especially the slope beside a body of water)
+Examples: “they pulled the canoe up on the bank”, “he sat on the bank of
+
+the river and watched the currents”
 
 ## Page 232
 
@@ -4102,7 +4377,22 @@ wood or glass or metal surface
 
 ## Page 257
 
-Summary: thesaurus-‐based similarity
+Summary: thesaurus--based similarity
+I
+pathlen(c,,c;)
+
+SIM resnik (C1 C2) = —log P(LCS(c,,€; ))
+
+resnik
+
+2 log P(LCS(c,,c5 ))
+log P(c,)+ log P(c, )
+
+SIM jin (C) C2) =
+
+SIM jr oct (C1>C9) = » overlap(gloss(r(c, )), gloss(q(c, )))
+
+r,qERELs
 
 ## Page 258
 

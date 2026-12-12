@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-UC-101%20-%20Introduction%20to%20Forensic%20Science%20and%20Law/Batch%202024-26%20%28Goa%29/IFSCL_Notes/Module_4/Laws_1_Rape%2C_Homicide%2C_Expert_Opinion.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
 pages: 6
-chars: 6938
-extraction: "pdf-text"
+chars: 8844
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-UC-101 Introduction to Forensic Science and Law › Notes › Batch 2024-26 Goa › Laws_1_Rape,_Homicide,_Expert_Opinion
@@ -132,7 +132,34 @@ homicide
 
 ## Page 4
 
-_(no text on this page)_
+In clause (3) of Section 300, instead of the words "likely to cause death" occurring in the
+corresponding clause (b) of Section 299, the words "sufficient in the ordinary course of
+nature" have been used.
+
+The word "likely" in clause (b) of Section 299 conveys the sense of probability as
+distinguished from a mere possibility.
+
+The words "bodily injury ... sufficient in the ordinary course of nature to cause death"
+mean that death will be the "most probable" result of the injury, having regard to the
+ordinary course of nature.
+
+For the purpose of fixing punishment, proportionate to the gravity of the generic offence, IPC
+practically recognizes three degrees of culpable homicide.
+
+The first is, what may be called, "culpable homicide of the first degree".
+This is the gravest form of culpable homicide, which is defined in Section 300 as
+"murder".
+
+The second may be termed as "culpable homicide of the second degree".
+This is punishable under the first part of Section 304.
+
+Then, there is "culpable homicide of the third degree".
+This is the lowest type of culpable homicide and the punishment provided for it is also the
+lowest among the punishments provided for the three grades.
+Culpable homicide of this degree is punishable under the second part of Section 304.
+
+The academic distinction between "murder" and "culpable homicide not amounting to
+murder" has always vexed the courts.
 
 ## Page 5
 
@@ -173,4 +200,14 @@ the symptoms of that poison, is relevant.
 
 ## Page 6
 
-_(no text on this page)_
+Expert and Opinion of expert ©
+* Selection of expert: qualification of expert
+© Sec 39(1) of BSA, 2023/Sec 45 of IEA: Opinion of expert
+__¢ When the Court has to form an opinion upon a point of foreign
+law or of science or art, or as to identity of handwriting or:
+finger impressions, the opinions upon. that, ‘point: of persons
+specially: skilled in ‘such foreign law, science or art or in
+
+questions. as.to ‘identity. of handwriting. or finger impressions are
+
+relevant facts. Such persons are called experts:

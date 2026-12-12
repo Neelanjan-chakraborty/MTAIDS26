@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-UC-101%20-%20Introduction%20to%20Forensic%20Science%20and%20Law/Batch%202024-26%20%28Goa%29/IFSCL_Notes/Module_4/BNSS-2023E.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
 pages: 24
-chars: 25317
-extraction: "pdf-text"
+chars: 25504
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-UC-101 Introduction to Forensic Science and Law › Notes › Batch 2024-26 Goa › BNSS-2023E
@@ -597,15 +597,15 @@ Empowering the Citizens  17
 
 ## Page 20
 
-_(no text on this page)_
+ae abeae Satie anbaeece
 
 ## Page 21
 
-_(no text on this page)_
+Ask socecace aRbantes
 
 ## Page 22
 
-_(no text on this page)_
+ae abeae Satie anbaeece
 
 ## Page 23
 
@@ -613,4 +613,10 @@ _(no text on this page)_
 
 ## Page 24
 
-_(no text on this page)_
+fren s qerneya
+
+uamtg ama
+NCSERT
+
+wea Vier sqdeum she ufsiarr afaq
+NATIONAL COUNCIL OF EDUCATIONAL RESEARCH AND TRAINING

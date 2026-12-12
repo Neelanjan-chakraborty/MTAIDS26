@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-2/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-2/Notes/MTAI26-PC-203%20-%20Natural%20Language%20Processing/Batch%202024-26%20%28Gandhinagar%29/NLP_Notes/NLP_Unit_5_RR.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-203/"
 pages: 26
-chars: 13239
-extraction: "pdf-text"
+chars: 13547
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 2 › MTAI26-PC-203 Natural Language Processing › Notes › Batch 2024-26 Gandhinagar › NLP_Unit_5_RR
@@ -49,7 +49,27 @@ actual results.
 
 ## Page 3
 
-_(no text on this page)_
+Building Coherent Discourse Models
+
+4 Create Models
+
+Constructing comprehensive
+frameworks of discourse.
+
+3 Develop Theories
+
+Formulating hypotheses based on
+analysis.
+
+2 Analyze Relationships
+
+Examining how utterances connect
+and interact.
+
+Identify Utterances
+
+Recognizing individual statements
+or phrases.
 
 ## Page 4
 

@@ -17,8 +17,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Practicals/MTAI26-PC-102L%20-%20Network%20Security%20and%20Forensics%20Laboratory/Batch%202024-26%20%28Goa%29/NSF_Lab_7_Saloni_Rangari.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-102/"
 pages: 7
-chars: 3116
-extraction: "pdf-text"
+chars: 3840
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-PC-102 Network Security and Forensics › Practicals › Batch 2024-26 Goa › NSF_Lab_7_Saloni_Rangari
@@ -56,7 +56,24 @@ print(f"{base}^{exp} mod {mod} = {mod_exponent(base, exp, mod)}")
 
 ## Page 3
 
-Output:
+‘1Mod_Exponent
+
+Users\ROG\miniconda3\python.exe C:\Users\R0G\PycharmProjects\NSI 7_Code_Saloni_Rangari\1_M
+
+ormat: {base} * {exponent} mod {modulus}
+
+© &W
+
+jodulus
+
+mod é
+
+®
+3)
+©
+9
+
+Process finished with exit
 
 ## Page 4
 
@@ -145,7 +162,22 @@ print(f"Decrypted Text: {decrypted_text}")
 
 ## Page 5
 
-Output:
+\Users\ROG\miniconda3\python.exe C:\Users\ROG\PycharmProjects\NSF\Lab_7_Co Loni_Rangari\2_RSA
+
+Plain Text: Saloni Rangari
+
+bo
+@
+e
+®
+
+Enter the key length (in bits)
+
+Ciphertext 2842 42637485162178485806293818
+
+Decrypted Text: Saloni Rangari
+
+d with exit code
 
 ## Page 6
 
@@ -168,4 +200,12 @@ Theorem)")
 
 ## Page 7
 
-Output:
+3_Fermit_Little_ Theorem
+
+C:\Users\ROG\miniconda3\python.exe C:\Users\ROG\PycharmProjects\NSF\Lab_7_Code_Saloni_Rangari\3_Fermit_Little_Theorem. py
+Enter an integer a:
+Enter a prime number p:
+
+542 mod 3 = 1 (according to Fermat's Little Theorem)
+
+Process finished with exit code 0

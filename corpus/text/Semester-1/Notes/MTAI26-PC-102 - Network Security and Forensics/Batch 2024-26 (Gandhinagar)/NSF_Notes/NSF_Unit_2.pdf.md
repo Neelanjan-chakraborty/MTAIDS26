@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-PC-102%20-%20Network%20Security%20and%20Forensics/Batch%202024-26%20%28Gandhinagar%29/NSF_Notes/NSF_Unit_2.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-102/"
 pages: 27
-chars: 8527
-extraction: "pdf-text"
+chars: 8720
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-PC-102 Network Security and Forensics › Notes › Batch 2024-26 Gandhinagar › NSF_Unit_2
@@ -238,7 +238,13 @@ nmap -sn target_ip_range
 
 ## Page 16
 
-_(no text on this page)_
+Parrot Terminal
+File Edit View Search Terminal Help
+parrot
+
+parrot
+
+parrot
 
 ## Page 17
 
@@ -293,7 +299,25 @@ version of windows
 
 ## Page 21
 
-Syntax :- nmap -sX  target_IP
+Syntax :- nmap -sX_target_IP
+
+1. Hey.. Can | talk to you ?
+
+1. Hey.. Can | talk to you ?
+
+2.NO
+
+Bob
+
+Port is open
+
+Port is closed
+
+F/U/P
+
+F/U/P
+
+RST
 
 ## Page 22
 

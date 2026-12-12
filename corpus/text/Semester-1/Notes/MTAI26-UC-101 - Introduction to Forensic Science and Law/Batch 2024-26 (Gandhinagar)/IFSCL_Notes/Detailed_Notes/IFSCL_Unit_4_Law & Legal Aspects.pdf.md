@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-UC-101%20-%20Introduction%20to%20Forensic%20Science%20and%20Law/Batch%202024-26%20%28Gandhinagar%29/IFSCL_Notes/Detailed_Notes/IFSCL_Unit_4_Law%20%26%20Legal%20Aspects.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
 pages: 105
-chars: 150392
-extraction: "pdf-text"
+chars: 152370
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-UC-101 Introduction to Forensic Science and Law › Notes › Batch 2024-26 Gandhinagar › IFSCL_Unit_4_Law & Legal Aspects
@@ -68,8 +68,87 @@ A.V. Dicey: In the words of A. V. Dicey, “Law is the reflection of Public opin
 
 New
 Criminal
+
 Laws In
 India
+
+Three bills introduced in Lok Sabha
+
+Indian Penal Code
+(IPC), 1860
+
+Bharatiya Nyaya
+
+Sanhita Bill, 2023
+
+e |t will have 356 sections
+(instead of 511 sections in IPC)
+
+e 175sections have been amended
+
+© 8sections have been added, and
+22 sections have been repealed
+
+Indian Evidence Act, 1872
+
+Bharatiya Sakshya Bill,
+
+Code of Criminal
+Procedure (CrPC), 1973
+
+TO BE REPLACED BY
+
+Bharatiya Nagarik
+Suraksha Sanhita, 2023
+e It will have 533 sections
+
+(instead of 478 sections in CrPC)
+© 160 sections have been changed
+© 9sections have been added, and
+
+9 sections have been repealed
+
+~
+
+© It will have 170 sections <
+(instead of 167 sections in IEA) *. >.
+
+© 23 sections have been changed
+
+© 1section has been added, and 5
+sections have been repealed
+
+“From 1860 to 2023, the
+country’s criminal justice
+system functioned as per the
+laws made by the British. |
+can assure the House that
+these bills will transform our
+criminal justice system.
+
+The aim will
+
+not be to
+
+punish, it Pr r
+will be to ; ‘
+provide Aa
+justice.’ a ff
+ae /- Fi
+SHAH ti, /
+
+S)
+
+SF /i/,
+
+WHAT NEXT
+The three bills will be
+studied by the standing
+committee on home
+affairs, which is chaired
+
+by BJP MP Brijlal (who is
+a retd IPS officer).
 
 ## Page 5
 
@@ -376,6 +455,40 @@ Court of India. It is followed by the High Court, Sessions Court and finally the
 
 THE HIERARCHY OF
 COURTS IN INDIA
+
+Hierarchy of Courts India
+
+Supreme Court of India (The apex court)
+High Court (Highest Le at the state level)
+cates Court
+Judicial Magistrates of the First sLefncciia Magistrate's Court
+
+|
+Court of the Judicial Magistrates of the Second Class
+
+|
+Executive Magistrates
+
+CivilCourts |
+District Judge
+Sub-Judge (Family
+Munsif Court
+
+Small Clause Court
+
+| Supreme Court
+| High Courts
+Subordinate Courts
+Criminal Courts Revenue Courts
+Seuston Court | Board of Revenue
+
+1
+"mee on rosene Commissioner Collector
+
+Judi
+
+| Magistrato (Class ti) Tehsildar
+Executive Magistrates | Asst. Tehsildar
 
 ## Page 19
 
@@ -2417,6 +2530,18 @@ RE-EXAMINATION OF WITNESS
 
 ## Page 96
 
+SF\\Y AY
+
+S,
+XQ
+
+WD NAY \AY\
+ROW DXNIVINC
+NYANYANYANANYANYANYAS
+ANNAN ANANANANANYZ
+WYCYW«YYYES .
+
+AN V4INV4ANWA ANIA
 BSA SECTIONS
 
 ## Page 97
@@ -2696,4 +2821,20 @@ adverse party may further cross-examine upon that matter.
 
 ## Page 105
 
-All The Best!THANK YOU
+ee | |
+
+= eg]
+
+++
+
+:
+
+eerert?
+*  dgeet et
+
+we? \*
+Va b2 4964 Lode
+
+All The Best!
+
+THANK YOU

@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-PC-102%20-%20Network%20Security%20and%20Forensics/Batch%202024-26%20%28Goa%29/NSF_Notes/NSF_Unit_5_OSCAR.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-102/"
 pages: 11
-chars: 2681
-extraction: "pdf-text"
+chars: 3091
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-PC-102 Network Security and Forensics › Notes › Batch 2024-26 Goa › NSF_Unit_5_OSCAR
@@ -93,6 +93,16 @@ evidence prioritization.
 ## Page 7
 
 2.Strategize
+
+Source of Evidence Likely Value Effort Volatility Priority
+Firewall logs High Medium | Low | r 3 |
+Web proxy cache High Low Medium 1 |
+ARP tables Low Low High [ a |
+
+Figure 1-1. An example of evidence prioritization. In this example, we list potential sources
+of evidence, the likely value, the likely effort to obtain it, and the expected volatility. These
+
+values will be different for every investigation.
 
 ## Page 8
 

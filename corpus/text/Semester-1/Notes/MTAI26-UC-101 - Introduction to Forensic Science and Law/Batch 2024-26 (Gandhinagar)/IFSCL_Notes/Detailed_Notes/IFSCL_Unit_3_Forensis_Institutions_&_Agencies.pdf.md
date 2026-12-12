@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-UC-101%20-%20Introduction%20to%20Forensic%20Science%20and%20Law/Batch%202024-26%20%28Gandhinagar%29/IFSCL_Notes/Detailed_Notes/IFSCL_Unit_3_Forensis_Institutions_%26_Agencies.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
 pages: 91
-chars: 126850
-extraction: "pdf-text"
+chars: 127914
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-UC-101 Introduction to Forensic Science and Law › Notes › Batch 2024-26 Gandhinagar › IFSCL_Unit_3_Forensis_Institutions_&_Agencies
@@ -129,11 +129,30 @@ technology in the criminal justice delivery system for a safe, secure, better so
 
 ## Page 7
 
-_(no text on this page)_
+HISTORICAL BACKGROUND
+
+DFSS Headquarter New Delhi established 2002
+About CFSLs under DFSS_—
+
+CFSL Kolkata established 1957
+
+CFSL Hyderabad established 1968
+
+CFSL Chandigarh established 1972
+
+2011
+
+CFSLs Bhopal, Pune & Guwahati established
+CFSL, Delhi (brought under the Administrative control of DFSS from CBI) 2022
 
 ## Page 8
 
-_(no text on this page)_
+Jurisdiction of CFSLs
+
+Goa, Gujarat, Maharashtra, Daman &
+Diu, Dadra & Nagar Haveli
+
+* Cases of State and UT also handled by CFSLs.
 
 ## Page 9
 
@@ -371,6 +390,18 @@ of the Director of the Laboratory.
 ## Page 20
 
 Hierarchical Set-up of SFSL and MFSL
+
+STATE FORENSIC SCIENCE LABORATORY HIERARCHY
+(SFSL)
+
+msecece
+
+2 @o we: &
+
+MOBILE FORENSIC SCIENCE LABORATORY HIERARCHY
+(MFSL)
+
+- 6s Ee EE Ea
 
 ## Page 21
 
@@ -831,7 +862,39 @@ NIA Ranchi                 NIA Chennai                 NIA Imphal               
 
 ## Page 38
 
-ORGANIZATIONAL CHART OF NIA
+SPECIAL DIRECTOR GENERAL / ADDITIONAL DIRECTOR GENERAL
+
+DIRECTOR CG
+
+sENERAL
+
+1G (Inv-1)
+
+DIG (CBI-1) DIG (CBI-2) DIG (CBI-3)
+
+EE
+
+DIG (Policy)
+
+AIG (Policy)
+
+|
+|
+
+AIG
+
+DIG (Hyderabad)
+
+Legal Division
+
+DIG (Mumbai)
+
+ume)
+=
+
+DIG (TFFC)
+
+SP-1 & SP-2
 
 ## Page 39
 
@@ -1108,6 +1171,15 @@ states.
 ## Page 49
 
 Organizational Structure of Mobile FSLs
+
+Senior
+Scientific
+Officer
+| Scientific ; Scientilic \f Scientiic | ( Junior Lab. = lab. |
+Assistant Assistant Assistant Photoorapher Nccig
+“a : | Assistant
+(Biological (Chemical (Physical mp l Attendant Driver
+\ Sciences) Sciences) JL Sciences) )\ )\ \ )\
 
 ## Page 50
 

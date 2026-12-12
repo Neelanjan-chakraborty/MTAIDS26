@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-PC-102%20-%20Network%20Security%20and%20Forensics/Batch%202024-26%20%28Gandhinagar%29/NSF_Notes/NSF_Unit_5.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-102/"
 pages: 44
-chars: 21795
-extraction: "pdf-text"
+chars: 21996
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-PC-102 Network Security and Forensics › Notes › Batch 2024-26 Gandhinagar › NSF_Unit_5
@@ -324,7 +324,20 @@ risk of network disruption.
 
 ## Page 24
 
-Inline tap
+Monitoring Computer
+
+Inline Tap
+
+Captured Data USB Power
+
+ETAP-2003
+Network Tap
+
+PROFISHARK 100M SOLUTION
+
+‘ ~ ZA
+PoE Switch IP Phone a ZERO NETWORK LATENCY
+2x 10/100M COPPER IN-LINE MONITORS ALL PROTOCOL LEVELS
 
 ## Page 25
 

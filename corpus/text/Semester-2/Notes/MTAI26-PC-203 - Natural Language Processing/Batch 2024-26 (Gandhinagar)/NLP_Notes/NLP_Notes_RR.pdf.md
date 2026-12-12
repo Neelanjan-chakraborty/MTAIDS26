@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-2/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-2/Notes/MTAI26-PC-203%20-%20Natural%20Language%20Processing/Batch%202024-26%20%28Gandhinagar%29/NLP_Notes/NLP_Notes_RR.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-203/"
 pages: 22
-chars: 9225
-extraction: "pdf-text"
+chars: 9882
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 2 › MTAI26-PC-203 Natural Language Processing › Notes › Batch 2024-26 Gandhinagar › NLP_Notes_RR
@@ -87,7 +87,44 @@ into account the context and the part of speech of the word.
 
 ## Page 7
 
-_(no text on this page)_
+STEMMING VS. LEMMATIZATION
+
+stemming
+
++ &-
+
+remove suffixes
+
+studi
+study
+
+studies
+studying
+
+f
+
+lemmatization
+
+studies re), study
+
+studying > Oe me study
+Grammatical
+information
+
+Stemming vs Lemmatization
+
+changes ———— chang
+
+95
+changed a
+
+changer
+
+changes ———— change
+
+changed —
+
+changer
 
 ## Page 8
 
@@ -128,7 +165,30 @@ occurrences of each word.
 
 ## Page 11
 
-_(no text on this page)_
+text
+
+0 Eddard Stark is é king kingin the north.
+
+1 ai og) king: kings are everywhere.
+2 —__Hodor was different : he was not é aking
+
+3 But the North could not change without him.
+
+king |was the not But him one north kings is in he Eddard everywhere different could change but are Stark North Hodor without
+
+1
+
+0
+0
+0
+
+0
+0
+
+1 O11 0 1 0
+0 1900 0 0 1
+0 0001 0 0
+0 000 0 0 0
 
 ## Page 12
 

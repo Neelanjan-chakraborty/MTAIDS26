@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-2/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-2/Notes/MTAI26-PC-203%20-%20Natural%20Language%20Processing/Batch%202024-26%20%28Gandhinagar%29/NLP_Notes/NLP_Unit_4_RR.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-203/"
 pages: 52
-chars: 21425
-extraction: "pdf-text"
+chars: 22392
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 2 › MTAI26-PC-203 Natural Language Processing › Notes › Batch 2024-26 Gandhinagar › NLP_Unit_4_RR
@@ -217,6 +217,13 @@ print(syn, syn.definition())
 
 WordNet
 
+Category Unique Forms Number of Senses
+Noun 94474 116317
+
+Verb 10319 22066
+Adjective 20170 2988 |
+Adverb 4546 5677
+
 ## Page 14
 
 Semantic Analysis
@@ -281,7 +288,26 @@ print("Hyponyms:", synset.hyponyms())
 
 ## Page 18
 
-_(no text on this page)_
+The noun “bass” has 8 senses in WordNet.
+
+1. bass - (the ISwest part of the musical range)
+
+2. bass, bass part - (the lowest part in polyphonic music)
+
+3. bass, basso - (an adult male singer with the lowest voice)
+
+. sea bass, bass - (flesh of lean-fleshed saltwater fish of the family Serranidae)
+freshwater bass, bass - (any of various North American lean-fleshed freshwater
+
+fishes especially of the genus Micropterus)
+. bass, bass voice, basso - (the lowest adult male singing voice)
+. bass - (the member with the lowest range of a family of musical instruments)
+8. bass - (nontechnical name for any of numerous edible marine and
+freshwater spiny-finned fishes)
+
+a >
+
+a oO
 
 ## Page 19
 
@@ -388,6 +414,21 @@ He likes to eat grilled bass/fish.
 ## Page 25
 
 Word Sense Disambiguation
+
+Word Sense of
+words with no
+
+Ambiguity
+
+Word Sense Dictionary
+
+using WordNet Based Approach
+Words with Word Sense
+Ambiguity Disambiguation
+
+Machine
+Learning based
+i Approach
 
 ## Page 26
 

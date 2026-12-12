@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-UC-101%20-%20Introduction%20to%20Forensic%20Science%20and%20Law/Batch%202024-26%20%28Goa%29/IFSCL_Notes/Module_4/IFS_and_Cyber_Law.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
 pages: 31
-chars: 26434
-extraction: "pdf-text"
+chars: 29734
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-UC-101 Introduction to Forensic Science and Law › Notes › Batch 2024-26 Goa › IFS_and_Cyber_Law
@@ -240,6 +240,17 @@ PLEASE REFER pdf # 5
 ## Page 12
 
 Object of Punishment
+
+Objects of punishment
+
+1. To protect society from mischievous elements by deterring potential offenders.
+2. To prevent actual offenders from committing further offences.
+3. To eradicate evils and reform criminals and turn them into law-abiding citizens.
+
+4. To administrate justice partly by inflicting pain to deter criminals and others from
+indulging in crime and partly by reforming criminals.
+
+5. To maintain rules and regulations for a crime-free country.
 
 ## Page 13
 
@@ -576,10 +587,66 @@ violations etc
 
 Cognizable Vs Non-Cognizable offences
 
+What are cognizable offences
+
+The punishment for each offence depends on the seriousness of the crime. Offences that
+are punishable with not less than 3 years of imprisonment are serious offences and are
+considered cognizable. The Criminal Procedure Code, 1973 (CrPC) under Section 2(c)
+states that an offence that is punishable with death, imprisonment for life, or imprisonment
+for more than 3 years shall be cognizable.
+
+Cognizable offences are those in which the police can arrest the accused without a warrant.
+The police can also begin an investigation without the permission of the court. The accused
+is arrested and produced before the court at the stipulated time. According to Section i154
+of the CrPC, a police officer is required to register an FIR in case of a cognizable offence.
+
+Murder, rape, theft, kidnapping, dowry death, etc. are some of the examples of cognizable
+offences. These offences are both bailable, and non-bailable.
+
 ## Page 30
 
 Cognizable Vs Non-Cognizable offences
+What are non-cognizable offences
+
+An offence that is less serious in nature is considered non-cognizable. Section 2(|) of the
+CrPC defines non-cognizable offences as those in which the police have no authority to
+arrest without a warrant. These are mentioned in the first schedule of the Indian Penal
+Code and are bailable. In these offences, the police cannot arrest the accused without an
+arrest warrant and cannot start an investigation without the permission of the court. Non-
+serious crimes such as assault, cheating, forgery, defamation, public nuisance, etc. are
+non-cognizable offences.
+
+As per Section 155 of the CrPC, if a police officer receives information about a non-
+cognizable crime, he is supposed to enter the case in the station diary and refer the
+informant to the magistrate. Only after receiving permission from the magistrate, the police
+can start investigating the matter. After concluding its investigation, a charge sheet is filed
+with the court, which is then followed by a trial. If a case has been made out, the court
+then issues a final order of arrest.
 
 ## Page 31
 
 Cognizable Vs Non-Cognizable offences
+
+S.no | Basis Cognizable Non-cognizable
+Cognizable offences are those Non-cognizable offences are
+in which the investigating those in which the investigating
+1 Meaning authority can arrest the authority cannot arrest an
+accused without an arrest accused without an arrest
+warrant. warrant.
+a Not required, investigation can | Required, investigation can begin
+Permission
+2 be initiated as soon as an FIR is | only after the court issues an
+of court
+filed. order.
+3 Severity of | Cognizable offences are serious | Non-cognizable offences are less
+crime crimes. serious.
+: ; Assault, cheating, defamation,
+4 Examples Murder, theft, kidnapping, etc. -
+etc.
+It is defined in the Section 2(c)
+— It is defined in Section 2(I) of
+5 Statutory of the Criminal Procedure Code,
+
+1973.
+
+Criminal Procedure Code 1973.

@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-UC-101%20-%20Introduction%20to%20Forensic%20Science%20and%20Law/Batch%202024-26%20%28Gandhinagar%29/IFSCL_Notes/Detailed_Notes/IFSCL_Unit_5_Cyber_Law_%26_Cyber_Crime.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
 pages: 80
-chars: 134626
-extraction: "pdf-text"
+chars: 163349
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-UC-101 Introduction to Forensic Science and Law › Notes › Batch 2024-26 Gandhinagar › IFSCL_Unit_5_Cyber_Law_&_Cyber_Crime
@@ -1818,11 +1818,1232 @@ is a best way to show children the costly consequences of their internet actions
 
 ## Page 64
 
-_(no text on this page)_
+lokmat Times
+
+India is second in the world in terms of internet users,
+but it is far behind vis-a-vis cyber security
+
+Cybercrime no less
+than terrorism
+
+jhe news that the debit
+
+and credit cards of
+
+1.3. million Indians
+are available for sale on a
+site on ‘Dark Web’ in itself
+is bizarre and worrisome.
+It is obvious that only
+eyber criminals will buy
+them and cheat or commit
+cyber robbery: This is not
+the first time this has hap-
+pened. Only last year, it
+was reported that some 32
+lakh debit/credit cards of
+Indians were hacked by
+criminals. How much loss
+has been caused to these
+card holders is not known
+exactly yet. Yes, it has been
+stated in the Norton Cyber
+Security Insight Report
+that in 2017, the Indians
+who were the victims of
+cybercrime lost $18.5 bil-
+lion.
+
+‘This report states that of
+all the people who use
+Internet in India, two of
+every five people invari-
+ably fall prey to some kind
+of cyber attack. They
+realise only after suffering
+the loss. The loss in India is
+usually not compensated.
+‘There are two reasons for
+this. One, there is no strong
+security system against
+cybercrime with no inten-
+sity in investigation and
+secondly, there is still not
+much awareness about
+insurance. There are only a
+few companies in the
+insurance sector which are
+offering this service. You
+will be surprised to know
+that the total cyber insur-
+ance business in India is
+only 1.6 per cent compared
+to the US. Most policies are
+taken by companies or
+institutions. Fewer people
+take the policy personally.
+This policy mainly com-
+pensates for losses due to
+recovery, phishing, email
+spoofing and unauthorised
+online transactions.
+
+In America and the devel-
+oped countries in Europe,
+
+the security _ situation
+seems much better. When
+my son Devendra was
+working after completing
+his studies in the US, the
+cyber criminals had with-
+drawn the entire amount
+from his bank account.
+After he complained to the
+bank, the matter was inves-
+tigated promptly. You will
+be surprised to know that
+within eight days all the
+money was returned to the
+
+Phishing messages in the
+name of banks and
+through phone calls keep
+coming but what is sur-
+prising is that people get
+trapped! In fact, with the
+world going digital at a
+faster pace, the threat of
+cyber attack is also
+increasing with the same
+speed. Your data is very
+important and it is being
+stolen. It is very difficult to
+understand when and how
+it will be misused.
+
+A few days back, IT com-
+pany Cisco released a
+report which clearly states
+that in the year 2018-19,
+there were a large number
+of cyber attacks on compa-
+nies working in the field of
+banking, finance and infra-
+structure in India and on
+
+Just as the world of internet is
+expanding, so are cyber criminals.
+From banks and big companies to the
+common man, everyone is under
+cyber threat. In fact, cybercrime is no
+less than terrorism by any measure. It
+is not only a financial robbery but
+also an attack on the right to privacy.
+
+account. The situation is
+not so in our country even
+today. Although the
+Reserve Bank of India has
+issued several advisories,
+unfortunately there is no
+awareness among people.
+Recently, people received
+an SMS ‘saying that an
+amount of 280,000 is being
+credited to their provident
+fund account. It also asked
+people to check their
+names in the list. When
+people opened the site, the
+PAN card number was
+being asked _ there.
+Obviously, those who did
+not exercise caution, must
+have fallen victim ‘to it.
+
+an average every company
+suffered a loss of about 235,
+crore. But I believe that if
+cyber security is given due
+attention, it can be dealt
+with. In’ September this
+year, the first National
+Conference on Cybercrime
+Investigation and Cyber
+Forensics was held at CBI
+headquarters in New
+Delhi. Let’s hope a system
+will be put in place soon to
+enable India to crack down
+on cyber criminals,
+
+‘There is an urgent need
+for India to be more vigi-
+ant because we are the sec-
+ond largest users of
+Internet in the world,
+
+Worldwide, 3.8 billion peo-
+ple use the Internet, of
+which 12 per cent ‘are
+Indians. Even America, at
+eight per cent, is behind us.
+China is at number one
+with 21 per cent. We have
+many Apps to use for
+money transactions here.
+Insuch a situation, there is
+always a danger of cyber
+attack on banks. There
+have also been several inei-
+dents of Aadhaar data
+leakage. In fact, the compa-
+nies to whom we give our
+data should also make
+strong security arrange-
+ments. Everyone knows
+the story of data leaks
+from Facebook. British
+Airways was even fined
+$229 million for this.
+Hackers are inventing new
+technology every day. We
+
+them. I feel cybercrime is
+no less than terrorism by
+any measure. Terrorists
+kill people. Cyber crimi-
+nals kill them financially.
+And this news is worry-
+ing too that Indian politi-
+cians, businessmen, media
+houses, social activists,
+journalists and people
+associated with human
+rights are being spied
+through Israeli software.
+Congress on Sunday
+alleged that the party gen-
+eral secretary Priyanka
+Gandhi's phone was
+hacked too, NCP leader
+Praful Patel too fell victim
+to such an attack. The
+question that arises is who
+is spying. The answer to
+this question must be
+found. If this question is
+not answered, several
+doubts arise. Why was
+such a situation of doubts
+created should also be
+deliberated upon. The gov-
+ernment should strictly
+tighten the screws on num-
+bers of such cyber crimi-
+nals so that no Indian is
+afraid that their personal
+information may get
+stolen, The government
+should assure that it is
+there to protect them!
+
+‘The author is the chair-
+man, Editorial Board of
+Lokmat Media and former
+member of Rajya Sabha.
+vijaydarda@lokmat.com
+
+VIRUS | ATTACK
+
+Cyber criminals target city phones
+
+DC. COl We have sometimes tried = confidential information
+HYDERABAD, SEPT. 3 to test the strength of that is. used by hackers
+and trust me it without the owner's knowl-
+Hyderabad is fast becom. is a cakewalk, edge.
+ing a favourite destination they get notifi- “We have sometimes tried
+for mobile malware after cations for software to test the strength of secu:
+Ohandigarh, Bengaluru, update, must take it seri- rity and trust me it is a
+Chennai and New Delhi. ously and keep their cakewalk. People, whenev-
+With the numbers of devices updated er they get notifications for
+smartphones skyrocketing —Ahacker software update, must take
+
+and data usage expanding
+by the day, cyber criminals
+are attacking mobile
+phones.
+
+Experts from the city said
+it is very important to
+update a computer or
+
+smartphone's software reg-
+ularly. They claim that
+many email spam
+sages enable access to one’s
+
+it seriously and keep their
+devices updated,” said a
+hacker.
+
+In the latest F Secure
+Lab’s Threat Report H 1
+2014, India is said to be the
+fourth most affected coun-
+
+mes-
+
+try across the world in;
+
+mobile malware. Between +
+
+April and June 2014, 295
+new threat families were
+discovered, of .which 294
+were detected on Android
+and one on iOS.
+
+Moreover,
+someware is going to be the
+next big threat to handsets.
+These ransomeware are
+
+also targeting enterprises. '
+
+Ramsomware, a kind of
+malicious software, _ is
+
+designed to block access to '
+
+a computer until a certain
+sum of money is paid
+
+mobile ran-' %
+
+Nagpur Main
+Page No.6 Nov 04, 2019
+Powered by: erelego.com
+
+Crime
+
+little action on ground
+
+LOW CONVICTIONS Experts blame lack of manpower, poor training
+
+VaayKumar Yadavé Jayprakash
+‘SNedu
+Mahon alte teeta n
+
+MUMBALThe state governmentin
+Apelthis year, approved the set
+ting up of four new police sta
+trons dedicated to tackling the
+rising cases of cyber crime in
+Mumba: Ralsosanctioned cre
+ating 186 new posts, cet of them
+to be filled by assistant police
+inspectors
+
+These units are yet to start
+work, but meanwhile, cases of
+cybercrme whch range from
+data thefttocreda and debut card
+fravdsandvishng— havestend-
+ily risen over the past three
+years. Convictions, however
+have remained disproportioe
+ately low, According to the
+National Crime Records
+Bureau's (NCRB) 3016 reporton
+crime, Mumbai ranked frst in
+the country for eyber crime
+cases. From 2015, up unt:] May
+‘2018, 10.275 cyber crime cases
+were filed in Maharashtra
+While 3.6m) of these were solved
+by the police, just 92 of these
+cases went totrial In all, since
+2M15, there have been convic-
+tions only in 2} cases.
+
+“The detection (solving) rate
+depends on several factors” san}
+Bal ung Rayput. the superintend-
+ent of police (cyber).
+
+“Ttasdifficul to extract infor
+mation in cyber crime cases
+There are many agencies
+involved, such as the internet
+service provider, the anes who
+provide media content onl.ne
+intermediaries like the banks
+and technology service proved
+
+16.6% wore ste
+
+comextion tate
+Sonteneann *
+as
+
+D2 ceneett
+trial and were
+conchaded in 200,
+nach lower than
+WIS SA cases
+
+O comisonin
+21K, despite al 10
+tegstered cases going
+to tial (ended in
+acquittal}
+
+25.) waste
+
+detection rate (an avg
+of cases selved) in
+200, down from 363
+one
+
+ers. There is also the issue of
+internat.onaljunsdictions.”
+
+Rajput pointed out how in
+many cases, the fraudsters use
+StMcardsthat they got afterpeo-
+viding false information
+
+The bank sccountsof an ills
+vate personis used, after these
+fraudsters promise thema com
+mission.”
+
+CASES RISE, CONVICTIONS FALL
+4,035 oie Cases Detection
+
+cima attend ys MN
+
+the number of cases Trials coengleted $$ | Convictions 22
+RWS) since 205 205
+
+Sehscoeebied
+‘Source: Mahacshera Pole)
+
+FormerMaharashtra director
+srocralof polio andes ber ame
+expert, Sivanandhan, saxdone
+of the main reasons for low
+detection and conviction
+
+rates was the lack of manpow er
+and poorly trained police off-
+
+cers.
+
+CONTINJEDON P10
+RELATED REPORTS, P2
+
+Crime thrives...
+
+“Further, the law permits
+only officers from the rank of
+police inspectors and above to
+register and investigate the
+cyber crimes,” he said, and
+added that the since cyber crimi-
+nals operate online, many times
+from another state, it becomes
+difficult for the police to arrest
+them. “For this, we need a good
+inter-state and international
+network of officers, and
+improved coordination among
+investigative agencies.”
+
+Atthetrial stage, prosecutors
+and the judges also need to be
+updated about the growing inci-
+dents cyber crimes and the tech-
+nology thatis being used tocheat
+people. “Thismay help them bet-
+ter examine evidence, trialswill
+be done faster, and conviction
+rates will improve. This is the
+missing link,” Sivanandhan
+said. Special inspector general of
+police (cyber crime) Brijesh
+Singh also stressed on the need to
+better training and improved
+technology. “Inthe near future,
+we will havea centre for excel-
+lence where special trainingand
+information pertaining tocyber
+crimes and its investigations are
+provided to police, prosecutors
+and the judiciary. We will also
+have 44 cyber police units that
+have state-of-the-art technol-
+
+294 threat families were discovered on Android Cops thwart attempt to siphon firm’s %20-L payment
+
+MIMBALThocyber cll at be BC
+lkcssttonrwctyrartad | he mainte
+Raodatiad bs peo
+
+2 maninthe muddle (TTS)
+
+fttack made on anagricucure | <Ybworme wtih saute
+
+ant MP),
+(January he ty em
+iawoie othe
+
+athe: mb (MIT)
+
+WHAT IS MAN-IN-THE-MIDDLE (MITM) FRAUD
+
+NO DETECTION SINCE 2015
+Banat @ Fath
+
+Ba
+
+zens | 20m | 200 | 2018 | 200
+
+(eer cer pote)
+
+COMPANIES UNDER ATTACK
+
+bt pai tte
+
+deny te raster
+
+Sanuary he
+pavawet through tak eran
+‘Later that evening the frm
+called the client tocbeck cx the
+‘statuscfpayment Whe the
+‘Stauth ho ews
+1 already boon transforred. the
+company sak did not recat
+
+fly got touch with the bank
+landfrre the account to which tranderrdby'ts clit the
+| thomenoyhadboon ransiered accused's bank account.” the
+Meritcaulabentodrennty otra
+‘heacumd"swdlanoficertrom "Officers from the BKC cyber
+callhareadrnedthe dat com
+DpanyoSbacomplaintwih the
+Nocal pics in MP
+
+thenkecyter cel
+1 -Bxplaining the modus oper:
+andi the ofcor said, “The
+
+THE TIMES OF INDIA, KOLKATA
+‘SATURDAY, FEBRUARY 22, 2020
+
+raudsters deposit money in Indian banks
+
+app akas SNe
+
+eas pong deponttedin reign
+
+eset asec Dank accounts. As per our raplt
+records prior to37 sera
+MUMBN: The Mumbai cyber resofmensyinMTMartackshas
+
+tices a roa has bt
+‘bse over thepast few years
+fm man in homie (ITM
+tucks — tho chanted money i
+bang deposited in Indian bank
+
+Hungary, Portugal
+Dubet Chin and Mapa
+
+"The official added thac post
+2016 aftr companies began ©
+
+ech
+
+‘cOmphintsusedtoberegstered This
+‘rah the cyte pice Homo,
+
+Ranitiomncytercall which
+Asters relatively minor com
+plaints in torms of te money
+
+during investigations
+
+smthecty idraes ae other cu
+
+Vetenecucteayfer suet tboy
+are operating from the samo
+
+‘Cybercrime investigator
+
+aout twa smal fo play up Amvoved 0 ae
+tes fabank
+xrounte abroad MMTT Mts.
+
+‘A cyber pico official sald (Cyber avocate Vicky Shab
+
+Prieo2017,the money stolen
+by fraudsters in MITM attacks
+
+‘a1 “Thave come arom mult
+Hlocase whore cyber ermine
+
+Ritesh Bhatia said “I's also
+
+Man sent to jail for two years for
+harassing woman on social media
+
+Convict TECHIE EX-COLLEAGUE OF COMPLAINANT
+My anda fine of 2,000 [ene
+To Also Pay | IPC Sec 354 IP jnscaseo
+226K Fine fests at | ciminal | hoes
+fiait | rivalry, an MO
+Ties News Networx fine of £2,000 for one year private
+‘ IPC Sec 3540 Sec6ecofIT | Oma
+Kolkata: A Bidhannagar co | (stalking) [Jail for | Act | Jail for
+‘urt on Friday sent a techie to | two years anda Hu ananol
+jail for two years and fined | fine of 2,000 £10,000 crue can a
+Gileininesieiei. | wosecs00 GTATT Ac ian | Meena ee
+. ey from fis (defamation) | forone year and | hacked, profile
+ectonment wt | archer
+Tun concurrently —_ were deleted. rw
+cell, was the investigating off-
+‘cer. The charge sheet was filed
+{n less than two months after
+
+© the accused was nabbed after
+
+an l8-day probe.
+According to Bivas Chat
+terjoe, who represented thego-
+Vernment in the trial for the
+past 15 months, on April 2,
+2018, a complaint was lodged
+with the Bidhannagar cyber
+crime PS, stating that some
+objectionable photographs of
+the complainant had been
+uploaded onto some fake Pace
+book accounts.
+During their relat
+the woman had beer forced to
+appear in compromising posi-
+tions over video calls. The ac
+cused used to record those yi-
+deos and clicked screenshots,
+Later, when the complainant
+Teft the job, the nccused
+started tothreaten herwithdl:
+re consequences as she ret.
+sed to continue with the
+relationship.
 
 ## Page 65
 
-_(no text on this page)_
+‘Public charging stations
+
+May put your data at risk
+
+Experts advise users to think twice before plugging to an unknown USB cord
+
+Dhananjay Khatri
+chananjaykhatvi@dnaindla not
+
+If your cell phone is out of
+battery and after desperately
+searching for a charging
+point, when you heave a sigh
+of relief after coming across
+a free USB port at the airport,
+shopping malls, mobile gal
+lery or even a cafeteria, that's
+the moment you should think
+twice before plugging in the
+cord inside your phone as by
+doing so, you are allowing the
+access of malware in your de-
+vice which can compromise
+your data, ‘Juice jacking’, as
+it is called by the cyber ex:
+perts, occurs when the USB
+charging stations are modi-
+fled by hackers so that when:
+ever the phone is charged, the
+malicious element gets passed
+into the device.
+
+"Charging your devices
+with any random USB wires
+is indeed equal to risk as after
+the charging is done, the de-
+vice may function normally
+for a while but later, the mal
+ware starts performing its
+function which is indeed trou-
+blesome to get rid of. Through
+Juice jacking, the phone gets
+vulnerable to allow incoming
+of all sorts of malware like
+adwi bots, spyware, ete.
+Plugging into a public USB
+cord Is like picking any ran-
+dom stuff on the side of the
+road and meddling with it
+without even having the
+knowledge about the content
+it has, Juice jacking broadly
+performs three things which
+are the installation of mal
+ware, transmit other unwant-
+ed data and steal your per-
+sonal information and other
+data,” cyber expert Ritesh
+Bhatia told DNA.
+
+TH Oder To CSape Tom fall
+ing into the soup of such tedi-
+ous cyberattacks, experts
+have prescribed some basic
+guidelines like charging the
+
+‘JUICE JACKING POSES MAJOR THREAT
+
+1S YOUR MOBILE PHONE DATA SAFE FROM SUCH A CYBER THREAT
+
+Keep the charger
+
+of your device with
+you and preferably
+the one which could
+be attached with
+electrical sockets.
+
+Asecured phone
+which is locked
+and protected by a
+password or a pin
+
+ensures there is
+invasion of mabware.
+
+It possible, use a
+USB cable which
+enables only
+charging purposes
+to control the pairing
+behaviour of device
+
+phone froma wallelectricout-
+Jet using an adapter or always
+carrying 4 personal charger
+but the lack of awareness
+among the users is a result
+why such instances are re-
+ported, “The real issue apart
+from malware installation is
+the threat of ransomware
+
+Carry your personal
+backup battery ora
+power bank so as to
+
+stations and kiosk or
+wall outlet.
+
+‘While charging the
+phone at public
+charging stations,
+switch off the phone
+as it averts possibility
+of malware attack.
+
+Disable data transfer
+feature on your
+mobile phones while
+charging.
+
+which may emerge after criti-
+cal data slips into the hands of
+miscreants. Speaking about
+Mumbai specifically, no such
+instance has come into the
+light but preparedness is re-
+quired, People fail to discover
+about the presence of un:
+known devices behind the
+
+avoid finding charging
+
+IAT IS JUICE
+G
+
+Juice jacking is an underrated
+‘senious security threat in which
+the setup of data oF power supply
+through the same cable paves
+
+‘the way for malicious malware to
+(gain access to your phones during
+the charging process. The attack
+Could be as simple as an invasion
+Of privacy wherein your phone
+which is getting charged from a
+USB cable, pairs with the unknown
+source concealed with the charg>
+ing Wosk and sensitive data ike
+photos and contact information
+(gets transferred to the maticious
+device. The term which was coined
+in 2011 simply refers to a hack
+‘attempt that uses public charging
+‘Stations to inject the matware.
+
+USB wires which cause un-
+wanted trouble,” said Advo-
+cate and cybersecurity expert
+Prashant Mali.
+
+Experts have suggested us:
+ers to keep their personal
+chargers along with USB
+chord which prevents acci:
+dental data exchange,
+
+SUNDAY TIMES OF INDIA, INDORE
+APRIL S, 2018
+
+Video Calls,
+Chats Used
+To Blackmail
+Net Users
+
+Karishma.Kotwal
+@timesgroup.com
+
+Indore: Small chat on mes-
+senger followed by a video call
+with exchange of compromi-
+sing messages two months ago,
+changed the lifeof a25-year-old
+IT professional Shikhar Singh
+(name changed) who became a
+victim when scammers from
+theotherendstarted blackmai-
+linghim,
+
+Shikhar had been ina rela-
+tionship with a woman for past
+six years but the recorded vi
+deo call and subsequent ha-
+rassment that followed broke
+histies with her
+
+He is one of the thousands
+of people in India caught by a
+growing internet scam the in-
+vestigators call ‘sextortion’
+Here the scamsters usuallymo-
+nitor activities of their targets
+online for days and weeks. Af
+ter sifting through all the profi:
+le details, relationship links,
+profile pictures, activities and
+victim's habits basedon the up-
+dates, a friend request is sent
+and conversation is initiated.
+
+The woman on the other
+end sends objectionable pictu
+res to the victim and asks him
+todothesame. In mostoftheca-
+ses, the video that victim sees is
+eithera pre mconded videoor a
+completely fake one, While the
+victim imagines that he is chat-
+ting with a woman, there is a
+man who js texting him. They
+work in groups together.
+
+Such scams wherein a vic
+tim ts duped into performing a
+sexual act by unknown, attrac-
+tive women, is rising in India.
+While women continue to beat
+the receiving end of revet
+porn, online abuse and harass
+ment, most of the victims are
+men, claim experts.
+
+“In the past three months,
+
+ibLVvike
+
+, Rising ‘sextortion’ cases put
+cyber users on the edge
+
+TAKE PRECAUTIONS WHILE $
+
+» Use least amount of infor-
+mation necessary to register
+for and using the site, Opt for
+nickname or handle
+
+> Use highest level privacy
+setting that a site allows &
+don't accept default settings
+» Make sure you cover web
+cameras of laptops, mobile
+phone when not in use
+
+» Verify emails, links in
+emails you get from social
+networking sites. They
+
+are often designed to gain
+access to your personal
+information
+
+| » Be certain of both the
+
+‘source and content of each
+file you download. When
+
+in doubt, don't open or
+download any content shared
+with you
+
+>» Never post publicly your
+address, phone number, driv-
+er's licence number, Aadhaar
+number, PAN card or student
+1D number
+
+> Only connect with people =
+
+you know and trust
+
+» Read privacy and security
+policies closely - know what
+you are getting into. Some
+major social networking sites
+actually say they will use or
+sell information about you in
+order to display advertising
+or other information they be-
+lieve might be useful to you
+
+Cyber bullying makes the
+victims feel extremely guilty
+
+technical help we can but incident that he stopped using
+‘once a video or a picture is social media and used to think
+uploaded, it is very difficult to _ that people are staring at him.
+take it back. So it’s important
+that the victim iscounselled  » What should people do to
+in a proper way to deal with avoid being dragged into such
+the situation. crimes?
+‘One should always stick to
+® How does cyber bullying basic instinct and common
+‘deal witha number of cases affect the victims? sense to avoid such things. If
+ona day today basis through ~— The impact of cyber bullying _-you feel that someone seems
+social media, over mails or and sextortion onthe victims suspicious, do not talk to that
+calls. Most of the victims, isso severe that they feel ex- person. Even if you fall prey to
+who approach me, come with tremely guilty. We have to put —_ sextortion or cyber bullying,
+extreme suicidal thoughts.!_——themon medications as the remember that it's not the
+first make sure that they are trauma is deep and painful.in end of the world and you can
+safe and then speak about the one of the cases, the victim be saved by right kind of tech-
+issue. We provide whatever was so paranoid after the nical and psychological help.
+ten people have come to me Shikharhavebeen recorded in than 50% women online have
+with such cases as they donot — therecent past reported some or the other :
+want toapproach police Sixof ‘The scammers also threa- formof cyber abuse."“It can be
+them were men,” said Ritesh ten to share the video of the anything starting from stal
+
+Bhatia cyber expert
+
+Bhatia said that the crime
+‘sextortion’ can be divided into
+thrve types — one which is done
+for physical relations, second is
+asking for more such videos
+and third is extorting money
+using the videos or images
+ailable. According to Bhatia,
+many cases similar to that of
+
+Sexual act with relatives or fri
+ends if the ransom is delayed.
+Expertshelping victims de-
+al with such cases claim that
+such accused are part of sop-
+histicated and — organised
+gangs. While no police records
+areavailableon the increase in
+such cases in cyber space, cy-
+ber experts claimed that more
+
+king, harassment, sharing ob-
+Scene content etc,” said Shaik
+Javeed Ahmed, cyber expert
+Meanwhile, ingh, the
+story is far fromover Weeks af-
+ter the incident, he continues
+to live in fear. “He has deleted
+his Facebook account and is
+completely broken,” said the
+psychologist dealing with him.
+
+S USED BY FRAUDSTERS
+
+> Say they are calling from
+thebankto reactivate acredit
+card or debit and obtaining
+vital information
+
+in the name of various private
+3 | companies
+
+> Use the offer of a loan to
+obtain vital data to hack
+account and misuse credit or
+debit cards
+
+HOW THE MONEY
+1S REDEEMED
+
+The victim's card or
+informationis used to make
+purchases on fake shopping
+websites, which deposits the
+money into an account or
+e-walkt linked to the site. The
+‘money is then transferred to
+the account of someone who
+needs to show income in
+
+basinessinretum for cash
+
+> Money is sometimes
+directly transferred into the
+accounts of people who have
+been hired on commission
+
+us “Most of the financial
+cybercrimes executed without
+getting the victim to
+divulge their OTP
+are done using
+the chip inthe
+card using acard
+swiping machine.
+Once the victim's card
+
+is swiped, the vital information on
+the chip is obtained and fake cards
+are made using this information.
+
+The involvement of some bank
+
+employees in providing customer
+
+data to scamsters cannot be
+ruled out,” said Bijoy Patel, a
+cyber crime expert.
+
+Senior cyber cell
+officers sad 80% of cyber crime
+
+cases are financial crimes. “About
+20% of them involve money being
+siphoning off without even obtaining
+
+OTPs. Some 20% relate to fake
+
+Profiles being put up on social media
+with vindictive intentions,” said a
+
+senior cyber cell official.
+
+cyber cell officer.
+
+Cyber coll officials said Jharkhand and Deli have become ae
+for such gangs. We are hunting for one kingpin, Tiku Mandal, who
+runs such rackets from Jharkhand and Samir Khan of Delhi, said a
+
+HOW TO STAY SAFE
+
+> Don't provide bank, credit or debit
+1 | card details over the phone to people
+~ | who may say they are bank officials
+> Be caution about using debit or
+credit cards at shady places
+
+> Never divulge the three digit CVV
+number of a card or the OTP sent to
+
+Many B’lureans lose cash
+to sim card swap fraud
+
+Bank Insiders
+Part Of Ploy:
+Investigators
+
+Petiee Petertimesgroup.com
+
+Alert: Beware of fraudulent calls
+‘asking you to do SIM Swap by
+‘sending an SMS"SIM <20 digit
+umber> to 121" without having a
+physical SIM. This may lead to fraud/
+misuse of your mobile nunber,
+
+Bengaluru: If you are using
+acellphone number witha3G
+
+one number witha Fraudster impersonates the
+m card and your online | %amartt antec seer secten
+banking account is linked to [and from outlet or online
+
+it, you could be the next vie-
+tim of a thriving ‘sim card
+swap fraud’. At least 30 Ben
+galureans have reportedly
+
+fallen prey to scamsters, 1os- _|Sim switch
+
+ing huge sums of money _ |@ Sends20-digit number (printed
+
+since mid-2016. ‘on new 4G sim), urges the victim
+to send it to the service provider's
+
+THE TRAP
+
+Poses as executive of mobile
+service provider, calls the
+Vietim offering instant 36 to 4G
+
+helpline to initiate the switch
+
+WORD OF CAUTION:
+An sms alert
+circulated among
+
+alerting them to
+be wary of the
+
+\ sim swap fraud
+
+4G sim gets activated with
+the victim's number
+
+Fraudster initiates online
+purchases and money
+transfers from victim's bank
+account or card after receiving
+
+OTPs on new sim
+
+For insurance executive
+Aroop Ghosh (39) from Dom-
+Tur, the ordeal began when he
+attended a phone call at his
+lunch table in mid-February
+“The male caller claimed he
+wascallingfromamobileser-
+vice provider and confirmed
+rth me if I was still using a
+im. He told me that there
+is an offer for easy swapping
+to4Gforbetter internet speed
+andsentmeaz>digitnumber
+
+fter disconnecting
+thecal "hesaid
+
+An ignorant Ghosh took
+the bait by texting the 20-<igit
+number to the mobile service
+provider's helpline and select-
+ed option 1 to confirm the 4G
+swap as advised by the con-
+man. “Within a few seconds
+my sim card got deactivated
+and it remained so,”
+Ghosh. Thefollowing:
+tronics good worth ov
+lakh were purchased online
+usinghis HDFCbank account.
+According to an investi-
+
+gating officer with the CID's
+cybercrime unit, the modus
+operandi isthus: Theculprits
+obtain a new 4G sim for the
+victim's cellphone number
+by either impersonating him
+atanoutlet of theservicepro-
+vider or online, using the 4G
+sim swap page on the service
+provider's
+sim is then
+givenaddress within aday.
+“The culprits then call the
+victim claiming to be execu-
+
+vebsite. The new
+jelivered to the
+
+tives from the service provid-
+er and send the 20<igit num-
+ber printed on the new 4G sim
+card via SMS and convince
+him or her to activate it. Once
+the3G simon the victim's cell-
+phone becomes inactive, the
+4G one on the fraudsters’ cell-
+phone becomes active. The
+fraudsters then use it to re-
+ceive OTPs,” the officer added.
+
+Investigators suspect the
+scamsters must be obtaining
+victims’ confidential bank
+account or card details, in-
+cluding cellphone details,
+from bank insiders. “They
+try every number pertaining
+to the accounts and some 3G
+sim card users fall for it,” the
+officer added.
+
+Over 30 victims of the sim
+swap fraud have approached
+cybercrime police stations of
+
+state CID and Bengaluru city
+police (BCP) since mid-2016.
+
+Some like Manish Raj, a
+city-based BPO employee,
+who are tech aware have also
+fallen prey to the fraud. “I
+didn’t receive a call but only
+an internet-generated SMS
+with the 20digit number
+from the fraudster, which I
+carelessly activated and lost
+Rs 30,000 from my ICICI ac-
+count,” recalled Raj.
+
+(Names of victims have
+been changed on request).
 
 ## Page 66
 
@@ -2228,4 +3449,23 @@ devastating losses for many organisations.
 
 ## Page 80
 
-Best of Luck!THANK YOU
+Is
+
+|
+
+i |
+
+pes
+
+uw
+1S)
+5
+4
+ra
+o)
+_—
+7)
+oO
+-Q
+
+THANK YOU

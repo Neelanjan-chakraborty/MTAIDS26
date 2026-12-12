@@ -8,8 +8,8 @@ section: "syllabus"
 github_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/blob/main/Syllabus%20-%20MTech%20AIDS.pdf"
 raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Syllabus%20-%20MTech%20AIDS.pdf"
 pages: 84
-chars: 150767
-extraction: "pdf-text"
+chars: 150925
+extraction: "pdf-text+ocr"
 ---
 
 # Syllabus › Syllabus - MTech AIDS
@@ -3609,4 +3609,12 @@ present and defend the project before a technical panel.
 
 ## Page 84
 
-84 | P a g e
+National Forensic
+Sciences University
+
+Knowledge | Wisdom | Fulfilment
+
+An Institution of National Importance
+Xm, (Ministry of Home Affairs, Government of India)
+
+84|Page

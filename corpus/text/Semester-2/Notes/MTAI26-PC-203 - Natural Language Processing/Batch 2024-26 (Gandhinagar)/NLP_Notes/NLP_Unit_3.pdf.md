@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-2/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-2/Notes/MTAI26-PC-203%20-%20Natural%20Language%20Processing/Batch%202024-26%20%28Gandhinagar%29/NLP_Notes/NLP_Unit_3.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-203/"
 pages: 67
-chars: 80143
-extraction: "pdf-text"
+chars: 81235
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 2 › MTAI26-PC-203 Natural Language Processing › Notes › Batch 2024-26 Gandhinagar › NLP_Unit_3
@@ -1043,13 +1043,64 @@ structure.                                        input.                        
 
 CKY Parsing Algorithm
 
+Example: Parsing a Simple Sentence
+We have the following context-free grammar (CFG) in Chomsky Normal Form (CNF):
+S— NPVP
+NP — Det N
+VP—V NP
+Det — ”the”
+N — ”cat” | dog”
+
+V — ”chased” |” saw”
+
 ## Page 48
 
 CKY Parsing Algorithm
 
+Input Sentence
+
+Let's parse the sentence:
+
+"the cat chased the dog"
+
+Step 1: Construct the CYK Table
+
+We create a triangular table for the sentence:
+
+Word the cat chased the
+1 Det N Vv Det
+2 NP - vP NP
+3 - S - S
+4 - - S -
+
 ## Page 49
 
 CKY Parsing Algorithm
+
+Step 2: Fill the Table
+3. For length 3
+1. For individual words (Length = 1)
+
+° “the” > Det * "cat chased the” > (no valid production)
+
+° "cat" +N e “chased the dog" — VP (since VP + V NP)
+
+e "chased" — V
+
+4. For length 4
+
+e "the" — Det ; ;
+* "the cat chased” — (no valid production)
+e "dog" —N
+2. For length 2 (Pairs of words) * "cat chased the dog" - S (since. § + NP VP)
+e “the cat" > NP (since NP — Det N) 5. For full sentence (length 5)
+
+e "chased the" — (no valid production)
+
+* "the cat chased the dog" = S (since $ + NP VP)
+e "the dog" > NP
+
+e “cat chased" — (no valid production) Since $ appears in the top-right cell, the sentence is valid according to the grammar.
 
 ## Page 50
 

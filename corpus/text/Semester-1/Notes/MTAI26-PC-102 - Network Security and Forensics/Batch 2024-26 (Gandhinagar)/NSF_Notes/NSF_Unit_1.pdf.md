@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-PC-102%20-%20Network%20Security%20and%20Forensics/Batch%202024-26%20%28Gandhinagar%29/NSF_Notes/NSF_Unit_1.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-102/"
 pages: 137
-chars: 61264
-extraction: "pdf-text"
+chars: 67647
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-PC-102 Network Security and Forensics › Notes › Batch 2024-26 Gandhinagar › NSF_Unit_1
@@ -50,7 +50,12 @@ MAC flooding, DoS and DDoS.
 
 ## Page 3
 
-3
+NETWORK
+
+SECURITY
+ESSENTIALS
+
+WILLIAM STALLINGS
 
 ## Page 4
 
@@ -91,16 +96,79 @@ telecommunication or computing system.
 
 ## Page 7
 
-_(no text on this page)_
+OSI Model
+
+Application
+
+Presentation '— Presentation Layer
+
+Session
+
+Transport Transport Layer
+
+Network Layer Network
+
+Data Link J Data Link Layer
+
+Physical Layer — tin
 
 ## Page 8
+
+Sender
+
+Receiver
 
 OSI
 MODEL
 
+Application Layer
+
+Presentation Layer
+
+Session Layer
+
+Transport Layer
+
+Network Layer
+
+Data Link Layer
+
+Physical Layer
+
+Software
+Layers
+
+—> _~~Heart of OS!
+
+Hardware
+Layers
+
 ## Page 9
 
 OSI LAYERS
+
+OSI Model
+
+Data unit Layer Function
+7.Application Network process to application
+; Data representation, encryption
+Data 6. Presentation P ; yP
+Host OO and decryption
+layers 5. Session Interhost communication
+
+End-to-end connections and
+
+Segments 4. |ransport reliability, Flow control
+
+Path determination and |ogica!
+
+Packet 3. Network
+Oo addressing
+Media Frame 2. Data Link Physical addressing
+layers
+Bit |. Physical Media, signal and binary
+
+transmission
 
 ## Page 10
 
@@ -525,9 +593,32 @@ layer
 
 OSI VS TCP IP MODEL
 
+OSI MODEL vs TCP/IP MODEL
+
+a — —
+; | anc bo
+ita To =
+Network 5
+a
+__ 7
+| Paes
+A Fi
+
+rrr |e |
+
 ## Page 33
 
 OSI Vs TCP/IP
+
+OSI Layers TCP/IP Layers TCP/IP Protocols
+Application Layer
+Presentation Layer| | Application Layer HTTP FIP Telnet SMTP ONS
+Session Layer
+Transport Layer Transport Layer TCP UDP
+Network Layer Network Layer IP
+Data Link La j
+ata Link Layer sar Interface Ethernet Token Ring Other Link-Layer
+Physical Layer yer Protocols
 
 ## Page 34
 
@@ -536,6 +627,20 @@ RELATIONSHIP BETWEEN THE OSI MODEL AND THE TCP/IP MODEL
 ## Page 35
 
 Basics of TCP/IP Network Packet
+
+vevel 2 Level’ S Level 4 Level 5-7
+HTTP
+| Tcp |FTP
+Packet» | MAC | IP | ypp  |DHCP
+; a 4 DNS
+y =
+if / ] i
+os z ri
+rad ff / /
+Contains Pi
+the Physical Contains the
+(MAC) Logical IP Contains the ata
+addresses addresses Port Numbers
 
 ## Page 36
 
@@ -585,6 +690,31 @@ Security Trends
 
 ## Page 40
 
+Scarcity of - Artificial
+Resources Intelligence
+
+Global
+
+Hacking
+Events
+
+autonomous
+vehicles
+Security in the
+
+Data Privacy Cloud
+
+Laws
+Internet of
+Targeted :
+ransomware Things
+New
+Attacks on Generation
+the Supply Mobile
+Chain Attacks on Network
+
+mobile devices
+
 40
 
 ## Page 41
@@ -596,6 +726,28 @@ information/computing services
 41
 
 ## Page 42
+
+CONFIDENTIALITY
+
+The protection of sensitive
+information from being
+accessed or disclosed by
+unauthorized individuals.
+
+I fEURIT 7
+
+AVAILABILITY
+
+The assurance of timely —
+and reliable access to
+data and systems by
+
+authorized users.
+
+The protection of data
+from unauthorized
+modification or
+destruction.
 
 42
 
@@ -617,6 +769,16 @@ of the data
 43
 
 ## Page 44
+
+OSI Security
+Architecture
+
+Security Attack
+
+Security
+Mechanism
+
+Security Service
 
 44
 
@@ -651,6 +813,13 @@ Security Attacks
 46
 
 ## Page 47
+
+Passive Threats Active Threats
+
+Release of Traffic Masquerade Replay Modification of Denial of
+message contents analysis message contents service
+
+Figure 1.2 Active and Passive Security Threats
 
 47
 
@@ -1051,6 +1220,20 @@ topology.
 
 ## Page 72
 
+How can routers get compromised?
+
+1 Firmware vulnerabilities
+
+2 Credential hacking
+
+3 Abuse of device
+misconfiguration
+
+Vulnerabilities of outdated
+technologies
+
+Insider threats
+
 72
 
 ## Page 73
@@ -1096,7 +1279,16 @@ and/or a single computer.
 
 ## Page 75
 
-_(no text on this page)_
+FIREWALL
+
+NF
+
+: Private \ / All
+~ Network | / Traffic Out
+
+Vanes
+Traffic filtered
+coming in
 
 ## Page 76
 
@@ -1211,7 +1403,9 @@ it can decide if an arriving packet is related to a previous outgoing packet.
 
 ## Page 82
 
-_(no text on this page)_
+WWW" WW Ws
+ACL RULES STATE
+TABLES
 
 ## Page 83
 
@@ -1349,11 +1543,109 @@ performance, the IPS takes action to handle the situation.
 
 ## Page 91
 
-_(no text on this page)_
+IPS
+
+Intrusion Prevention System
+
+Company Systems 15 ==
+4 ‘mirror port —?
+os ~ (aem on switch
+| 7, ;
+- Switch
+
+With mirrar port for IPS
+
+Router
+to
+Internet
+
+Firewall
+
+Company Employees
 
 ## Page 92
 
-92
+PARAMETER FIREWALL IPS IDS
+Abbreviation for - Intrusion Prevention System Intrusion Detection System
+Firewallis a network security IPS is a device that inspects ern ce
+= device that filters incomingand traffic, detects it, classifies and ¥ PP a
+| Philosophy | that monitors a traffic for malicious
+
+outgoing network traffic based
+
+jon predetermined rules
+
+then proactively stops malicious
+traffic from attack.
+
+activity or policy violations and
+sends alert on detection.
+
+| Principle of working
+
+Filters traffic based on IP
+|address and port numbers
+
+inspects real time traffic and
+looks for traffic patterns or
+signatures of attack and then
+prevents the attackson
+detection
+
+Detects real time traffic and looks
+for traffic patterns or signatures of
+attack and them generates alerts
+
+Configuration mode
+
+a
+
+Placement
+
+Layer 3 mode or transparent
+|/mode
+
+|Inline at the Perimeter of
+Network
+
+Inline mode , generally beingin
+layer 2
+
+Inline generally after Firewall
+
+Inline or as end host (via span) for
+monitoring and detection
+Non-inlinethrough port span (or
+via tap)
+
+Traffic patterns
+
+Not analyzed
+
+Analyzed
+
+Analyzed
+
+Placement wrt each
+
+Should be 1* Line of defense
+
+| Should be placed after the
+
+Should be placed after firewall
+
+other Firewall device in network
+Action on
+| . .
+anaeihicebsa atte. \Gisetia were siding the traffic on Alerts/alarms on detection of
+. Detection of anomaly anomaly
+detection
+e Anomaly based detection : ie alia
+¢ Stateful packet filtering e Signature detection a ma davattecks
+Related terminologies ¢ permits and blockstrafficby|« Zero day attacks . cries
+port/protocol rules e Blocking the attack se en 8
+
+https://ipwithease.com
 
 ## Page 93
 
@@ -1377,7 +1669,15 @@ server.
 
 ## Page 94
 
-_(no text on this page)_
+DNS RESOLVER ROOT SERVER TLD SERVER
+(if not in cache) LOOKUP LOOKUP
+
+q
+
+c
+
+ANSWER THAT EXAMPLE.COM
+15 AT 203,0.113,113
 
 ## Page 95
 
@@ -1402,7 +1702,16 @@ configuration information for user computer.
 
 ## Page 96
 
-_(no text on this page)_
+DHCP server
+
+DHCP discover
+
+DHCP offer
+
+DHCP request
+
+DHCP
+acknowledgement
 
 ## Page 97
 
@@ -1456,7 +1765,24 @@ inaccessible.
 
 ## Page 100
 
-_(no text on this page)_
+Web Web Web
+Client Proxy Server
+
+Ss
+yy f Connection #1:
+
+Client opens
+connection, Proxy
+intercepts it and
+impersonates Server
+
+Connection #2:
+Proxy opens
+connection to Server,
+forwards Server's
+responses back to
+Client through
+Connection #1
 
 ## Page 101
 
@@ -1571,11 +1897,62 @@ methods of direct notification.
 
 ## Page 109
 
+hay Log Collection
+QQ Log Analysis
+
+2 Event Correlation
+fB 0g Forensics
+
+¥ tT Compliance
+
+@ Application Log Monitoring
+
+JOM Object Access Auditing
+
 FEATURES OF SIEM
+
+$ Real-time Alerting
+ss User Activity Monitoring
+© Dashboards
+
+B Reporting
+
+GX File Integrity Monitoring
+
+é sar & Device Log
+onitoring
+
+@ Log Retention
 
 ## Page 110
 
 SIEM PROCESS FLOW
+
+Extract
+intelligent Add Value |
+Information
+
+SIEM PROCESS
+
+STEP 1
+
+Collect data from various sources
+;, domain controllers and more)
+
+STEP 2
+
+Normalize and aggregate collected data
+
+STEP 3
+
+Analyze the data to discover and detect threats
+
+STEP 4
+
+Pinpoint security breaches and enable
+organizations to investigate alerts
+
+Nvaronis
 
 ## Page 111
 
@@ -1599,7 +1976,24 @@ that combine individual data events into meaningful security issues.
 
 ## Page 112
 
-112
+SIEM CAPABLITIES
+
+Threat detection | - Basic security monitoring
+
+Investigation | - Advanced threat detection
+
+Time to respond | - Forensics & incident response
+- Log collection
+
+- Normalization
+
+« Security incident detection
+
+1 5 « Notifications and alerts
+
+- Threat response workflow
+
+NW varonis
 
 ## Page 113
 
@@ -1645,7 +2039,7 @@ to events).
 
 ## Page 115
 
-_(no text on this page)_
+caiatataietetetatatatete phatehatebetabebeteia aietebetabetetetaten |
 
 ## Page 116
 
@@ -1868,9 +2262,36 @@ Response containing its MAC Address to the sender.
 
 ARP REQUEST
 
+mm ARP Request
+
+: gi —_ ©) ©
+
+IP Address: 10.0.25 Pamee
+MAC Addr: 08:54:00:2e:35:ff
+
 ## Page 130
 
 ARP RESPONSE
+
+ARP Response
+Revire A ~ -
+— \
+~ \ ow ©
+_— pot \ IP Address: 10.0.2.4
+_— > MAC Addr: 53:54-00:12:35:00
+C 08 _— Reuter
+\ -
+
+IP Address: 10.0.2.15
+MC Addr: 1:1:54:00:22:35:00
+
+creel ™
+Device B IP Address: 10.0.2.6
+
+Device MAC Adele: O0:11:22-33:44:55
+
+IP Address: 10,0.2.5
+MAC Addr: 08:54:00:20-35:f
 
 ## Page 131
 
@@ -1891,9 +2312,30 @@ intercept, modify, and drop the incoming messages.
 
 NORMAL NETWORK
 
+Normal Network
+
+a
+
+i
+yl
+
 ## Page 133
 
 ARP SPOOFING
+
+ARP Spoofing
+
+|
+
+=
+
+=
+
+@ ©
+| |
+Access
+
+Point
 
 ## Page 134
 

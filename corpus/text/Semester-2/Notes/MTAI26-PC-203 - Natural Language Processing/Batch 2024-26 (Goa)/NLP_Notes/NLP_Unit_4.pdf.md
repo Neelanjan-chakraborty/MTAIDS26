@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-2/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-2/Notes/MTAI26-PC-203%20-%20Natural%20Language%20Processing/Batch%202024-26%20%28Goa%29/NLP_Notes/NLP_Unit_4.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-203/"
 pages: 54
-chars: 25821
-extraction: "pdf-text"
+chars: 26754
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 2 › MTAI26-PC-203 Natural Language Processing › Notes › Batch 2024-26 Goa › NLP_Unit_4
@@ -143,11 +143,49 @@ P(x) is true."
 
 ## Page 11
 
-_(no text on this page)_
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+"All humans are mortal.” - Vz(Human(2) — Mortal(x)) x: human
+"Some students are brilliant." - Ja(Student(x) A Brilliant(a)) «a: student
+"No dogs can fly." - Va(Dog(ax) + ~CanF ly(z)) x: dog
+
+“If a person is a parent, then they have a child.” - Vz(Parent(x)
+4y(Child(y, 2))) x: parent, y: child
+
+"There is a cat that is black." - da(Cat(x) \ Black()) 2: cat
+
+"Every student loves some book." - Va(Student(x) — Jy(Book(y) A
+Loves(x, y))) x: student, y: book
+
+"Someone likes everyone.” - da(Vy(Person(y) — Likes(z, y))) 2:
+
+someone, Y: person
+
+"If an animal is a bird, then it can fly." - Vz(Bird(a) — CanFly(zx)) a: bird
 
 ## Page 12
 
-_(no text on this page)_
+9. “There exists a unique number that is even.” - Jr(Even(x) A
+
+Vy(Even(y) > x = y)) x: number, y: number
+
+10. "For every number, there is a greater number." - Va(Number(2) —
+
+dy(Number(y) \ Greater(y, x))) x: number, y: number
 
 ## Page 13
 
@@ -633,7 +671,25 @@ S2.
 
 ## Page 42
 
+—
+8
+Mm
+mM
+“SS
+Forward
+
 Situations
+
+~—
+
+g
+
+yp
+
+rm]
+
+“J
+Turn (Right)
 
 ## Page 43
 

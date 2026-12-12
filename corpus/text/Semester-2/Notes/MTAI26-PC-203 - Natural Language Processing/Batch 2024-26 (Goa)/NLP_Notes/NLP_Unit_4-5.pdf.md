@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-2/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-2/Notes/MTAI26-PC-203%20-%20Natural%20Language%20Processing/Batch%202024-26%20%28Goa%29/NLP_Notes/NLP_Unit_4-5.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-203/"
 pages: 59
-chars: 23613
-extraction: "pdf-text"
+chars: 25066
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 2 › MTAI26-PC-203 Natural Language Processing › Notes › Batch 2024-26 Goa › NLP_Unit_4-5
@@ -107,11 +107,46 @@ Disambiguation Process:
 
 ## Page 7
 
-_(no text on this page)_
+The Simplified Lesk algorithm
+
+Let’s disambiguate “bank” in this sentence:
+
+The bank can guarantee deposits will eventually cover future tuition costs
+because it invests in adjustable-rate mortgage securities.
+
+given the following two WordNet senses:
+
+bank! — Gloss: a financial institution that accepts deposits and channels the
+money into lending activities
+Examples: “he cashed a check at the bank”, “that bank holds the mortgage
+on my home”
+bank* — Gloss: sloping land (especially the slope beside a body of water)
+Examples: “they pulled the canoe up on the bank”, “he sat on the bank of
+
+the river and watched the currents”
 
 ## Page 8
 
-_(no text on this page)_
+The Simplified Lesk algorithm
+
+Choose sense with most word overlap between gloss and context
+(not counting function words)
+
+The bank can guaranteeldeposits Will eventually cover future
+
+tuition costs because it invests in adjustable-rate
+
+securities.
+bank! — Gloss: a financial institution that accepts{ deposits) and channels the
+
+money into lending activities
+Examples: — “he cashed a check at the bank”, “that bank holds the
+
+on my home”
+bank — Gloss: sloping land (especially the slope beside a body of water)
+Examples: “they pulled the canoe up on the bank”, “he sat on the bank of
+
+the river and watched the currents”
 
 ## Page 9
 
@@ -453,7 +488,22 @@ wood or glass or metal surface
 
 ## Page 34
 
-Summary: thesaurus-‐based similarity
+Summary: thesaurus--based similarity
+I
+pathlen(c,,c;)
+
+SIM resnik (C1 C2) = —log P(LCS(c,,€; ))
+
+resnik
+
+2 log P(LCS(c,,c5 ))
+log P(c,)+ log P(c, )
+
+SIM jin (C) C2) =
+
+SIM jr oct (C1>C9) = » overlap(gloss(r(c, )), gloss(q(c, )))
+
+r,qERELs
 
 ## Page 35
 

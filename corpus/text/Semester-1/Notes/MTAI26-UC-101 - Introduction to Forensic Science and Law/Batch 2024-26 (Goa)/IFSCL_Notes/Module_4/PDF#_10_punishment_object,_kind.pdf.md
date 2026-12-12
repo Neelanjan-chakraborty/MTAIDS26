@@ -16,15 +16,23 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-UC-101%20-%20Introduction%20to%20Forensic%20Science%20and%20Law/Batch%202024-26%20%28Goa%29/IFSCL_Notes/Module_4/PDF%23_10_punishment_object%2C_kind.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
 pages: 18
-chars: 39467
-extraction: "pdf-text"
+chars: 39636
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-UC-101 Introduction to Forensic Science and Law › Notes › Batch 2024-26 Goa › PDF#_10_punishment_object,_kind
 
 ## Page 1
 
-_(no text on this page)_
+é Jathshala | ed
+Toke a
+
+A Gateway to all Post Graduate Courses An MHRD Project under its National Mission on Education through ICT (NME-ICT)
+
+Subject:
+
+Paper :
+Module :
 
 ## Page 2
 

@@ -17,8 +17,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Practicals/MTAI26-PC-102L%20-%20Network%20Security%20and%20Forensics%20Laboratory/Batch%202024-26%20%28Goa%29/NSF_Lab_8_Saloni_Rangari.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-102/"
 pages: 5
-chars: 3325
-extraction: "pdf-text"
+chars: 3762
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-PC-102 Network Security and Forensics › Practicals › Batch 2024-26 Goa › NSF_Lab_8_Saloni_Rangari
@@ -114,7 +114,31 @@ print(file.read())
 
 ## Page 3
 
-Output:
+1_Deffie_Hellman
+
+C:\Users\ROG\miniconda3\python.exe C:\Users\ROG\PycharmProjects\NSF\Lab_8_Code_Saloni_Rangari\1_Deffie_Hellman.py
+Diffie-Hellman key exchange completed successfully.
+
+Input from input.txt:
+Prime number (p): 23
+Generator (g): 5
+
+>
+@
+g
+
+A's private key (a_private):
+
+B's private key (b_private):
+
+Output saved to output.txt:
+A's Public Key: 8
+
+B's Public Key: 19
+
+Shared Key: 2
+
+a © a)
 
 ## Page 4
 
@@ -147,4 +171,6 @@ print(e)
 
 ## Page 5
 
-Output:
+2_Multiplicative_Inverse
+
+2_Multiplicative_Inverse

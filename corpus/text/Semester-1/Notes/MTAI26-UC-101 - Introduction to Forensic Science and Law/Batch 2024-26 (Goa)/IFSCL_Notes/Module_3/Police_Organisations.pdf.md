@@ -16,15 +16,15 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-UC-101%20-%20Introduction%20to%20Forensic%20Science%20and%20Law/Batch%202024-26%20%28Goa%29/IFSCL_Notes/Module_3/Police_Organisations.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
 pages: 60
-chars: 203616
-extraction: "pdf-text"
+chars: 203644
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-UC-101 Introduction to Forensic Science and Law › Notes › Batch 2024-26 Goa › Police_Organisations
 
 ## Page 1
 
-_(no text on this page)_
+Police Organisation in India
 
 ## Page 2
 

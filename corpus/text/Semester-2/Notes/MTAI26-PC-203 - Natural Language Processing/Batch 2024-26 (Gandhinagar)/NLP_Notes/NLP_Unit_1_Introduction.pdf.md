@@ -16,17 +16,26 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-2/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-2/Notes/MTAI26-PC-203%20-%20Natural%20Language%20Processing/Batch%202024-26%20%28Gandhinagar%29/NLP_Notes/NLP_Unit_1_Introduction.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-203/"
 pages: 32
-chars: 6236
-extraction: "pdf-text"
+chars: 9212
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 2 › MTAI26-PC-203 Natural Language Processing › Notes › Batch 2024-26 Gandhinagar › NLP_Unit_1_Introduction
 
 ## Page 1
 
-voodoo
+NEW YORK NEWS
+Articles Sov you
 
- 1
+=< a
+
+Natural Language Processing
+
+fo | \
+
+—
+
+@) :
 
 ## Page 2
 
@@ -139,21 +148,111 @@ Pipeline for NLP
 
 ## Page 9
 
-voodoo
+Sentence Segmentation
 
- 9
+Hello world. This blog post is about
+sentence segmentation. It is not always
+easy to determine the end of a sentence.
+One difficulty of segmentation is periods
+that do not mark the end of a sentence.
+An ex. is abbreviations.
+
++ Hello world.
+
+* This blog post is about sentence segmentation.
+
+- Itis not always easy to determine the end of a sentence.
+
++ One difficulty of segmentation is periods that do not mark the end of a sentence.
+- An ex. is abbreviations.
 
 ## Page 10
 
-voodoo
+«<
 
- 10
+the”,
+
+se
+
+Text
+“The cat sat on the
+
++
+
+Tokens
+
+ee
+
+eat*.,
+
+VVhite Space Tokenization
+
+san, “On. “ee; ae S's ee
+
+mat.”
+
+«
+
+Dictionary based Tokenization
+
+Rule based Tokenization
+
+Penn Tree Tokenization
+
+Moses Tokenizer
+
+Byte Pair Encoding
+
+{ VVord Piece Encoding
+
+Subword Tokenization +
+\~
+
+Sentence Piece Encoding
+
+\
+\
+
+Unigram language model
+
+>>
 
 ## Page 11
 
 voodoo
 
- 11
+Preposition
+
+A preposition combines
+with Ga noun or pronoun
+
+to form a phrase that tells
+something about another
+word in a sentence.
+
+from to until
+over with ofter
+
+brave ao
+
+adjective Tels. what kind,
+how many, or which one-
+
+How
+Many
+
+Which
+this
+
+Emtexzr jection
+
+An antessec hc
+
+strong ing or emotion.
+An interjection can be a
+single word or a phrase.
+
+roesflcawe.
 
 ## Page 12
 
@@ -173,9 +272,7 @@ voodoo                      Rules in English
 
 ## Page 14
 
-voodoo
-
- 14
+ARTICLE NOUN PREPOSITIONAL PHRASE
 
 ## Page 15
 
@@ -204,13 +301,25 @@ Conference Resolution
 
 ## Page 16
 
-_(no text on this page)_
+4 iter 348K in disk 240K avaliable
+
+——
+
+This works particularly wel item sate: is
+where iain are linked aT one — a
+in meaningful , providing all
+the endian you need to craft
 
 ## Page 17
 
-voodoo
+“fates cof
+> “An,
 
- 17
+sontain bx
+
+©
+SS Ee
+o
 
 ## Page 18
 
@@ -225,7 +334,26 @@ Generation
 
 voodoo
 
- 19
+We were driving on a dirt road up a hill when a motorcycle suddenly hit us.
+The rider was hit with the motorcycle and the rider did not have what would
+have been considered fatal injuries or serious damage to his body. The
+doctor told the man to let go of the bike. He had taken off his helmet and
+the doctor said that that is when he was supposed to be stopped. The
+doctor said that what had happened was not right and he was told that the
+rider must have suffered serious injuries to his head, back and arms. The
+doctor went on and told the man that you couldn't go on to the street. He
+= had to get out of your car to get out of the truck. He pulled out a knife and
+stabbed in the side of his head. He had to crawl back out of the truck and
+get out of there. The doctor asked for him to put his hand up to his head,
+but said no. The man said that he was going to a church or a church and
+the doctor put on his headband. He said that the helmet was already
+attached and he was going to be out there with the knife and knife. The
+doctor then went into the car and stopped him. The doctor said that he had
+to put a piece of cardboard on top of the knife just to get it out and he was
+going to be put into the van. The man said that, at first, he thought that he
+woul...
+
+19
 
 ## Page 20
 
@@ -271,9 +399,23 @@ at 2 pm, and costs $560 …”
 
 ## Page 23
 
-voodoo
+RECTUITIMENT, BO
 
- 23
+TT] Hi! Thanks for getting in touch with us on our website. Please
+send us any question you may have and we will try to get back
+to you as quickly as we can.
+
+7 Hello
+
+>
+
+¢:
+
+rT] What is your good name?
+
+—_
+
+= Type something
 
 ## Page 24
 

@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-UC-101%20-%20Introduction%20to%20Forensic%20Science%20and%20Law/Batch%202024-26%20%28Goa%29/IFSCL_Notes/Module_3/Module_3_Updated.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
 pages: 72
-chars: 54175
-extraction: "pdf-text"
+chars: 62249
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-UC-101 Introduction to Forensic Science and Law › Notes › Batch 2024-26 Goa › Module_3_Updated
@@ -75,7 +75,50 @@ Mission:-
 
 ## Page 3
 
-_(no text on this page)_
+|
+
+SPECIAL DIREC
+
+. GENERAL / ADDITIONAL DIRECTOR GENERAL
+
+DIG (CBI-1)
+
+SP-1 & SP-2
+
+DIG (CBI-2)
+
+SP (Kolkata) SP-1 & SP-2
+
+SP-1 & SP-2
+
+DIG (Policy)
+
+AIG (Policy)
+
+IG (1&O)/NER
+
+DIG (1&0)
+
+DIG (Guwahati)
+
+SM (Mac) 5P-1 & SP-2
+
+DIG (Hyderabad)
+
+oo
+
+DIG (Mumbai)
+
+AIG
+(Adimn-1)
+
+DIG (TFFC)
+
+SP-1 & SP-2
+
+Ea Sissi
+
+Legal Division
 
 ## Page 4
 
@@ -479,17 +522,86 @@ to enhancing the skills and competency levels.
 
 ORGANISATIONAL SET UP
 
+DIRECTOR GENERAL
+
+IG/DIRECTOR
+(RES.)
+
+AD ADISP
+(LEGAL) (como
+
+G/DIRECTOR
+
+(TRAINING
+
+~ UNIT)
+
+DIG (TRG.)
+
+AD (SPL Janine
+UNIT) JAD (STAT
+
+oo ie AD (FOREIGN
+courses) | TRG COURS
+
+IG/DIR:
+ADM)
+
+DIG (TRG
+
+AD (ADM
+& PERS)
+
+AD
+RECTT)
+
+DIG (NPM)
+
+IG/DIRECTOR
+
+(NPM)
+
+DIG (NPM)
+
 ## Page 23
 
-_(no text on this page)_
+IG/DIRECTOR GIDIRECTOR
+(RES.}
+
+So EEE
+(RES.) DIG (C.A}
+
+“ADISP” | “ADISP™ AD ADI SP ADISF
+(RES) [eessowser (LEGAL) (comtencs (CA)
 
 ## Page 24
 
-_(no text on this page)_
+DIRECTOR GENERAL
+
+ADDL. DIRECTOR
+GENERAL
+
+IG/DIRECTOR
+(TRAINING)
+
+DIG (TRG DIG (TRG)
+
+AOU ANO’ | AD (FOREIGN | AD (PRE AD JHE DEI
+TRG TRG. COURS MATERIAL & POL
+COURSES) ; DEV) PLANNING }
 
 ## Page 25
 
-_(no text on this page)_
+IG/DIRECTOR .
+(ADM) IG/DIRECTOR
+
+(NPM)
+
+DIG (ADM) DIG (NPM) DIG (NPA
+
+AD (ADM AD
+& PERS) (ACCTT) AD
+: (RECTT)
 
 ## Page 26
 
@@ -819,7 +931,28 @@ justice delivery system.
 
 ## Page 42
 
-_(no text on this page)_
+ORGANISATION CHART
+
+¥
+
+DY. DIRECTOR-CUM-SCIENTIST SECTION OFFICER
+‘D’ - CFSL CFSL
+
+v
+
+ASSTT. DIRECTOR-CUM-
+SCIENTIST ‘C’- CFSL
+
+2
+
+SR. SCIENTIFIC OFFICER-
+a ‘B’-CFSL
+
+~
+
+on
+
+JSO/ACIO- CFSL |
 
 ## Page 43
 
@@ -845,7 +978,9 @@ MFSLs
 
 ## Page 44
 
-_(no text on this page)_
+Jurisdiction of CFSLS
+
+* Cases of State and UT also handled by CFSLs.
 
 ## Page 45
 
@@ -853,7 +988,81 @@ _(no text on this page)_
 
 ## Page 46
 
+*CFSL Guwahati *
+
+a) Assam
+
+b) Manipur
+
+c) Mizoram
+
+d) Meghalaya
+
+e) Sikkim
+
+f) Nagaland
+
+g) Arunachal Pradesh
+h) Tripura
+
+*CFSL Kolkata *
+
+a) Orissa
+
+b) Bihar
+
+c) Jharkhand
+
+d) West Bengal
+
+e) Andaman & Nicobar Islands
+
+*CFSL Pune *
+
+a) Maharashtra
+
+b) Gujarat
+
+c) Goa
+
+d) Daman & Diu
+
+e) Dadar & Nagar Haveli
+
 Jurisdictions of CFSLs
+
+CFSL Chandigarh*
+
+a) Jammu & Kashmir
+b) Punjab
+
+c) Himachal Pradesh
+d) Chandigarh (UT)
+e) Uttarakhand
+
+f) Delhi
+
+g) NCR & Haryana
+
+*CFSL Bhopal *
+
+a) Madhya Pradesh
+b) Uttar Pradesh
+
+c) Rajasthan
+
+d) Chhattisgarh
+
+*CFSL Hyderabad *
+a) Andhra Pradesh
+b) Tamil Nadu
+
+c) Kerala
+
+d) Lakshadweep
+e) Karnataka
+
+f) Puducherry
 
 ## Page 47
 
@@ -901,15 +1110,85 @@ _(no text on this page)_
 
 ## Page 52
 
-_(no text on this page)_
+It helps in reaching the crime scene at the earliest to assist the
+investigating officer (IOs) in identifying and collecting relevant
+forensic evidences from crime scene, victims and from suspects.
+
+¢ As it is equipped with modern amenities to undertake spot test in laboratory environment
+At the crime scene itself .
+
+¢ It has all the facilities to assist the |Os in carrying out the preliminary spot test and even in
+Packing the collected forensic evidence
+
+¢ It has also the facility to sketch and take photograph of the crime scene, both in still and
+Video modes .
+
+¢ It has all the latest forensic tools and kits along with the special multi-tunable light source
+Which has 8 different wavelengths, thereby enhancing the detection capabilities of latent
+Fingerprints, Body fluids, hairs and fibers, gunshot residues/Prints, Narcotic drugs, etc.
 
 ## Page 53
 
 They Carry:
 
+INVESTIGATING KIT
+¢ Spray making paint
+¢ Barrier and warning tape
+¢ Digital distance Measuring Device
+¢ Small battery operated UV light
+¢ Molded plastic evidence containers
+¢ Fire tins , set of forceps
+¢ Electric test master screw driver
+¢ Glass cuter, Wire cutter
+¢ File, Scalpel, Gloves,
+
+Semen Detection And Collection Kit :
+
+¢ Spot test card of acid phosphate test
+¢ Microscopic plane glass slides
+
+¢ Paper envelops
+
+¢ Evidence identification labels
+
+DNA sample collection kit :
+
+* Buccal swab with protector cover
+¢ EDTA vials
+
+¢ Urine vials
+
+¢ Paper bags
+
+* Syringes, etc.
+
 ## Page 54
 
-_(no text on this page)_
+Explosive Detection Kit :
+
+¢ TNT/PETN/RDX/NITRATE/Picric acid and its
+salt
+
+¢ TATP/HNTD
+
+* Chlorate/Bromate
+
+e¢ Urea Nitrate
+
+* Gun powder, Ammonium nitrate
+
+Latent fingerprint development kit
+
+Multi-Tunable Light Source Kit :
+
+Also include :
+
+¢ LED light source with inbuilt rechargeable battery
+
+¢ Eight different wavelength — UV, Blue, Violet, Cyan,
+Green, Gold, Red and White
+
+¢ UV safety and contrast spectacles, Filters, etc.
 
 ## Page 55
 
@@ -1056,6 +1335,30 @@ afterwards Mr. S.N. Sen was the first Indian to took over this place in 1949.
 
 Oraganisation setup of GEQD
 
+MINISTRY OF HOME AFFAIRS
+
+Vv
+DIRECTORATE OF FORENSIC SC SERVICES (DFSS)
+
+NY
+GEQD
+
+vw
+Dy. DIRECTOR
+
+Ww
+ASSISTANT GEQD
+
+Ww
+ACIO (DOCUMENTS)
+
+Vv
+ACIO -| (PHOTOGRAPHER)
+
+ASSISTANT PHOTOGRAPHER
+
+LAB ATTENDANT
+
 ## Page 63
 
 Objectives of GEQD
@@ -1176,13 +1479,91 @@ CBI: Introduction
 
 CBI: History
 
+e During the period of World War II, a Special Police Establishment (SPE) was constituted
+in 1941 in the Department of War of the British India to enquire into allegations of
+bribery and corruption in the war related procurements.
+
+e Later on it was formalized as an agency of the Government of India to investigate into
+allegations of corruption in various wings of the Government of India by enacting the
+Delhi Special Police Establishment (DSPE) Act, 1946.
+
+e CBI derives power to investigate from the Delhi Special Police Establishment Act,
+1946.
+
+e In 1963, the CBI was established by the Government of India with a view to investigate
+serious crimes related to defence of India, corruption in high places, serious fraud,
+cheating and embezzlement and social crime, particularly of hoarding, black-
+marketing and profiteering in essential commodities, having all-India and inter-state
+ramifications.
+
+e With the passage of time, CBI started investigations in conventional crimes like
+assassinations, kidnappings, hijackings, crimes committed by extremists, etc.
+
 ## Page 70
 
 CBI: Function Areas
 
+e Anti-Corruption Crimes - for investigation of cases under the Prevention of
+Corruption Act against Public officials and the employees of Central Government,
+Public Sector Undertakings, Corporations or Bodies owned or controlled by the
+Government of India.
+
+e Economic Crimes - for investigation of major financial scams and serious economic
+frauds, including crimes relating to Fake Indian Currency Notes, Bank Frauds and
+Cyber Crime, bank frauds, Import Export & Foreign Exchange violations, large-scale
+smuggling of narcotics, antiques, cultural property and smuggling of other contraband
+items etc.
+
+e Special Crimes - for investigation of serious and organized crime under the Indian
+Penal Code and other laws on the requests of State Governments or on the orders of
+the Supreme Court and High Courts - such as cases of terrorism, bomb blasts,
+kidnapping for ransom and crimes committed by the mafia/the underworld.
+
+e Suo Moto Cases - CBI can suo-moto take up investigation of offences only in the
+Union Territories.
+
+e The Central Government can authorize CBI to investigate a crime in a State but
+only with the consent of the concerned State Government.
+
+o The Supreme Court and High Courts, however, can order CBI to investigate a
+crime anywhere in the country without the consent of the State.
+
 ## Page 71
 
 CBI: Challenges
+
+The Supreme Court of India has criticised the CBI by calling it a "caged parrot speaking
+in its master's voice", due to excessive political interference in its functioning.
+
+It has often been used by the government of the day to cover up wrongdoing, keep
+coalition allies in line and political opponents at bay.
+
+It has been accused of enormous delays in concluding investigations - For example,
+the inertia in its probe against the high dignitaries in Jain hawala diaries case [of the
+1990s].
+
+Loss of Credibility: Improving the image of the agency is one of the biggest
+challenges till now as the agency has been criticised for its mismanagement of several
+cases involving prominent politicians and mishandling of several sensitive cases like
+Bofors scandal; Hawala scandal, Sant Singh Chatwal case, Bhopal gas tragedy, 2008
+Noida double murder case(Aarushi Talwar).
+
+Lack of Accountability: CBI is exempted from the provisions of the Right to
+Information Act, thus, lacking public accountability.
+
+Acute shortage of personnel: A major cause of the shortfall is the government's
+sheer mismanagement of CBI's workforce, through a system of inefficient, and
+inexplicably biased, recruitment policies - used to bring in favoured officers, possibly
+to the detriment of the organisation.
+
+Limited Powers: The powers and jurisdiction of members of the CBI for investigation
+are subject to the consent of the State Govt., thus limiting the extent of investigation
+by CBI.
+
+Restricted Access: Prior approval of Central Government to conduct inquiry or
+investigation on the employees of the Central Government, of the level of Joint
+Secretary and above is a big obstacle in combating corruption at higher levels of
+bureaucracy.
 
 ## Page 72
 

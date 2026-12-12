@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-2/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-2/Notes/MTAI26-PC-203%20-%20Natural%20Language%20Processing/Batch%202024-26%20%28Goa%29/NLP_LPW/NLP_Lab_Manual.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-203/"
 pages: 20
-chars: 20050
-extraction: "pdf-text"
+chars: 20289
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 2 › MTAI26-PC-203 Natural Language Processing › Notes › Batch 2024-26 Goa › NLP_Lab_Manual
@@ -483,12 +483,21 @@ NNS: 7
 
 ## Page 14
 
-CC: 3
+We Harry
+
+zie sararetitres fester freafereners
+
+MINISTRY OF . :
+HOME AFFAIRS (zeta Heca ast Bizet, Be Fisnera, aa AHR)
+National Forensic Sciences University
+(An Institution of National Importance under Ministry of Home Affairs,
+Government of India)
+CC:
 VBN: 1
 WRB: 1
-TO: 2
-VB: 2
-.: 1
+TO:
+
+VB:
 
 ## Page 15
 

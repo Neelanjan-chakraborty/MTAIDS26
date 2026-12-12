@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-UC-101%20-%20Introduction%20to%20Forensic%20Science%20and%20Law/Batch%202024-26%20%28Gandhinagar%29/IFSCL_Notes/Detailed_Notes/IFSCL_Unit_1_Intro%2C_History_%26_Scope.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
 pages: 54
-chars: 29808
-extraction: "pdf-text"
+chars: 32149
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-UC-101 Introduction to Forensic Science and Law › Notes › Batch 2024-26 Gandhinagar › IFSCL_Unit_1_Intro,_History_&_Scope
@@ -136,11 +136,129 @@ be admissible to prove identity through MO.
 
 ## Page 8
 
-_(no text on this page)_
+=
+Pn G2@ Rv aya ove
+MNNSTRY OF Digital India
+
+INFORMATION TECHNOLOGY “WER 9025 DOA STAY SAFE ONLINE Power To Empower Challenge
+
+works emt SHEET asa
+
+Spying - Modus Operandi
+
+spying to steal critical information by Social Engineering methods
+
+The spy gathers The spy creates a The spy establishes The spy exploits the Further they may use
+
+information about pretext or a fictional trust with the target target's emotions, this information to
+the target, such as story, to gain the by showing interest in to persuade them gain access to their
+their name, job title, target's trust by their hobbies, sharing to disclose sensitive accounts or devices,
+employer, etc.. pretending to bea personal information, information. or to manipulate or
+
+recruiter, customer or offering help. to exploit them.
+service provider, etc..
+
+In association with
+
+& on
+aq PYASA ss __ ~ foe a Se ea cag ae
+
+wikidy ot Cline
+ONE EARTH = ONE FAMILY + ONE FUTURE
+
+REP | faa & Bifoser
+
+js era ‘weit :
 
 ## Page 9
 
-_(no text on this page)_
+7 yeti wd =
+gern shen siarer vs,
+MINISTRY OF
+ELECTRONICS AND wae
+INFORMATION TECHNOLOGY THER 2023 INDIA STAY SAFE ONLINE
+aironsa Ren Baer
+
+2)
+
+i
+ss
+Digital India adi
+
+Power To Empower Amrit Mahotsav
+
+Smishing - Modus Operandi
+
+a o™
+
+€
+
+<
+
+2
+
+Flash SALE ©) Get 15% €_D pepymarsopeiciant
+
+off until 3pm today, ‘SKIP THIS AD 3
+only online at -
+
+Use discount code WATCH THIS
+FLASHOIt
+
+WATCH THI]
+
+Redirects the user
+to suspicious
+sites/ links
+
+User receives
+messages with
+links/ posts of offers
+/gifts /rewards
+
+In association with
+
+cerfmeg
+
+ONE EARTH « ONE FAMILY « ONE FUTURE
+
+~~
+
+€ > _heep:snxtto/dkfiate
+
+Name
+Surname
+Address
+Phone No
+Email
+
+Add Photo
+
+Click to download
+
+Requests user to
+provide personal
+information / click
+links/ download
+software
+
+WE od be
+
+CYBER SWACHHTA KENDRA
+Botnet Cleaning and Malware Analysis Centre
+
+ernance Division
+
+Leads to data leaks,
+malware/ virus
+attacks and
+cyber frauds
+
+www.
+
+_ EnfoSec
+
+awareness.in
 
 ## Page 10
 
@@ -646,11 +764,39 @@ the victim or which have been carried from the scene by the victim.
 
 ## Page 35
 
-Forensic Scientist
+Forensic Scientis
+
+COLLECTION SoC Examination
+Identification, Collection, Preservation and Packaging
+
+FSL
+
+Analysis Chemical Analysis/ Scientific Examination
 
 ## Page 36
 
-_(no text on this page)_
+Biology Unit -
+Serology Unit -
+DNA Unit -
+Entomology Unit -
+Anthropology Unit -
+
+*Forensic Engineering Unit
+*Forensic Audit Unit
+*Prohibition Unit
+
+Physics Unit -
+
+Documents Unit °
+Ballistics Unit «
+
+Forensic Electronics Unit «
+
+*Chemistry Unit
+*Toxicology Unit
+«Narcotics Unit
+
+*Explosives Unit
 
 ## Page 37
 

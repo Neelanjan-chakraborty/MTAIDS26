@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-PC-104%20-%20Fundamentals%20of%20Data%20Science%20for%20Cybersecurity/Batch%202024-26%20%28Gandhinagar%29/FDSML_Notes/Unit_1_Statistics.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-104/"
 pages: 152
-chars: 103247
-extraction: "pdf-text"
+chars: 103847
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-PC-104 Fundamentals of Data Science for Cybersecurity › Notes › Batch 2024-26 Gandhinagar › Unit_1_Statistics
@@ -1102,6 +1102,20 @@ Session on Normal Distri Page 8
 
 ## Page 65
 
+Probability density
+
+o4
+
+03
+
+02
+
+Co
+
+0.0
+
+— I
+
 Session on Normal Distri Page 9
 
 ## Page 66
@@ -1575,7 +1589,27 @@ Session on Confidence Interval Page 3
 
 ## Page 85
 
+signal
+
+03
+
+02
+
+O41
+
+0.0
+
+00
+
+25
+
+5.0 75 10.0 12.5
+
 Session on Confidence Interval Page 4
+
+15.0
+
+75
 
 ## Page 86
 
@@ -1612,7 +1646,20 @@ Session on Confidence Interval Page 6
 
 ## Page 88
 
-Session on Confidence Interval Page 7
+[anes
+|
+
+\ pve
+P| Za, a0 ch 248
+
+a
+
+>
+
+ve
+nH
+
+<x iM NO 4 | Ay )
 
 ## Page 89
 
@@ -1692,6 +1739,34 @@ data with inherent dependencies.
 Session on Confidence Interval Page 10
 
 ## Page 92
+
+Normal and t-Distribution Comparison
+
+0.40 4 — Normal Distribution
+
+— Student's t-Distribution (df=6)
+
+0.35 4
+
+0.30 4
+
+°
+nN
+uw
+
+°
+a
+uw
+
+Probability Density
+o
+N
+o
+
+Wipe
+Cohan
+
+Ay Cx
 
 Session on Confidence Interval Page 11
 
@@ -2282,6 +2357,15 @@ Session 2 on Hypothesis Testing Page 4
 
 ## Page 118
 
+5/ Vie - [prot] | 206
+Pou = A, + ale
+
+Bia
+SU a
+[r]v “Io-]x
+Vhage vf
+The owwary
+
 Session 2 on Hypothesis Testing Page 5
 
 ## Page 119
@@ -2406,7 +2490,16 @@ Session 2 on Hypothesis Testing Page 9
 
 ## Page 123
 
-Session 2 on Hypothesis Testing Page 10
+t< tu I o9 _ yd _ Bla td J
+
+sy (Ze 8 su
+a1 7°
+
+=6.2r §25
+
+Pp 7”
+Hy? My = He
+Hy: Min > bp
 
 ## Page 124
 
@@ -2911,7 +3004,21 @@ Session 4 on Hypothesis Testing Page 5
 
 ## Page 144
 
-Session 4 on Hypothesis Testing Page 6
+quent") wn a 24
+
+S62 Zh Z| Fo 2 _ \u%b
+rc). 6 OL ev
+L
+> sow ae an
+(> 65 46 [3 J =
+Sst = SSW + SSB “2S
+C
+3 AP t yt |htervink ssB
+few ul YOr1 dv U_,
+
+_ 93) ph (0%)
+f | ius
+Nw hy cay 4)
 
 ## Page 145
 
@@ -2924,6 +3031,8 @@ Session 4 on Hypothesis Testing Page 7
 ## Page 146
 
 Session 4 on Hypothesis Testing Page 8
+
+0
 
 ## Page 147
 
@@ -2991,6 +3100,8 @@ appropriate balance between controlling Type I errors and maintaining statistica
 Session 4 on Hypothesis Testing Page 11
 
 ## Page 150
+
+tow |
 
 Session 4 on Hypothesis Testing Page 12
 

@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-PC-104%20-%20Fundamentals%20of%20Data%20Science%20for%20Cybersecurity/Batch%202024-26%20%28Gandhinagar%29/FDSML_Notes/Unit_2_Preprocessing.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/pc-104/"
 pages: 39
-chars: 13769
-extraction: "pdf-text"
+chars: 15901
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-PC-104 Fundamentals of Data Science for Cybersecurity › Notes › Batch 2024-26 Gandhinagar › Unit_2_Preprocessing
@@ -491,7 +491,33 @@ Where j is the smallest integer such that Max(|ν’|) < 1      v '=
 
 ## Page 25
 
-25
+Normalization Standardization
+
+Minimum and maximum value of features are oo .
+. Mean and standard deviation is used for scaling.
+used for scaling
+
+. . It is used when we want to ensure zero mean and
+It is used when features are of different scales. . _
+unit standard deviation.
+
+Scales values between [0, 1] or [-1, 1]. It is not bounded to a certain range.
+
+It is really affected by outliers. It is much less affected by outliers.
+
+Scikit-Learn provides a transformer called Scikit-Learn provides a transformer called
+
+MinMaxScaler for Normalization. StandardScaler for standardization.
+
+This transformation squishes the n- It translates the data to the mean vector of
+dimensional data into an n-dimensional unit original data to the origin and squishes or
+
+hypercube. expands.
+
+It is useful when we don’t know about the It is useful when the feature distribution is
+distribution Normal or Gaussian.
+
+It is a often called as Scaling Normalization It is a often called as Z-Score Normalization.
 
 ## Page 26
 
@@ -628,6 +654,39 @@ perfect classifier
 
 ## Page 33
 
+Predicted classes of a perfect classifier
+
+predicted
+A classifier as positive A
+
++ Gee”
+
+Negative prediction
+
+Four outcomes of a classifier
+
+®
+
+rie ostve MAIS, recon
+false positive lay” true negative
+
+Negative prediction
+
+Observed Positive
+
+Negative
+
+Predicted
+Positive
+TP (# of TPs)
+
+FP (# of FPs)
+
+Negative
+FN (# of FNs)
+
+TN (# of TNs)
+
 33
 
 ## Page 34
@@ -644,6 +703,37 @@ result of binary classification
 34
 
 ## Page 35
+
+True Positives False Positives
+
+Green examples Gray examples falsely
+correctly identified as Confusion Matrix identified as green
+9g reen Label Positive Label Negative
+
+2
+
+9 0° 2
+®
+e
+O
+
+e
+
+@
+
+8
+
+O 00000 0 O
+
+False Negatives True Negatives
+Green examples Gray examples
+falsely identified as correctly identified as
+
+gray grey
+
+— Negative 7 Predict Positive
+ak
+e
 
 35
 
@@ -668,5 +758,23 @@ TPR – True positive Rate
 38
 
 ## Page 39
+
+Example: The example to classify whether images contain either a dog or a cat
+* The training data contains 25000 images of dogs and cats;
+* The training data 75% of 25000 images; (25000*0.75 = 18750)
+« Validation data 25% of training data; (25000*0.25 = 6250)
+
+Confusion matrix
+
+. True class
+&
+
+Predicted class
+
+dog
+
+= Precision = 2/(2 + 0) * 100% = 100%
+* Recall = 2/(2 + 3) * 100% = 40%
+* Accuracy = (2 + 5)/(2 +0 + 3 + 5) * 100% = 70%
 
 39

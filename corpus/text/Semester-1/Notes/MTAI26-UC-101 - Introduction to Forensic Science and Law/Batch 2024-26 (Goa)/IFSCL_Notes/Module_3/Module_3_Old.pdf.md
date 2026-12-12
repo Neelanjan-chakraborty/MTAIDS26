@@ -16,8 +16,8 @@ raw_url: "https://github.com/Neelanjan-chakraborty/MTAIDS26/raw/main/Semester-1/
 site_file_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/files/Semester-1/Notes/MTAI26-UC-101%20-%20Introduction%20to%20Forensic%20Science%20and%20Law/Batch%202024-26%20%28Goa%29/IFSCL_Notes/Module_3/Module_3_Old.pdf"
 site_subject_url: "https://neelanjan-chakraborty.github.io/MTAIDS26/subject/uc-101/"
 pages: 56
-chars: 41704
-extraction: "pdf-text"
+chars: 45877
+extraction: "pdf-text+ocr"
 ---
 
 # Semester 1 › MTAI26-UC-101 Introduction to Forensic Science and Law › Notes › Batch 2024-26 Goa › Module_3_Old
@@ -75,7 +75,50 @@ Mission:-
 
 ## Page 3
 
-_(no text on this page)_
+|
+
+SPECIAL DIREC
+
+. GENERAL / ADDITIONAL DIRECTOR GENERAL
+
+DIG (CBI-1)
+
+SP-1 & SP-2
+
+DIG (CBI-2)
+
+SP (Kolkata) SP-1 & SP-2
+
+SP-1 & SP-2
+
+DIG (Policy)
+
+AIG (Policy)
+
+IG (1&O)/NER
+
+DIG (1&0)
+
+DIG (Guwahati)
+
+SM (Mac) 5P-1 & SP-2
+
+DIG (Hyderabad)
+
+oo
+
+DIG (Mumbai)
+
+AIG
+(Adimn-1)
+
+DIG (TFFC)
+
+SP-1 & SP-2
+
+Ea Sissi
+
+Legal Division
 
 ## Page 4
 
@@ -479,17 +522,86 @@ to enhancing the skills and competency levels.
 
 ORGANISATIONAL SET UP
 
+DIRECTOR GENERAL
+
+IG/DIRECTOR
+(RES.)
+
+AD ADISP
+(LEGAL) (como
+
+G/DIRECTOR
+
+(TRAINING
+
+~ UNIT)
+
+DIG (TRG.)
+
+AD (SPL Janine
+UNIT) JAD (STAT
+
+oo ie AD (FOREIGN
+courses) | TRG COURS
+
+IG/DIR:
+ADM)
+
+DIG (TRG
+
+AD (ADM
+& PERS)
+
+AD
+RECTT)
+
+DIG (NPM)
+
+IG/DIRECTOR
+
+(NPM)
+
+DIG (NPM)
+
 ## Page 23
 
-_(no text on this page)_
+IG/DIRECTOR GIDIRECTOR
+(RES.}
+
+So EEE
+(RES.) DIG (C.A}
+
+“ADISP” | “ADISP™ AD ADI SP ADISF
+(RES) [eessowser (LEGAL) (comtencs (CA)
 
 ## Page 24
 
-_(no text on this page)_
+DIRECTOR GENERAL
+
+ADDL. DIRECTOR
+GENERAL
+
+IG/DIRECTOR
+(TRAINING)
+
+DIG (TRG DIG (TRG)
+
+AOU ANO’ | AD (FOREIGN | AD (PRE AD JHE DEI
+TRG TRG. COURS MATERIAL & POL
+COURSES) ; DEV) PLANNING }
 
 ## Page 25
 
-_(no text on this page)_
+IG/DIRECTOR .
+(ADM) IG/DIRECTOR
+
+(NPM)
+
+DIG (ADM) DIG (NPM) DIG (NPA
+
+AD (ADM AD
+& PERS) (ACCTT) AD
+: (RECTT)
 
 ## Page 26
 
@@ -810,15 +922,85 @@ _(no text on this page)_
 
 ## Page 43
 
-_(no text on this page)_
+It helps in reaching the crime scene at the earliest to assist the
+investigating officer (IOs) in identifying and collecting relevant
+forensic evidences from crime scene, victims and from suspects.
+
+¢ As it is equipped with modern amenities to undertake spot test in laboratory environment
+At the crime scene itself .
+
+¢ It has all the facilities to assist the |Os in carrying out the preliminary spot test and even in
+Packing the collected forensic evidence
+
+¢ It has also the facility to sketch and take photograph of the crime scene, both in still and
+Video modes .
+
+¢ It has all the latest forensic tools and kits along with the special multi-tunable light source
+Which has 8 different wavelengths, thereby enhancing the detection capabilities of latent
+Fingerprints, Body fluids, hairs and fibers, gunshot residues/Prints, Narcotic drugs, etc.
 
 ## Page 44
 
 They Carry:
 
+INVESTIGATING KIT
+¢ Spray making paint
+¢ Barrier and warning tape
+¢ Digital distance Measuring Device
+¢ Small battery operated UV light
+¢ Molded plastic evidence containers
+¢ Fire tins , set of forceps
+¢ Electric test master screw driver
+¢ Glass cuter, Wire cutter
+¢ File, Scalpel, Gloves,
+
+Semen Detection And Collection Kit :
+
+¢ Spot test card of acid phosphate test
+¢ Microscopic plane glass slides
+
+¢ Paper envelops
+
+¢ Evidence identification labels
+
+DNA sample collection kit :
+
+* Buccal swab with protector cover
+¢ EDTA vials
+
+¢ Urine vials
+
+¢ Paper bags
+
+* Syringes, etc.
+
 ## Page 45
 
-_(no text on this page)_
+Explosive Detection Kit :
+
+¢ TNT/PETN/RDX/NITRATE/Picric acid and its
+salt
+
+¢ TATP/HNTD
+
+* Chlorate/Bromate
+
+e¢ Urea Nitrate
+
+* Gun powder, Ammonium nitrate
+
+Latent fingerprint development kit
+
+Multi-Tunable Light Source Kit :
+
+Also include :
+
+¢ LED light source with inbuilt rechargeable battery
+
+¢ Eight different wavelength — UV, Blue, Violet, Cyan,
+Green, Gold, Red and White
+
+¢ UV safety and contrast spectacles, Filters, etc.
 
 ## Page 46
 
@@ -839,7 +1021,28 @@ justice delivery system.
 
 ## Page 47
 
-_(no text on this page)_
+ORGANISATION CHART
+
+¥
+
+DY. DIRECTOR-CUM-SCIENTIST SECTION OFFICER
+‘D’ - CFSL CFSL
+
+v
+
+ASSTT. DIRECTOR-CUM-
+SCIENTIST ‘C’- CFSL
+
+2
+
+SR. SCIENTIFIC OFFICER-
+a ‘B’-CFSL
+
+~
+
+on
+
+JSO/ACIO- CFSL |
 
 ## Page 48
 
@@ -865,15 +1068,140 @@ MFSLs
 
 ## Page 49
 
-_(no text on this page)_
+Jurisdiction of CFSLS
+
+* Cases of State and UT also handled by CFSLs.
 
 ## Page 50
 
+*CFSL Guwahati *
+
+a) Assam
+
+b) Manipur
+
+c) Mizoram
+
+d) Meghalaya
+
+e) Sikkim
+
+f) Nagaland
+
+g) Arunachal Pradesh
+h) Tripura
+
+*CFSL Kolkata *
+
+a) Orissa
+
+b) Bihar
+
+c) Jharkhand
+
+d) West Bengal
+
+e) Andaman & Nicobar Islands
+
+*CFSL Pune *
+
+a) Maharashtra
+
+b) Gujarat
+
+c) Goa
+
+d) Daman & Diu
+
+e) Dadar & Nagar Haveli
+
 Jurisdictions of CFSLs
+
+CFSL Chandigarh*
+
+a) Jammu & Kashmir
+b) Punjab
+
+c) Himachal Pradesh
+d) Chandigarh (UT)
+e) Uttarakhand
+
+f) Delhi
+
+g) NCR & Haryana
+
+*CFSL Bhopal *
+
+a) Madhya Pradesh
+b) Uttar Pradesh
+
+c) Rajasthan
+
+d) Chhattisgarh
+
+*CFSL Hyderabad *
+a) Andhra Pradesh
+b) Tamil Nadu
+
+c) Kerala
+
+d) Lakshadweep
+e) Karnataka
+
+f) Puducherry
 
 ## Page 51
 
-_(no text on this page)_
+CENTRAL
+FORENSIC
+SCIENCE
+
+LABORATORY
+
+(CFSL), PUNE
+
+CENTRAL
+FORENSIC
+SCIENCE
+LABORATORY
+(CFSL), BHOPAL
+
+CENTRAL
+FORENSIC
+SCIENCE
+LABORATORY
+(CFSL),
+GUWAHATI
+
+CENTRAL
+FORENSIC
+SCIENCE
+LABORATORY
+(CFSL),
+KOLKATA
+
+CENTRAL
+FORENSIC
+SCIENCE
+LABORATORY
+(CFSL), NEW
+DELHI
+
+CENTRAL
+FORENSIC
+SCIENCE
+LABORATORY
+(CFSL),
+HYDERABAD
+
+CENTRAL
+FORENSIC
+SCIENCE
+LABORATORY
+(CFSL),
+CHANDIGARH
+
+LIST OF CFSL’S IN INDIA
 
 ## Page 52
 
